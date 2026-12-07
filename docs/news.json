@@ -1,7 +1,740 @@
 {
- "updatedAt": "2026-12-07T13:08:49.824Z",
- "count": 1,
+ "updatedAt": "2026-12-07T13:18:27.249Z",
+ "count": 4,
  "items": [
+  {
+   "id": "80aa228c1f7f",
+   "title": "إيطاليا: اليوم آخر أجل للتسجيل المسبق فـ طلبات عمالة الخارج (Decreto Flussi 2027)",
+   "summary": "اليوم 7 دجنبر 2026 هو آخر نهار بالنسبة لرباب العمل ف إيطاليا باش يكملو التعبئة المسبقة لطلبات استقدام العمال الأجانب ف إطار (Decreto Flussi 2027). القرار كيهم أكثر من 165 ألف مقعد للعمل ف قطاعات مختلفة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "اليوم الإثنين 7 دجنبر 2026 كينتهي الأجل المحدد للتعبئة المسبقة (precompilazione) لطلبات الحصول على ترخيص العمل (nulla osta al lavoro) الخاص بالمواطنين الأجانب لعام 2027، وذاك عبر بوابة الخدمات (Portale Servizi ALI) التابعة لوزارة الداخلية الإيطالية.",
+      "الأجل النهائي كايساليو فيه الإجراءات ف الساعة الثامنة مساءً (20:00). وتحددت حصة عام 2027 فـ 165.850 موعد دخول: منها 76.200 للعمل غير الموسمي، و89.000 للعمل الموسمي، و650 للعمل الحر (lavoro autonomo)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الشركات وأرباب العمل والأسر ف إيطاليا اللي باغين يجيبو عمال أجانب من خارج البلاد."
+     ]
+    },
+    {
+     "heading": "شنو خاص يدير رب العمل؟",
+     "paragraphs": [],
+     "bullets": [
+      "الدخول لبوابة (Portale Servizi ALI) التابعة لوزارة الداخلية وتجهيز الطلبات وتعبئتها قبل الثامنة مساءً من اليوم الإثنين."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "7 دجنبر 2026 (الساعة 20:00): نهاية مرحلة تعبئة الطلبات مسبقاً.",
+      "12 يناير 2027: يوم إرسال الطلبات (click day) لقطاع الفلاحة.",
+      "9 فبراير 2027: يوم إرسال الطلبات لقطاع السياحة.",
+      "16 فبراير 2027: يوم إرسال الطلبات للعمل غير الموسمي.",
+      "18 فبراير 2027: يوم إرسال الطلبات الخاص بتقديم الرعاية والمساعدة الأسرية (assistenza familiare).",
+      "31 دجنبر 2027: أخر أجل لتقديم الطلبات شريطة توفر الحصص (quote)."
+     ]
+    }
+   ],
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/10/decreto_flussi.jpg",
+   "translations": {
+    "fr": {
+     "title": "Italie : Aujourd'hui est le dernier jour pour la pré-inscription aux demandes de recrutement de main-d'œuvre étrangère (Decreto Flussi 2027)",
+     "summary": "Aujourd'hui, 7 décembre 2026, est le dernier jour pour les employeurs en Italie pour finaliser le pré-remplissage des demandes de recrutement de travailleurs étrangers dans le cadre du (Decreto Flussi 2027). La mesure concerne plus de 165 000 postes de travail dans différents secteurs.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Aujourd'hui, lundi 7 décembre 2026, prend fin le délai fixé pour le pré-remplissage (precompilazione) des demandes d'obtention de l'autorisation de travail (nulla osta al lavoro) pour les citoyens étrangers pour l'année 2027, via le portail des services (Portale Servizi ALI) du ministère de l'Intérieur italien.",
+        "La date limite pour effectuer les démarches est fixée à 20h00 (20:00). Le quota pour l'année 2027 est fixé à 165 850 entrées : dont 76 200 pour le travail non saisonnier, 89 000 pour le travail saisonnier et 650 pour le travail indépendant (lavoro autonomo)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les entreprises, les employeurs et les familles en Italie qui souhaitent faire venir des travailleurs étrangers depuis l'extérieur du pays."
+       ]
+      },
+      {
+       "heading": "Que doit faire l'employeur ?",
+       "paragraphs": [],
+       "bullets": [
+        "Accéder au portail (Portale Servizi ALI) du ministère de l'Intérieur, préparer et remplir les demandes avant 20h00 ce lundi."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "7 décembre 2026 (à 20:00) : Fin de la phase de pré-remplissage des demandes.",
+        "12 janvier 2027 : Jour d'envoi des demandes (click day) pour le secteur agricole.",
+        "9 février 2027 : Jour d'envoi des demandes pour le secteur du tourisme.",
+        "16 février 2027 : Jour d'envoi des demandes pour le travail non saisonnier.",
+        "18 février 2027 : Jour d'envoi des demandes pour l'assistance et les soins familiaux (assistenza familiare).",
+        "31 décembre 2027 : Date limite de dépôt des demandes, sous réserve de la disponibilité des quotas (quote)."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Italia: Hoy es el último día para el preregistro de solicitudes de trabajadores extranjeros (Decreto Flussi 2027)",
+     "summary": "Hoy, 7 de diciembre de 2026, es el último día para que los empleadores en Italia completen el precompletado de las solicitudes de contratación de trabajadores extranjeros en el marco del (Decreto Flussi 2027). La medida afecta a más de 165 000 puestos de trabajo en diferentes sectores.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Hoy, lunes 7 de diciembre de 2026, finaliza el plazo fijado para el precompletado (precompilazione) de las solicitudes para obtener la autorización de trabajo (nulla osta al lavoro) para ciudadanos extranjeros para el año 2027, a través del portal de servicios (Portale Servizi ALI) del Ministerio del Interior italiano.",
+        "La hora límite para finalizar los trámites son las 20:00 horas (20:00). El cupo fijado para el año 2027 es de 165.850 entradas: 76.200 para trabajo no estacional, 89.000 para trabajo estacional y 650 para trabajo por cuenta propia (lavoro autonomo)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están concernidos?",
+       "paragraphs": [],
+       "bullets": [
+        "Las empresas, los empleadores y las familias en Italia que desean traer trabajadores extranjeros desde fuera del país."
+       ]
+      },
+      {
+       "heading": "¿Qué debe hacer el empleador?",
+       "paragraphs": [],
+       "bullets": [
+        "Acceder al portal (Portale Servizi ALI) del Ministerio del Interior, preparar y rellenar las solicitudes antes de las 20:00 horas de este lunes."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "7 de diciembre de 2026 (20:00 h): Fin de la fase de precompletado de solicitudes.",
+        "12 de enero de 2027: Día de envío de solicitudes (click day) para el sector agrícola.",
+        "9 de febrero de 2027: Día de envío de solicitudes para el sector turístico.",
+        "16 de febrero de 2027: Día de envío de solicitudes para el trabajo no estacional.",
+        "18 de febrero de 2027: Día de envío de solicitudes para la asistencia y atención familiar (assistenza familiare).",
+        "31 de diciembre de 2027: Fecha límite para presentar solicitudes, sujeta a la disponibilidad de cupos (quote)."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Italia: Oggi è l'ultimo giorno per la precompilazione delle domande di lavoro dall'estero (Decreto Flussi 2027)",
+     "summary": "Oggi, 7 dicembre 2026, è l'ultimo giorno per i datori di lavoro in Italia per completare la precompilazione delle domande per l'assunzione di lavoratori stranieri nell'ambito del (Decreto Flussi 2027). Il provvedimento riguarda oltre 165 mila posti di lavoro in diversi settori.",
+     "sections": [
+      {
+       "heading": "Che cosa è successo?",
+       "paragraphs": [
+        "Oggi, lunedì 7 dicembre 2026, scade il termine stabilito per la precompilazione delle domande volte a ottenere il nulla osta al lavoro per i cittadini stranieri per l'anno 2027, tramite il Portale Servizi ALI del Ministero dell'Interno italiano.",
+        "Il termine ultimo per completare le procedure è fissato alle ore 20:00. La quota per l'anno 2027 è stata fissata a 165.850 ingressi: 76.200 per lavoro non stagionale, 89.000 per lavoro stagionale e 650 per lavoro autonomo."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "Le aziende, i datori di lavoro e le famiglie in Italia che desiderano reclutare lavoratori stranieri dall'estero."
+       ]
+      },
+      {
+       "heading": "Cosa deve fare il datore di lavoro?",
+       "paragraphs": [],
+       "bullets": [
+        "Accedere al Portale Servizi ALI del Ministero dell'Interno, preparare e compilare le domande entro le ore 20:00 di oggi, lunedì."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "7 dicembre 2026 (ore 20:00): Fine della fase di precompilazione delle domande.",
+        "12 gennaio 2027: Giorno dell'invio delle domande (click day) per il settore agricolo.",
+        "9 febbraio 2027: Giorno dell'invio delle domande per il settore turistico.",
+        "16 febbraio 2027: Giorno dell'invio delle domande per il lavoro non stagionale.",
+        "18 febbraio 2027: Giorno dell'invio delle domande per l'assistenza familiare.",
+        "31 dicembre 2027: Termine ultimo per la presentazione delle domande, subordinato alla disponibilità delle quote."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Italië: Vandaag is de laatste dag voor de vooraanmelding van buitenlandse werknemers (Decreto Flussi 2027)",
+     "summary": "Vandaag, 7 december 2026, is de laatste dag voor werkgevers in Italië om de voorafgaande invulling van aanvragen voor het werven van buitenlandse werknemers te voltooien in het kader van het (Decreto Flussi 2027). Het besluit heeft betrekking op meer dan 165.000 arbeidsplaatsen in verschillende sectoren.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Vandaag, maandag 7 december 2026, verloopt de termijn voor het vooraf invullen (precompilazione) van aanvragen voor een tewerkstellingsvergunning (nulla osta al lavoro) voor buitenlandse burgers voor het jaar 2027, via het dienstenportaal (Portale Servizi ALI) van het Italiaanse Ministerie van Binnenlandse Zaken.",
+        "De uiterste deadline om de procedures af te ronden is om 20:00 uur (20:00). Het quota voor het jaar 2027 is vastgesteld op 165.850 binnenkomsten: waarvan 76.200 voor niet-seizoensgebonden werk, 89.000 voor seizoensarbeid en 650 voor zelfstandige arbeid (lavoro autonomo)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft het?",
+       "paragraphs": [],
+       "bullets": [
+        "Bedrijven, werkgevers en gezinnen in Italië die buitenlandse werknemers van buiten het land willen aantrekken."
+       ]
+      },
+      {
+       "heading": "Wat moet de werkgever doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Inloggen op het portaal (Portale Servizi ALI) van het Ministerie van Binnenlandse Zaken, de aanvragen voorbereiden en invullen vóór 20:00 uur vandaag, maandag."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "7 december 2026 (20:00 uur): Einde van de fase voor het vooraf invullen van de aanvragen.",
+        "12 januari 2027: Dag van het indienen van de aanvragen (click day) voor de landbouwsector.",
+        "9 februari 2027: Dag van het indienen van de aanvragen voor de toerismesector.",
+        "16 februari 2027: Dag van het indienen van de aanvragen voor niet-seizoensgebonden werk.",
+        "18 februari 2027: Dag van het indienen van de aanvragen voor gezinszorg en bijstand (assistenza familiare).",
+        "31 december 2027: Uiterste datum voor het indienen van aanvragen, onder voorbehoud van beschikbare quota (quote)."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Italien: Heute ist der letzte Tag für die Vorausregistrierung von Anträgen auf ausländische Arbeitskräfte (Decreto Flussi 2027)",
+     "summary": "Heute, am 7. Dezember 2026, ist der letzte Tag für Arbeitgeber in Italien, um das Vorausausfüllen der Anträge auf Anwerbung ausländischer Arbeitskräfte im Rahmen des (Decreto Flussi 2027) abzuschließen. Die Regelung betrifft mehr als 165.000 Arbeitsplätze in verschiedenen Sektoren.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Heute, am Montag, den 7. Dezember 2026, endet die Frist für das Vorausausfüllen (precompilazione) von Anträgen auf Erteilung einer Arbeitsgenehmigung (nulla osta al lavoro) für ausländische Staatsbürger für das Jahr 2027 über das Serviceportal (Portale Servizi ALI) des italienischen Innenministeriums.",
+        "Die endgültige Frist zur Abwicklung der Verfahren ist um 20:00 Uhr (20:00). Die Quote für das Jahr 2027 wurde auf 165.850 Einreisen festgelegt: davon 76.200 für nicht-saisonale Arbeit, 89.000 für Saisonarbeit und 650 für selbstständige Arbeit (lavoro autonomo)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Unternehmen, Arbeitgeber und Familien in Italien, die ausländische Arbeitskräfte aus dem Ausland einstellen möchten."
+       ]
+      },
+      {
+       "heading": "Was muss der Arbeitgeber tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Sich beim Portal (Portale Servizi ALI) des Innenministeriums anmelden, die Anträge vorbereiten und vor 20:00 Uhr am heutigen Montag ausfüllen."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "7. Dezember 2026 (20:00 Uhr): Ende der Phase des Vorausausfüllens der Anträge.",
+        "12. Januar 2027: Tag der Antragseinreichung (click day) für den Agrarsektor.",
+        "9. Februar 2027: Tag der Antragseinreichung für den Tourismussektor.",
+        "16. Februar 2027: Tag der Antragseinreichung für nicht-saisonale Arbeit.",
+        "18. Februar 2027: Tag der Antragseinreichung für Familienbetreuung und Pflege (assistenza familiare).",
+        "31. Dezember 2027: Letzter Termin für die Antragstellung, vorbehaltlich verfügbarer Quoten (quote)."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Italy: Today is the last deadline for pre-registration of foreign labor applications (Decreto Flussi 2027)",
+     "summary": "Today, 7 December 2026, is the final day for employers in Italy to complete the pre-filling of applications to hire foreign workers under the (Decreto Flussi 2027). The decision covers more than 165,000 work quotas across various sectors.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Today, Monday, 7 December 2026, marks the end of the deadline for pre-filling (precompilazione) applications for work permits (nulla osta al lavoro) for foreign nationals for the year 2027, via the services portal (Portale Servizi ALI) of the Italian Ministry of the Interior.",
+        "The final deadline to complete the procedures is 8:00 PM (20:00). The quota for 2027 is set at 165,850 entries: including 76,200 for non-seasonal work, 89,000 for seasonal work, and 650 for self-employment (lavoro autonomo)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Companies, employers, and households in Italy who wish to bring foreign workers from outside the country."
+       ]
+      },
+      {
+       "heading": "What must the employer do?",
+       "paragraphs": [],
+       "bullets": [
+        "Log into the portal (Portale Servizi ALI) of the Ministry of the Interior, prepare, and complete the applications before 8:00 PM today, Monday."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "7 December 2026 (20:00): End of the application pre-filling phase.",
+        "12 January 2027: Application submission day (click day) for the agricultural sector.",
+        "9 February 2027: Application submission day for the tourism sector.",
+        "16 February 2027: Application submission day for non-seasonal work.",
+        "18 February 2027: Application submission day for family assistance and care (assistenza familiare).",
+        "31 December 2027: Final deadline for submitting applications, subject to available quotas (quote)."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "IT"
+   ],
+   "status": "official",
+   "priority": 3,
+   "date": "2026-12-07T13:13:28.528Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "dca69a919d0f",
+   "title": "المغاربة فـ صدارة العمالة من خارج الاتحاد الأوروبي فـ بلجيكا",
+   "summary": "كشفت دراسة جديدة أن المغاربة كيتصدروا قائمة العمال القادمين من دول خارج الاتحاد الأوروبي فـ بلجيكا. التواجد د العمالة الأجنبية كيركز بالخصوص فـ قطاعات البناء واللوجستيك والصناعة.",
+   "sections": [
+    {
+     "heading": "شنو كتقول الدراسة؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، وباقي ماتأكدش رسميا، أظهرت دراسة نشراتها مجموعة «أكيرتا» (Acerta) المتخصصة فـ الموارد البشرية، استناداً لبيانات 410 آلاف أجير عند 29 ألف مشغل، أن المغاربة كيشكلوا 15,57% من الأجراء المنحدرين من دول خارج الاتحاد الأوروبي فـ بلجيكا، متقدمين على الأتراك (9,55%) والأوكرانيين (4,89%).",
+      "على مستوى مجموع الأجراء الأجانب فـ بلجيكا، جاو المغاربة فـ المرتبة الثانية بنسبة 1,44% من كافّة الأجراء المشمولين بالدراسة، بعد الرومانيين (1,46%) ومتقدمين على الفرنسيين والهولنديين."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو هي القطاعات المعنية؟",
+     "paragraphs": [],
+     "bullets": [
+      "اللوجستيات (Logistique)",
+      "البناء (Construction)",
+      "الصناعة المعدنية (Industrie métallurgique)"
+     ]
+    },
+    {
+     "heading": "معلومات إضافية",
+     "paragraphs": [
+      "هاد الإحصائيات كتعاطى على أساس الجنسية الحالية للأجراء، داكشي علاش ما كتدخلش فيها فئة المغاربة اللي عندهم الجنسية البلجيكية (Nationalité belge).",
+      "ارتفعت حصة الأجراء الأجانب فـ بلجيكا لـ 16,12% خلال سنة 2026، وبلغات حصة حاملي جنسيات من خارج الاتحاد الأوروبي 9,22% مقارنة بـ 7,71% قبل سبع سنين."
+     ],
+     "bullets": []
+    }
+   ],
+   "image": "https://i1.hespress.com/wp-content/overlay/2026/08/france-travailleurs-migrants.jpg",
+   "translations": {
+    "fr": {
+     "title": "Les Marocains en tête de la main-d'œuvre non européenne en Belgique",
+     "summary": "Une nouvelle étude révèle que les Marocains occupent la première place parmi les travailleurs issus de pays hors Union européenne en Belgique. La présence de la main-d'œuvre étrangère se concentre particulièrement dans les secteurs de la construction, de la logistique et de l'industrie.",
+     "sections": [
+      {
+       "heading": "Que dit l'étude ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, non encore confirmés officiellement, une étude publiée par le groupe spécialisé en ressources humaines « Acerta », basée sur les données de 410 000 salariés auprès de 29 000 employeurs, montre que les Marocains représentent 15,57 % des salariés originaires de pays hors Union européenne en Belgique, devançant les Turcs (9,55 %) et les Ukrainiens (4,89 %).",
+        "Concernant l'ensemble des salariés étrangers en Belgique, les Marocains se classent au deuxième rang avec 1,44 % du total des salariés couverts par l'étude, juste derrière les Roumains (1,46 %) et devant les Français et les Néerlandais."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Quels sont les secteurs concernés ?",
+       "paragraphs": [],
+       "bullets": [
+        "Logistique",
+        "Construction",
+        "Industrie métallurgique"
+       ]
+      },
+      {
+       "heading": "Informations complémentaires",
+       "paragraphs": [
+        "Ces statistiques sont établies sur la base de la nationalité actuelle des salariés, ce qui explique pourquoi la catégorie des Marocains possédant la nationalité belge n'y est pas incluse.",
+        "La part des salariés étrangers en Belgique a augmenté pour atteindre 16,12 % au cours de l'année 2026, et la part des ressortissants de pays hors Union européenne a atteint 9,22 %, contre 7,71 % il y a sept ans."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "es": {
+     "title": "Los marroquíes lideran el empleo procedente de fuera de la Unión Europea en Bélgica",
+     "summary": "Un nuevo estudio revela que los marroquíes encabezan la lista de trabajadores procedentes de países fuera de la Unión Europea en Bélgica. La presencia de mano de obra extranjera se concentra principalmente en los sectores de la construcción, la logística y la industria.",
+     "sections": [
+      {
+       "heading": "¿Qué dice el estudio?",
+       "paragraphs": [
+        "Según informes de prensa, aún no confirmados oficialmente, un estudio publicado por el grupo especializado en recursos humanos «Acerta», basado en datos de 410.000 empleados de 29.000 empleadores, muestra que los marroquíes representan el 15,57% de los empleados procedentes de países de fuera de la Unión Europea en Bélgica, situándose por delante de los turcos (9,55%) y los ucranianos (4,89%).",
+        "Respecto al total de empleados extranjeros en Bélgica, los marroquíes ocupan la segunda posición con un 1,44% de todos los empleados incluidos en el estudio, por detrás de los rumanos (1,46%) y por delante de los franceses y holandeses."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Cuáles son los sectores afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Logística (Logistique)",
+        "Construcción (Construction)",
+        "Industria metalúrgica (Industrie métallurgique)"
+       ]
+      },
+      {
+       "heading": "Información adicional",
+       "paragraphs": [
+        "Estas estadísticas se elaboran sobre la base de la nacionalidad actual de los empleados, motivo por el cual no se incluye al grupo de marroquíes que poseen la nationalité belge.",
+        "La cuota de empleados extranjeros en Bélgica aumentó al 16,12% durante el año 2026, y la proporción de titulares de nacionalidades de fuera de la Unión Europea alcanzó el 9,22%, frente al 7,71% de hace siete años."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "it": {
+     "title": "I marocchini in cima alla forza lavoro extra-UE in Belgio",
+     "summary": "Un nuovo studio rivela che i marocchini guidano la classifica dei lavoratori provenienti da Paesi al di fuori dell'Unione Europea in Belgio. La presenza di manodopera straniera si concentra soprattutto nei settori della costruzione, della logistica e dell'industria.",
+     "sections": [
+      {
+       "heading": "Cosa dice lo studio?",
+       "paragraphs": [
+        "Secondo notizie di stampa, non ancora confermate ufficialmente, uno studio pubblicato dal gruppo di risorse umane «Acerta», basato sui dati di 410.000 dipendenti presso 29.000 datori di lavoro, mostra che i marocchini rappresentano il 15,57% dei dipendenti originari di Paesi extra-UE in Belgio, superando turchi (9,55%) e ucraini (4,89%).",
+        "A livello del totale dei lavoratori dipendenti stranieri in Belgio, i marocchini si piazzano al secondo posto con l'1,44% dell'insieme dei lavoratori compresi nello studio, dietro ai rumeni (1,46%) e davanti a francesi e olandesi."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Quali sono i settori interessati?",
+       "paragraphs": [],
+       "bullets": [
+        "Logistica (Logistique)",
+        "Costruzioni (Construction)",
+        "Industria metallurgica (Industrie métallurgique)"
+       ]
+      },
+      {
+       "heading": "Informazioni aggiuntive",
+       "paragraphs": [
+        "Queste statistiche si basano sulla nazionalità attuale dei lavoratori dipendenti, motivo per cui non includono la categoria dei marocchini in possesso della nationalité belge.",
+        "La quota di lavoratori dipendenti stranieri in Belgio è salita al 16,12% nel corso del 2026, e la quota di cittadini provenienti da Paesi extra-UE ha raggiunto il 9,22%, rispetto al 7,71% di sette anni fa."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "nl": {
+     "title": "Marokkanen vooraan bij werknemers van buiten de Europese Unie in België",
+     "summary": "Uit een nieuwe studie blijkt dat Marokkanen de lijst aanvoeren van werknemers uit landen buiten de Europese Unie in België. De aanwezigheid van buitenlandse arbeidskrachten is voornamelijk geconcentreerd in de sectoren bouw, logistiek en industrie.",
+     "sections": [
+      {
+       "heading": "Wat zegt de studie?",
+       "paragraphs": [
+        "Volgens mediaberichten, die nog niet officieel zijn bevestigd, toont een studie van HR-dienstverlener «Acerta», gebaseerd op gegevens van 410.000 werknemers bij 29.000 werkgevers, dat Marokkanen 15,57% uitmaken van de werknemers van buiten de Europese Unie in België. Daarmee staan ze voor de Turken (9,55%) en de Oekraïners (4,89%).",
+        "Op het niveau van alle buitenlandse werknemers in België staan Marokkanen op de tweede plaats met 1,44% van alle in de studie opgenomen werknemers, na de Roemenen (1,46%) en voor de Fransen en Nederlanders."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om welke sectoren gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Logistiek (Logistique)",
+        "Bouw (Construction)",
+        "Metaalindustrie (Industrie métallurgique)"
+       ]
+      },
+      {
+       "heading": "Aanvullende informatie",
+       "paragraphs": [
+        "Deze statistieken zijn gebaseerd op de huidige nationaliteit van de werknemers. Daarom valt de groep Marokkanen met de Belgische nationaliteit (nationalité belge) hier niet onder.",
+        "Het aandeel buitenlandse werknemers in België steeg in 2026 tot 16,12%, en het aandeel werknemers met een nationaliteit van buiten de Europese Unie bereikte 9,22%, vergeleken met 7,71% zeven jaar geleden."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "de": {
+     "title": "Marokkaner an der Spitze der Arbeitskräfte aus Nicht-EU-Ländern in Belgien",
+     "summary": "Eine neue Studie zeigt, dass Marokkaner die Liste der Arbeitskräfte aus Ländern außerhalb der Europäischen Union in Belgien anführen. Die Auslandsarbeitskräfte konzentrieren sich vor allem auf die Bereiche Bauwesen, Logistik und Industrie.",
+     "sections": [
+      {
+       "heading": "Was besagt die Studie?",
+       "paragraphs": [
+        "Medienberichten zufolge, die noch nicht offiziell bestätigt wurden, zeigt eine vom Personaldienstleister «Acerta» veröffentlichte Studie auf der Grundlage von Daten von 410.000 Arbeitnehmern bei 29.000 Arbeitgebern, dass Marokkaner 15,57 % der Arbeitnehmer aus Nicht-EU-Ländern in Belgien ausmachen. Sie liegen damit vor Türken (9,55 %) und Ukrainern (4,89 %).",
+        "Gemessen an der Gesamtzahl ausländischer Arbeitnehmer in Belgien belegen Marokkaner mit 1,44 % aller in der Studie erfassten Beschäftigten den zweiten Platz hinter Rumänen (1,46 %) und vor Franzosen und Niederländern."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Welche Branchen sind betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Logistik (Logistique)",
+        "Bauwesen (Construction)",
+        "Metallindustrie (Industrie métallurgique)"
+       ]
+      },
+      {
+       "heading": "Zusätzliche Informationen",
+       "paragraphs": [
+        "Diese Statistiken basieren auf der aktuellen Staatsangehörigkeit der Arbeitnehmer, weshalb Marokkaner mit belgischer Staatsbürgerschaft (nationalité belge) nicht enthalten sind.",
+        "Der Anteil ausländischer Arbeitnehmer in Belgien stieg im Jahr 2026 auf 16,12 %, und der Anteil der Personen mit einer Staatsangehörigkeit von außerhalb der Europäischen Union erreichte 9,22 %, verglichen mit 7,71 % vor sieben Jahren."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "en": {
+     "title": "Moroccans top list of non-EU workforce in Belgium",
+     "summary": "A new study reveals that Moroccans lead the list of workers coming from non-EU countries in Belgium. Foreign labor is mainly concentrated in the construction, logistics, and manufacturing sectors.",
+     "sections": [
+      {
+       "heading": "What does the study say?",
+       "paragraphs": [
+        "According to media reports, not yet officially confirmed, a study published by HR firm \"Acerta\", based on data from 410,000 employees across 29,000 employers, shows that Moroccans represent 15.57% of non-EU employees in Belgium, ahead of Turks (9.55%) and Ukrainians (4.89%).",
+        "Overall among foreign employees in Belgium, Moroccans rank second with 1.44% of all employees included in the study, behind Romanians (1.46%) and ahead of French and Dutch nationals."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Which sectors are concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Logistics (Logistique)",
+        "Construction (Construction)",
+        "Metallurgical industry (Industrie métallurgique)"
+       ]
+      },
+      {
+       "heading": "Additional information",
+       "paragraphs": [
+        "These statistics are based on the current nationality of employees, which is why Moroccans with Belgian nationality (nationalité belge) are not included.",
+        "The share of foreign employees in Belgium rose to 16.12% during 2026, and the share of non-EU nationality holders reached 9.22%, compared to 7.71% seven years ago."
+       ],
+       "bullets": []
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "BE",
+    "MA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-07T13:15:36.245Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "81f3c941c233",
+   "title": "مقترحات سياسية جديدة تثير مخاوف المهاجرين في إسبانيا",
+   "summary": "تثير مقترحات الأحزاب اليمينية واليمينية المتطرفة في إسبانيا بشأن تشديد شروط الإقامة وإلغاء مسارات التسوية قلقاً واسعاً بين المهاجرين، رغم حصول العديد منهم على تصاريح الإقامة مؤخراً.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "بعد النقاشات السياسية الأخيرة والتوجهات الجديدة للأحزاب اليمينية في إسبانيا، زادت المخاوف وسط الجالية الأجنبية والمهاجرين بخصوص مستقبل إقامتهم.",
+      "البرامج والمقترحات السياسية كتركز على تشديد شروط تجديد بطاقة الإقامة (TIE)، وتقييد مسارات التسوية المعروفة بـالاستقرار (arraigo)، بالإضافة إلى مراجعة بعض شروط الحصول على الجنسية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [
+      "المهاجرين المقيمين في إسبانيا، خصوصاً لي كيتسناو تجديد رخص الإقامة المؤقتة ديالهوم، أو لي كيستفادوا من إجراءات التسوية الاستثنائية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [
+      "تتبع الوثائق والمسار الإداري ديالك بدقة، والحرص على احترام آجال تجديد الإقامة قبل سالي صلاحيتها، والابقاء على الاطلاع بخصوص أي مستجدات قانونية."
+     ],
+     "bullets": []
+    }
+   ],
+   "image": null,
+   "translations": {
+    "fr": {
+     "title": "Nouvelles propositions politiques : inquiétudes chez les immigrants en Espagne",
+     "summary": "Les propositions des partis de droite et d'extrême droite en Espagne visant à durcir les conditions de séjour et à supprimer les voies de régularisation suscitent une vive inquiétude parmi les immigrants, bien que beaucoup d'entre eux aient récemment obtenu des titres de séjour.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Suite aux récents débats politiques et aux nouvelles orientations des partis de droite en Espagne, les craintes se sont accentuées au sein de la communauté étrangère et des immigrants concernant l'avenir de leur séjour.",
+        "Les programmes et propositions politiques se concentrent sur le durcissement des conditions de renouvellement de la carte de séjour (TIE), la limitation des voies de régularisation connues sous le nom d'« arraigo », ainsi que la révision de certaines conditions d'accès à la nationalité."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [
+        "Les immigrants résidant en Espagne, en particulier ceux qui attendent le renouvellement de leur permis de séjour temporaire ou ceux qui bénéficient de procédures de régularisation exceptionnelle."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [
+        "Suivre attentivement vos documents et votre procédure administrative, veiller à respecter les délais de renouvellement du séjour avant leur expiration, et rester informé de toute nouveauté juridique."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "es": {
+     "title": "Nuevas propuestas políticas generan preocupación entre los inmigrantes en España",
+     "summary": "Las propuestas de los partidos de derecha y extrema derecha en España para endurecer las condiciones de residencia y eliminar las vías de regularización están generando una amplia preocupación entre los inmigrantes, a pesar de que muchos de ellos obtuvieron recientemente sus permisos de residencia.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Tras los recientes debates políticos y las nuevas orientaciones de los partidos de derecha en España, han aumentado las preocupaciones entre la comunidad extranjera y los inmigrantes sobre el futuro de su residencia.",
+        "Los programas y propuestas políticas se centran en endurecer las condiciones para renovar la tarjeta de residencia (TIE), limitar las vías de regularización conocidas como «arraigo», además de revisar algunas condiciones para obtener la nacionalidad."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [
+        "Los inmigrantes residentes en España, especialmente aquellos que esperan la renovación de sus permisos de residencia temporal o que se benefician de procedimientos de regularización excepcional."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [
+        "Seguir de cerca tus documentos y tu trámite administrativo, asegurarte de respetar los plazos de renovación de la residencia antes de su caducidad y mantenerte informado sobre cualquier novedad legal."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "it": {
+     "title": "Nuove proposte politiche suscitano preoccupazione tra gli immigrati in Spagna",
+     "summary": "Le proposte dei partiti di destra ed estrema destra in Spagna per inasprire le condizioni di soggiorno ed eliminare le vie di regolarizzazione stanno suscitando forte preoccupazione tra gli immigrati, nonostante molti di loro abbiano ottenuto di recente il permesso di soggiorno.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "In seguito ai recenti dibattiti politici e ai nuovi orientamenti dei partiti di destra in Spagna, sono cresciute le preoccupazioni all'interno della comunità straniera e degli immigrati riguardo al futuro del loro soggiorno.",
+        "I programmi e le proposte politiche si concentrano sull'inasprimento delle condizioni per il rinnovo della carta di soggiorno (TIE), sulla limitazione dei percorsi di regolarizzazione noti come \"arraigo\", oltre alla revisione di alcune condizioni per l'ottenimento della cittadinanza."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è coinvolto?",
+       "paragraphs": [
+        "Gli immigrati residenti in Spagna, in particolare coloro che attendono il rinnovo del permesso di soggiorno temporaneo o coloro che beneficiano di procedure di regolarizzazione eccezionale."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [
+        "Monitorare attentamente i documenti e la procedura amministrativa, assicurarsi di rispettare le scadenze per il rinnovo del soggiorno prima della loro scadenza e tenersi informati su eventuali novità legislative."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "nl": {
+     "title": "Nieuwe politieke voorstellen zorgen voor ongerustheid onder migranten in Spanje",
+     "summary": "Voorstellen van rechtse en extreemrechtse partijen in Spanje om de verblijfsvoorwaarden te verstrengen en regularisatieroutes af te schaffen, veroorzaken grote bezorgdheid onder migranten, hoewel velen van hen onlangs nog een verblijfsvergunning hebben gekregen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Na de recente politieke debatten en de nieuwe koers van rechtse partijen in Spanje is de bezorgdheid binnen de buitenlandse gemeenschap en onder migranten over de toekomst van hun verblijf toegenomen.",
+        "Politieke programma's en voorstellen richten zich op het verstrengen van de voorwaarden voor het vernieuwen van de verblijfskaart (TIE), het beperken van de regularisatieroutes bekend als \"arraigo\", en het herzien van bepaalde voorwaarden voor het verkrijgen van de nationaliteit."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [
+        "Migranten die in Spanje wonen, vooral degenen die wachten op de verlenging van hun tijdelijke verblijfsvergunning of die gebruikmaken van uitzonderlijke regularisatieprocedures."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [
+        "Volg uw documenten en administratieve procedure nauwgezet op, zorg ervoor dat u de termijnen voor de verlenging van uw verblijf voor de vervaldatum respecteert en blijf op de hoogte van eventuele juridische nieuwigheden."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "de": {
+     "title": "Neue politische Vorschläge sorgen für Beunruhigung unter Migranten in Spanien",
+     "summary": "Vorschläge von rechten und rechtsextremen Parteien in Spanien zur Verschärfung der Aufenthaltsbedingungen und zur Abschaffung von Legalisierungswegen sorgen für große Besorgnis unter Migranten, obwohl viele von ihnen vor Kurzem eine Aufenthaltserlaubnis erhalten haben.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Nach den jüngsten politischen Debatten und den neuen Ausrichtungen der rechten Parteien in Spanien haben die Sorgen in der ausländischen Gemeinschaft und unter Migranten hinsichtlich der Zukunft ihres Aufenthalts zugenommen.",
+        "Die politischen Programme und Vorschläge konzentrieren sich auf die Verschärfung der Bedingungen für die Verlängerung der Aufenthaltskarte (TIE), die Einschränkung der als „arraigo“ bekannten Legalisierungswege sowie die Überprüfung einzelner Bedingungen für den Erwerb der Staatsbürgerschaft."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [
+        "In Spanien lebende Migranten, insbesondere diejenigen, die auf die Verlängerung ihrer befristeten Aufenthaltserlaubnis warten oder von außergewöhnlichen Legalisierungsverfahren profitieren."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was sollten Sie tun?",
+       "paragraphs": [
+        "Verfolgen Sie Ihre Dokumente und Ihren Verwaltungsverlauf aufmerksam, achten Sie darauf, die Fristen für die Aufenthaltsverlängerung vor Ablauf der Gültigkeit einzuhalten, und bleiben Sie über rechtliche Neuerungen informiert."
+       ],
+       "bullets": []
+      }
+     ]
+    },
+    "en": {
+     "title": "New political proposals raise concerns among migrants in Spain",
+     "summary": "Proposals by right-wing and far-right parties in Spain to tighten residency requirements and eliminate regularization pathways are causing widespread concern among migrants, despite many having recently obtained residency permits.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Following recent political debates and new directions from right-wing parties in Spain, concerns have grown among the foreign community and migrants regarding the future of their residency status.",
+        "Political programs and proposals focus on tightening the conditions for renewing the residency card (TIE), restricting regularization pathways known as \"arraigo\", as well as reviewing certain conditions for obtaining citizenship."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [
+        "Migrants residing in Spain, especially those waiting to renew their temporary residency permits or those benefiting from exceptional regularization procedures."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [
+        "Carefully track your documents and administrative procedures, make sure to respect residency renewal deadlines before they expire, and stay informed about any legal updates."
+       ],
+       "bullets": []
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "ES"
+   ],
+   "status": "proposal",
+   "priority": 2,
+   "date": "2026-12-07T13:18:27.248Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "80aa228c1f7f",
    "title": "إيطاليا: آخر أجل لإعداد طلبات عقود العمل (Decreto Flussi 2027)",
