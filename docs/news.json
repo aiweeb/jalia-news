@@ -1,7 +1,217 @@
 {
- "updatedAt": "2026-12-07T13:18:27.249Z",
- "count": 3,
+ "updatedAt": "2026-12-07T13:32:43.720Z",
+ "count": 4,
  "items": [
+  {
+   "id": "ef70580301f3",
+   "title": "قنصلية متنقلة فغرناطة تخفف عناء التنقل على أزيد من 600 مغربي",
+   "summary": "استفاد أكثر من 600 مغربي مقيم فغرناطة والنواحي من خدمات قنصلية متنقلة نظمتها القنصلية العامة بألميريا. هاد المبادرة خففات على الجالية عناء السفر وتكاليف التنقل لقضاء أغراضهم الإدارية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، نظمت القنصلية العامة للمملكة المغربية بألميريا وغرناطة يوما قنصليا متنقلا فبلدية غرناطة، تحت إشراف القنصل العام فاطمة القاضي وبمشاركة جمعيات من المجتمع المدني.",
+      "استافد من هاد الخدمات أكثر من 600 شخص من الجالية المغربية، فمبادرة تعتبر أولى محطات برنامج القنصلية المتنقلة لتقريب الخدمات الإدارية من المواطنين."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "أفراد الجالية المغربية المقيمين فمدينة غرناطة والمناطق المجاورة ليها."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "السبت 5 دجنبر 2026: تاريخ تنظيم هاد النشاط القنصلي المتنقل فغرناطة."
+     ]
+    }
+   ],
+   "image": "https://al3omk.com/wp-content/uploads/2026/12/6b16ac6f3fcde.webp",
+   "translations": {
+    "fr": {
+     "title": "Un consulat mobile à Grenade soulage les déplacements de plus de 600 Marocains",
+     "summary": "Plus de 600 Marocains résidant à Grenade et dans ses environs ont bénéficié des services d'un consulat mobile organisé par le Consulat général à Almería. Cette initiative a épargné à la communauté les tracas des voyages et les coûts de déplacement pour accomplir leurs démarches administratives.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, le Consulat général du Royaume du Maroc à Almería et Grenade a organisé une journée consulaire mobile dans la municipalité de Grenade, sous la supervision de la consule générale Fatima El Kadi et avec la participation d'associations de la société civile.",
+        "Plus de 600 personnes de la communauté marocaine ont bénéficié de ces services, une initiative considérée comme la première étape du programme de consulat mobile visant à rapprocher les services administratifs des citoyens."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les membres de la communauté marocaine résidant dans la ville de Grenade et les zones avoisinantes."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Samedi 5 décembre 2026 : date d'organisation de cette activité consulaire mobile à Grenade."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Un consulado móvil en Granada alivia los desplazamientos a más de 600 marroquíes",
+     "summary": "Más de 600 marroquíes residentes en Granada y sus alrededores se beneficiaron de los servicios de un consulado móvil organizado por el Consulado General en Almería. Esta iniciativa evitó a la comunidad las molestias del viaje y los costes de desplazamiento para realizar sus trámites administrativos.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según informes de medios de comunicación, el Consulado General del Reino de Marruecos en Almería y Granada organizó una jornada consular móvil en el municipio de Granada, bajo la supervisión de la cónsul general Fatima El Kadi y con la participación de asociaciones de la sociedad civil.",
+        "Más de 600 personas de la comunidad marroquí se beneficiaron de estos servicios, en una iniciativa considerada la primera parada del programa de consulado móvil para acercar los servicios administrativos a los ciudadanos."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes son los afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los miembros de la comunidad marroquí residentes en la ciudad de Granada y áreas adyacentes."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Sábado 5 de diciembre de 2026: fecha de organización de esta actividad consular móvil en Granada."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Un consolato mobile a Granada riduce i disagi di viaggio per oltre 600 marocchini",
+     "summary": "Oltre 600 marocchini residenti a Granada e dintorni hanno beneficiato dei servizi di un consolato mobile organizzato dal Consolato Generale ad Almería. Questa iniziativa ha risparmiato alla comunità le difficoltà e i costi di viaggio per il disbrigo delle pratiche amministrative.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo i media, il Consolato Generale del Regno del Marocco ad Almería e Granada ha organizzato una giornata consolare mobile nel comune di Granada, sotto la supervisione del Console Generale Fatima El Kadi e con la partecipazione di associazioni della società civile.",
+        "Oltre 600 membri della comunità marocchina hanno beneficiato di questi servizi, in un'iniziativa considerata la prima tappa del programma di consolato mobile per avvicinare i servizi amministrativi ai cittadini."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "I membri della comunità marocchina residenti nella città di Granada e nelle zone limitrofe."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "Sabato 5 dicembre 2026: data di svolgimento di questa attività consolare mobile a Granada."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Mobiel consulaat in Granada verlicht reislast voor meer dan 600 Marokkanen",
+     "summary": "Meer dan 600 Marokkanen die in Granada en omgeving wonen, hebben geprofiteerd van de diensten van een mobiel consulaat dat werd georganiseerd door het Consulaat-Generaal in Almería. Dit initiatief bespaarde de gemeenschap de reiszorgen en reiskosten voor hun administratieve zaken.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft het Consulaat-Generaal van het Koninkrijk Marokko in Almería en Granada een mobiele consulaire dag georganiseerd in de gemeente Granada, onder toezicht van consul-generaal Fatima El Kadi en met deelname van maatschappelijke organisaties.",
+        "Meer dan 600 leden van de Marokkaanse gemeenschap maakten gebruik van deze diensten, een initiatief dat wordt gezien als de eerste halte van het mobiele consulaatprogramma om administratieve diensten dichter bij de burgers te brengen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Leden van de Marokkaanse gemeenschap die in de stad Granada en de omliggende gebieden wonen."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "Zaterdag 5 december 2026: datum waarop deze mobiele consulaire activiteit in Granada werd georganiseerd."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Mobiles Konsulat in Granada erleichtert Anreise für mehr als 600 Marokkaner",
+     "summary": "Mehr als 600 in Granada und Umgebung lebende Marokkaner haben von den Diensten eines mobilen Konsulats profitiert, das vom Generalkonsulat in Almería organisiert wurde. Diese Initiative ersparte der Gemeinschaft die Strapazen und Reisekosten für die Erledigung ihrer Verwaltungsangelegenheiten.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge veranstaltete das Generalkonsulat des Königreichs Marokko in Almería und Granada einen mobilen konsularischen Tag in der Gemeinde Granada unter der Leitung der Generalkonsulin Fatima El Kadi und unter Beteiligung von zivilgesellschaftlichen Vereinen.",
+        "Mehr als 600 Angehörige der marokkanischen Gemeinschaft profitierten von diesen Diensten. Die Initiative gilt als erste Station des Programms für mobile Konsulate, um den Bürgern Verwaltungsdienstleistungen näher zu bringen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Angehörige der marokkanischen Gemeinschaft, die in der Stadt Granada und den umliegenden Gebieten wohnen."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "Samstag, 5. Dezember 2026: Datum dieser mobilen konsularischen Aktion in Granada."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Mobile consulate in Granada eases travel burden for over 600 Moroccans",
+     "summary": "Over 600 Moroccans living in Granada and surrounding areas benefited from services provided by a mobile consulate organized by the Consulate General in Almería. This initiative saved the community the hassle and costs of traveling to complete their administrative errands.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the Consulate General of the Kingdom of Morocco in Almería and Granada organized a mobile consular day in the municipality of Granada, under the supervision of Consul General Fatima El Kadi and with the participation of civil society associations.",
+        "Over 600 members of the Moroccan community benefited from these services, in an initiative considered the first stop of the mobile consulate program aimed at bringing administrative services closer to citizens."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Members of the Moroccan community living in the city of Granada and surrounding areas."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "Saturday, December 5, 2026: date of this mobile consular event in Granada."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "consular",
+   "countries": [
+    "ES",
+    "MA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-07T13:32:43.720Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "80aa228c1f7f",
    "title": "إيطاليا: اليوم آخر أجل للتسجيل المسبق فـ طلبات عمالة الخارج (Decreto Flussi 2027)",
