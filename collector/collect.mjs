@@ -52,7 +52,7 @@ results.forEach((r, i) => {
     console.warn(`✗ ${src.id}: ${r.reason?.message}`);
     return;
   }
-  const match = matchers[src.lang] || (() => true);
+  const match = matchers[src.keywordSet || src.lang] || (() => true);
   const kept = r.value.filter((it) => {
     if (seen[it.key]) return false;
     if (it.date && now - Date.parse(it.date) > MAX_AGE_HOURS * 3600000) return false;
