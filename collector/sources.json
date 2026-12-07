@@ -34,13 +34,9 @@
 
     { "id": "hespress-mre", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.hespress.com/marocains-du-monde/feed", "topical": true },
     { "id": "hespress", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.hespress.com/feed", "topical": false },
-    { "id": "hibapress", "type": "media", "country": "MA", "lang": "ar", "url": "https://ar.hibapress.com/feed", "topical": false },
-    { "id": "barlamane", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.barlamane.com/feed", "topical": false },
     { "id": "lakome2", "type": "media", "country": "MA", "lang": "ar", "url": "https://lakome2.com/feed/", "topical": false },
     { "id": "alayam24", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.alayam24.com/feed", "topical": false },
-    { "id": "hespress-fr", "type": "media", "country": "MA", "lang": "fr", "keywordSet": "fr-ma", "url": "https://fr.hespress.com/feed", "topical": false },
-    { "id": "medias24", "type": "media", "country": "MA", "lang": "fr", "keywordSet": "fr-ma", "url": "https://medias24.com/feed/", "topical": false },
-    { "id": "al3omk", "type": "media", "country": "MA", "lang": "ar", "url": "https://al3omk.com/feed", "topical": false }
+    { "id": "hespress-fr", "type": "media", "country": "MA", "lang": "fr", "keywordSet": "fr-ma", "url": "https://fr.hespress.com/feed", "topical": false },    { "id": "al3omk", "type": "media", "country": "MA", "lang": "ar", "url": "https://al3omk.com/feed", "topical": false }
   ],
   "keywords": {
     "ar": ["هجرة", "الهجرة", "مهاجر", "المهاجرين", "إقامة", "الإقامة", "تأشيرة", "التأشيرة", "الجنسية", "تسوية", "ترحيل", "الترحيل", "لجوء", "اللجوء", "لم الشمل", "لمّ الشمل", "الجالية", "مغاربة العالم", "مغاربة الخارج", "المقيمين بالخارج", "قنصلي", "القنصلية", "عملية مرحبا", "شنغن", "الحدود"],
