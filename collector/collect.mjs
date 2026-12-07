@@ -97,6 +97,11 @@ if (candidates.length) {
   // ---------- 3) الكتابة ----------
   for (const story of stories) {
     const items = [...story.items].sort((a, b) => (a.type === 'official' ? -1 : 0) - (b.type === 'official' ? -1 : 0)).slice(0, 3);
+    const id = hash(items.map((i) => i.link).join('|'));
+    if (published.some((p) => p.id === id) || newArticles.some((p) => p.id === id)) {
+      console.log(`  - تخطينا (منشور من قبل): ${items[0].title.slice(0, 70)}`);
+      continue;
+    }
     const texts = [];
     const images = [];
     for (const it of items) {
@@ -119,7 +124,6 @@ if (candidates.length) {
         console.log(`  - الذكاء الاصطناعي رفض: ${items[0].title.slice(0, 70)}`);
         continue;
       }
-      const id = hash(items.map((i) => i.link).join('|'));
       const official = items.find((i) => i.type === 'official');
       const video = items.find((i) => i.videoId);
       const content = {
@@ -168,8 +172,10 @@ for (const c of candidates) seen[c.key] = now;
 const cutoff = now - KEEP_DAYS * 86400000;
 for (const [k, t] of Object.entries(seen)) if (t < cutoff) delete seen[k];
 
+const ids = new Set();
 const items = [...newArticles, ...published]
   .filter((it) => Date.parse(it.date) >= cutoff)
+  .filter((it) => !ids.has(it.id) && ids.add(it.id)) // نفس المقال ما يتعاودش
   .slice(0, MAX_PUBLISHED);
 for (const k of Object.keys(refs)) if (!items.some((it) => it.id === k)) delete refs[k];
 
