@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "أخبار الجالية",
+    "slug": "jalia-news",
+    "scheme": "jalianews",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.said.jalianews",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "blockedPermissions": ["android.permission.ACCESS_FINE_LOCATION"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      "expo-background-task",
+      "expo-font",
+      "expo-image",
+      ["expo-localization", { "supportsRTL": true, "forcesRTL": true }],
+      ["expo-notifications", { "color": "#0B57D0" }],
+      ["expo-location", { "locationWhenInUsePermission": "كنستعملو الموقع التقريبي غير باش نحسبو وقت غروب الشمس للوضع الليلي." }]
+    ]
+  }
+}

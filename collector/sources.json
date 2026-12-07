@@ -1,0 +1,49 @@
+{
+  "_help": {
+    "type": "official = مصدر حكومي/رسمي، media = إعلام، youtube = قناة يوتيوب",
+    "topical": "true = كل أخبار المصدر كتدخل (مصدر متخصص فالهجرة). false = غير اللي فيهم كلمات المواضيع بلغة المصدر",
+    "format": "rss (افتراضي) أو html (صفحة أخبار بلا RSS، خاص linkPattern)",
+    "youtube": "زيد قناة بـ { \"id\": \"...\", \"type\": \"youtube\", \"channelId\": \"UC...\", \"lang\": \"ar\", \"country\": \"ES\", \"topical\": false }"
+  },
+  "sources": [
+    { "id": "boe", "type": "official", "country": "ES", "lang": "es", "url": "https://www.boe.es/rss/boe.php?s=1", "topical": false },
+    { "id": "service-public", "type": "official", "country": "FR", "lang": "fr", "format": "html", "url": "https://www.service-public.gouv.fr/particuliers/actualites", "linkPattern": "/particuliers/actualites/A\\d+", "topical": false },
+    { "id": "ind", "type": "official", "country": "NL", "lang": "nl", "format": "html", "url": "https://ind.nl/nl/nieuws", "linkPattern": "/nl/nieuws/[a-z0-9-]+", "topical": true },
+    { "id": "bundesregierung", "type": "official", "country": "DE", "lang": "de", "url": "https://www.bundesregierung.de/service/rss/breg-de/1151244/feed.xml", "topical": false },
+    { "id": "ircc", "type": "official", "country": "CA", "lang": "en", "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&pick=30&format=atom&atomtitle=IRCC", "topical": true },
+    { "id": "uscis", "type": "official", "country": "US", "lang": "en", "url": "https://www.uscis.gov/news/rss-feed/22984", "topical": true },
+    { "id": "federal-register", "type": "official", "country": "US", "lang": "en", "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=u-s-citizenship-and-immigration-services", "topical": true },
+    { "id": "eu-home", "type": "official", "country": "EU", "lang": "en", "url": "https://home-affairs.ec.europa.eu/node/2/rss_en", "topical": false },
+
+    { "id": "lemonde-immigration", "type": "media", "country": "FR", "lang": "fr", "url": "https://www.lemonde.fr/immigration-et-diversite/rss_full.xml", "topical": true },
+    { "id": "france24-immigration", "type": "media", "country": "FR", "lang": "fr", "url": "https://www.france24.com/fr/tag/immigration/rss", "topical": true },
+    { "id": "eldiario-desalambre", "type": "media", "country": "ES", "lang": "es", "url": "https://www.eldiario.es/rss/desalambre", "topical": true },
+    { "id": "lavanguardia", "type": "media", "country": "ES", "lang": "es", "url": "https://www.lavanguardia.com/rss/politica.xml", "topical": false },
+    { "id": "europapress", "type": "media", "country": "ES", "lang": "es", "url": "https://www.europapress.es/rss/rss.aspx?ch=00066", "topical": false },
+    { "id": "stranieriinitalia", "type": "media", "country": "IT", "lang": "it", "url": "https://stranieriinitalia.it/feed/", "topical": true },
+    { "id": "ansa", "type": "media", "country": "IT", "lang": "it", "url": "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml", "topical": false },
+    { "id": "lesoir", "type": "media", "country": "BE", "lang": "fr", "url": "https://www.lesoir.be/rss/31867/cible_principale", "topical": false },
+    { "id": "vrt", "type": "media", "country": "BE", "lang": "nl", "url": "https://www.vrt.be/vrtnws/nl.rss.articles.xml", "topical": false },
+    { "id": "nos", "type": "media", "country": "NL", "lang": "nl", "url": "https://feeds.nos.nl/nosnieuwsbinnenland", "topical": false },
+    { "id": "tagesschau", "type": "media", "country": "DE", "lang": "de", "url": "https://www.tagesschau.de/inland/index~rss2.xml", "topical": false },
+    { "id": "cicnews", "type": "media", "country": "CA", "lang": "en", "url": "https://www.cicnews.com/feed", "topical": true },
+    { "id": "dw-ar", "type": "media", "country": "DE", "lang": "ar", "url": "https://rss.dw.com/rdf/rss-ar-all", "topical": false },
+    { "id": "france24-ar", "type": "media", "country": "FR", "lang": "ar", "url": "https://www.france24.com/ar/rss", "topical": false },
+
+    { "id": "hespress-mre", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.hespress.com/marocains-du-monde/feed", "topical": true },
+    { "id": "hespress", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.hespress.com/feed", "topical": false },
+    { "id": "yabiladi", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.yabiladi.ma/rss/news.xml", "topical": false },
+    { "id": "map", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.mapexpress.ma/ar/feed/", "topical": false },
+    { "id": "febrayer", "type": "media", "country": "MA", "lang": "ar", "url": "https://www.febrayer.com/feed", "topical": false },
+    { "id": "al3omk", "type": "media", "country": "MA", "lang": "ar", "url": "https://al3omk.com/feed", "topical": false }
+  ],
+  "keywords": {
+    "ar": ["هجرة", "الهجرة", "مهاجر", "المهاجرين", "إقامة", "الإقامة", "تأشيرة", "التأشيرة", "الجنسية", "تسوية", "ترحيل", "الترحيل", "لجوء", "اللجوء", "لم الشمل", "لمّ الشمل", "الجالية", "مغاربة العالم", "مغاربة الخارج", "المقيمين بالخارج", "قنصلي", "القنصلية", "عملية مرحبا", "شنغن", "الحدود"],
+    "fr": ["immigr", "étranger", "titre de séjour", "carte de séjour", "naturalisation", "nationalité française", "régularisation", "expulsion", "OQTF", "asile", "regroupement familial", "visa", "sans-papiers", "préfecture", "migrant", "Maroc", "marocain", "Schengen", "frontière"],
+    "es": ["inmigra", "extranjer", "regulariza", "arraigo", "permiso de residencia", "residencia legal", "nacionalidad", "NIE", "TIE", "reagrupación", "deporta", "expulsi", "asilo", "visado", "migrante", "Marruecos", "marroquí", "frontera", "Schengen", "Ceuta", "Melilla"],
+    "it": ["immigra", "stranier", "permesso di soggiorno", "cittadinanza", "decreto flussi", "ricongiungimento", "rimpatri", "espulsion", "asilo", "visto", "migranti", "Marocco", "marocchin", "frontiera"],
+    "nl": ["immigratie", "migrant", "migratie", "vreemdeling", "verblijfsvergunning", "naturalisatie", "inburgering", "gezinshereniging", "asiel", "uitzetting", "visum", "Marokk", "statushouder", "IND"],
+    "de": ["Migration", "Migrant", "Einwander", "Zuwander", "Ausländer", "Aufenthalt", "Einbürgerung", "Staatsangehörigkeit", "Abschiebung", "Asyl", "Familiennachzug", "Visum", "Fachkräfte", "Marokk", "Grenzkontrolle"],
+    "en": ["immigra", "migrant", "migration", "visa", "green card", "citizenship", "naturaliz", "deport", "asylum", "residency", "residence permit", "work permit", "H-1B", "Morocc", "border", "Schengen", "permanent resident"]
+  }
+}
