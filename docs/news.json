@@ -1,7 +1,327 @@
 {
- "updatedAt": "2026-12-07T13:32:43.720Z",
- "count": 4,
+ "updatedAt": "2026-12-08T04:34:43.078Z",
+ "count": 6,
  "items": [
+  {
+   "id": "22549834df0d",
+   "title": "كندا: مقاطعات جديدة تعلن عن قرارات جديدة في برامج الهجرة",
+   "summary": "أعلنت مقاطعات كندية مختلفة عن قرارات هامة تتعلق ببرامج الهجرة الإقليمية، تهم العمال المهار والمهن الأساسية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "قامت مقاطعات كندية بإصدار دعوات جديدة للعمال المهار ضمن برامج الترشيح الإقليمي (PNP). العملية كتسمح للمقبولين باش يدفضو للحصول على الإقامة الدائمة (PR) عبر الحكومة الفيدرالية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "العمال المهار المقيمين في كندا.",
+      "العاملون في قطاعات بحال البناء، الصحة، والرعاية."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "تقديم طلب الترشيح الإقليمي في الآجال المحددة بعد تلقي الدعوة.",
+      "إعداد ملف الإقامة الدائمة (PR) ووضع الطلب لدى السلطات الفيدرالية عند قبول الترشيح."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "الآجل المعتاد لتقديم طلب الترشيح الإقليمي هو 30 روزي من تاريخ تلقي الدعوة."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Newfoundland-3-draws.jpg",
+   "translations": {},
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-08T04:31:24.797Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "9dc55db49965",
+   "title": "برشلونة تطلق حملة لمساعدة الأجانب على التسجيل للتصويت في الانتخابات البلدية",
+   "summary": "بدات مدينة برشلونة حملة جديدة باش تشجع الأجانب المقيمين على المشاركة في الانتخابات البلدية المقبلة، وتسهيل إجراءات التسجيل في اللوائح الانتخابية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "مجلس مدينة برشلونة (Ayuntamiento de Barcelona) دار حملة تحت شعار \"كنعيش هنا. كنصوت هنا\" (Visc aquí. Voto aquí)، الهدف منها هو إعلام الأجانب اللي عندهم حق التصويت بالإجراءات اللازمة باش يمارسوا حقهم الديمقراطي في الانتخابات البلدية ديال 2027.",
+      "المعنيين بالأمر غادي يتوصلوا برسالة من عمدة المدينة كتوضح ليهوم كيفية التسجيل في اللوائح الانتخابية (censo electoral) عبر المعهد الوطني للإحصاء (INE)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [
+      "الحملة موجهة لأكثر من 128 ألف شخص أجنبي بالغ مقيم في برشلونة، سواء كانوا مواطنين من الاتحاد الأوروبي أو من دول خارج الاتحاد تجمعها مع إسبانيا اتفاقيات تبادل حق التصويت."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "التسجيل المسبق في اللوائح الانتخابية عبر معهد الإحصاء (INE) كشرط أساسي للتصويت.",
+      "زيارة الموقع الإلكتروني المخصص للعملية (www.barcelona.cat/votestranger) لمعرفة الشروط والإجراءات حسب الجنسية مدة الإقامة."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "30 دجنبر: آخر أجل لتسجيل مواطني الاتحاد الأوروبي.",
+      "15 يناير 2027: آخر أجل لتسجيل مواطني الدول اللي عندها اتفاقيات تبادل حق التصويت مع إسبانيا."
+     ]
+    }
+   ],
+   "image": "https://www.lavanguardia.com/files/image_1920_1080/files/fp/uploads/2025/05/30/6839f969aa671.r_d.1492-1143.jpeg",
+   "translations": {
+    "fr": {
+     "title": "Barcelone lance une campagne pour aider les étrangers à s'inscrire pour voter aux élections municipales",
+     "summary": "La ville de Barcelone a lancé une nouvelle campagne pour encourager les étrangers résidents à participer aux prochaines élections municipales et à faciliter les procédures d'inscription sur les listes électorales.",
+     "sections": [
+      {
+       "heading": "Que se passe-t-il ?",
+       "paragraphs": [
+        "La mairie de Barcelone (Ayuntamiento de Barcelona) a lancé une campagne sous le slogan \"J'vis ici. Je vote ici\" (Visc aquí. Voto aquí), dont l'objectif est d'informer les étrangers qui ont le droit de vote sur les procédures nécessaires pour exercer leur droit démocratique lors des élections municipales de 2027.",
+        "Les personnes concernées recevront une lettre du maire de la ville leur expliquant comment s'inscrire sur les listes électorales (censo electoral) par l'intermédiaire de l'Institut national de la statistique (INE)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [
+        "La campagne s'adresse à plus de 128 000 étrangers adultes résidant à Barcelone, qu'il s'agisse de citoyens de l'Union européenne ou de pays extérieurs à l'Union qui ont conclu des accords de réciprocité du droit de vote avec l'Espagne."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "L'inscription préalable sur les listes électorales via l'Institut de la statistique (INE) est une condition essentielle pour voter.",
+        "Visitez le site Web dédié à l'opération (www.barcelona.cat/votestranger) pour connaître les conditions et les procédures selon la nationalité et la durée de séjour."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "30 décembre : date limite d'inscription pour les citoyens de l'Union européenne.",
+        "15 janvier 2027 : date limite d'inscription pour les citoyens des pays ayant des accords de réciprocité du droit de vote avec l'Espagne."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Barcelona lanza una campaña para ayudar a los extranjeros a inscribirse para votar en las elecciones municipales",
+     "summary": "La ciudad de Barcelona ha puesto en marcha una nueva campaña para animar a los extranjeros residentes a participar en las próximas elecciones municipales y facilitar los trámites de inscripción en el censo electoral.",
+     "sections": [
+      {
+       "heading": "¿Qué está pasando?",
+       "paragraphs": [
+        "El Ayuntamiento de Barcelona ha puesto en marcha una campaña bajo el lema \"Vivo aquí. Voto aquí\" (Visc aquí. Voto aquí), cuyo objetivo es informar a los extranjeros que tienen derecho a voto sobre los trámites necesarios para ejercer su derecho democrático en las elecciones municipales de 2027.",
+        "Las personas afectadas recibirán una carta del alcalde de la ciudad explicándoles cómo inscribirse en el censo electoral a través del Instituto Nacional de Estadística (INE)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién va dirigido?",
+       "paragraphs": [
+        "La campaña está dirigida a más de 128.000 ciudadanos extranjeros adultos residentes en Barcelona, ya sean ciudadanos de la Unión Europea o de países de fuera de la Unión que tienen acuerdos de reciprocidad de voto con España."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué tienes que hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "La inscripción previa en el censo electoral a través del Instituto de Estadística (INE) es un requisito fundamental para votar.",
+        "Visitar la página web específica del proceso (www.barcelona.cat/votestranger) para conocer los requisitos y trámites según la nacionalidad y el tiempo de residencia."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "30 de diciembre: fecha límite de inscripción para los ciudadanos de la Unión Europea.",
+        "15 de enero de 2027: fecha límite de inscripción para los ciudadanos de países con acuerdos de reciprocidad de voto con España."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Barcellona lancia una campagna per aiutare gli stranieri a iscriversi per votare alle elezioni comunali",
+     "summary": "La città di Barcellona ha avviato una nuova campagna per incoraggiare gli stranieri residenti a partecipare alle prossime elezioni comunali e facilitare le procedure di iscrizione alle liste elettorali.",
+     "sections": [
+      {
+       "heading": "Cosa sta succedendo?",
+       "paragraphs": [
+        "Il Comune di Barcellona (Ayuntamiento de Barcelona) ha lanciato una campagna con lo slogan \"Vivo qui. Voto qui\" (Visc aquí. Voto aquí), il cui obiettivo è informare gli stranieri che hanno il diritto di voto sulle procedure necessarie per esercitare il proprio diritto democratico alle elezioni comunali del 2027.",
+        "Le persone interessate riceveranno una lettera dal sindaco della città che spiega come iscriversi alle liste elettorali (censo electoral) tramite l'Istituto Nazionale di Statistica (INE)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [
+        "La campagna è rivolta a più di 128.000 cittadini stranieri maggiorenni residenti a Barcellona, siano essi cittadini dell'Unione Europea o di paesi extra-UE che hanno accordi di reciprocità del diritto di voto con la Spagna."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [],
+       "bullets": [
+        "La registrazione preliminare nelle liste elettorali tramite l'Istituto di Statistica (INE) è una condizione essenziale per votare.",
+        "Visita il sito web dedicato all'operazione (www.barcelona.cat/votestranger) per conoscere le condizioni e le procedure in base alla nazionalità e alla durata del soggiorno."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "30 dicembre: termine ultimo per la registrazione dei cittadini dell'Unione Europea.",
+        "15 gennaio 2027: termine ultimo per la registrazione dei cittadini dei paesi che hanno accordi di reciprocità del diritto di voto con la Spagna."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Barcelona lanceert campagne om buitenlanders te helpen zich te registreren om te stemmen bij de gemeenteraadsverkiezingen",
+     "summary": "De stad Barcelona is een nieuwe campagne gestart om inwonende buitenlanders aan te moedigen deel te nemen aan de komende gemeenteraadsverkiezingen en de registratieprocedures voor de kieslijsten te vergemakkelijken.",
+     "sections": [
+      {
+       "heading": "Wat is er aan de hand?",
+       "paragraphs": [
+        "Het stadsbestuur van Barcelona (Ayuntamiento de Barcelona) heeft een campagne gelanceerd onder het motto \"Ik woon hier. Ik stem hier\" (Visc aquí. Voto aquí), met als doel buitenlanders die stemrecht hebben te informeren over de nodige procedures om hun democratisch recht uit te oefenen bij de gemeenteraadsverkiezingen van 2027.",
+        "De betredenen ontvangen een brief van de burgemeester waarin wordt uitgelegd hoe ze zich kunnen inschrijven op de kiezerslijsten (censo electoral) via het Nationaal Instituut voor de Statistiek (INE)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt in aanmerking?",
+       "paragraphs": [
+        "De campagne is gericht op meer dan 128.000 volwassen buitenlandse inwoners in Barcelona, of het nu burgers zijn van de Europese Unie of van landen buiten de EU die wederzijdse stemrechtenovereenkomsten hebben met Spanje."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat moet je doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Voorregistratie op de kiezerslijsten via het Statistiekinstituut (INE) is een essentiële voorwaarde om te kunnen stemmen.",
+        "Bezoek de speciale website voor het proces (www.barcelona.cat/votestranger) om de voorwaarden en procedures per nationaliteit en verblijfsduur te bekijken."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "30 december: uiterste inschrijvingsdatum voor EU-burgers.",
+        "15 januari 2027: uiterste inschrijvingsdatum voor burgers uit landen met wederzijdse stemrechtenovereenkomsten met Spanje."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Barcelona startet Kampagne, um Ausländern bei der Registrierung für die Kommunalwahlen zu helfen",
+     "summary": "Die Stadt Barcelona hat eine neue Kampagne gestartet, um ausländische Einwohner zur Teilnahme an den kommenden Kommunalwahlen zu ermutigen und die Registrierungsverfahren in den Wählerverzeichnissen zu erleichtern.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Der Stadtrat von Barcelona (Ayuntamiento de Barcelona) hat eine Kampagne unter dem Motto „Ich lebe hier. Ich wähle hier“ (Visc aquí. Voto aquí) ins Leben gerufen, deren Ziel es ist, Ausländer mit Wahlrecht über die notwendigen Schritte zur Ausübung ihres demokratischen Rechts bei den Kommunalwahlen 2027 zu informieren.",
+        "Die Betroffenen erhalten einen Brief des Bürgermeisters, in dem ihnen erklärt wird, wie sie sich über das Nationale Statistikinstitut (INE) in die Wählerverzeichnisse (censo electoral) eintragen lassen können."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [
+        "Die Kampagne richtet sich an über 128.000 erwachsene ausländische Einwohner in Barcelona, unabhängig davon, ob sie Bürger der Europäischen Union oder von Ländern außerhalb der EU sind, die Gegenseitigkeitsabkommen über das Wahlrecht mit Spanien haben."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Die vorherige Registrierung in den Wählerverzeichnissen über das Statistikinstitut (INE) ist eine Grundvoraussetzung für die Stimmabgabe.",
+        "Besuchen Sie die spezielle Website für diesen Prozess (www.barcelona.cat/votestranger), um die Bedingungen und Verfahren je nach Staatsangehörigkeit und Aufenthaltsdauer zu erfahren."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "30. Dezember: Anmeldeschluss für EU-Bürger.",
+        "15. Januar 2027: Anmeldeschluss für Bürger aus Ländern mit Gegenseitigkeitsabkommen über das Wahlrecht mit Spanien."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Barcelona launches campaign to help foreigners register to vote in municipal elections",
+     "summary": "The city of Barcelona has launched a new campaign to encourage resident foreigners to participate in the upcoming municipal elections and to facilitate the registration procedures on the electoral rolls.",
+     "sections": [
+      {
+       "heading": "What is happening?",
+       "paragraphs": [
+        "The City Council of Barcelona (Ayuntamiento de Barcelona) has launched a campaign under the slogan \"I live here. I vote here\" (Visc aquí. Voto aquí), aimed at informing foreigners who have the right to vote about the necessary procedures to exercise their democratic right in the 2027 municipal elections.",
+        "Those concerned will receive a letter from the city's mayor explaining how to register on the electoral roll (censo electoral) through the National Institute of Statistics (INE)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible?",
+       "paragraphs": [
+        "The campaign is directed at more than 128,000 adult foreign residents in Barcelona, whether they are European Union citizens or from non-EU countries that have voting rights reciprocity agreements with Spain."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [],
+       "bullets": [
+        "Prior registration on the electoral rolls via the Statistics Institute (INE) is an essential condition for voting.",
+        "Visit the dedicated website for the process (www.barcelona.cat/votestranger) to check the conditions and procedures according to nationality and length of stay."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 30: registration deadline for European Union citizens.",
+        "January 15, 2027: registration deadline for citizens from countries with voting rights reciprocity agreements with Spain."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "other",
+   "countries": [
+    "ES"
+   ],
+   "status": "official",
+   "priority": 2,
+   "date": "2026-12-08T04:34:43.078Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "ef70580301f3",
    "title": "قنصلية متنقلة فغرناطة تخفف عناء التنقل على أزيد من 600 مغربي",
