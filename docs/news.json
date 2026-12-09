@@ -1,7 +1,1193 @@
 {
- "updatedAt": "2026-12-09T05:56:18.394Z",
- "count": 9,
+ "updatedAt": "2026-12-09T21:25:35.785Z",
+ "count": 13,
  "items": [
+  {
+   "id": "257bd760ed69",
+   "title": "كندا كتعلن على تصنيف مهني جديد (NOC 2026) للهجرة وتصاريح العمل",
+   "summary": "كشفت وزارة التوظيف الكندية على التحديث الجديد للتصنيف الوطني للمهن (NOC 2026)، اللي غادي يحدد شروط الإقامة الدائمة وتصاريح العمل مستقبلاً. هاد النظام الجديد ما غادي يدخل حيز التنفيذ حتى لخريف 2027، وخلال هاد المدة كيبقى العمل بالنظام الحالي (NOC 2021).",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "نشرات وزارة التوظيف والتنمية الاجتماعية الكندية (ESDC) النسخة الجديدة من التصنيف الوطني للمهن (NOC 2026)، اللي عرفات تعديلات على 165 مجموعة مهنية مقارنة بالنظام السابق.",
+      "حسب المعطيات المتوفرة، هاد الرموز المهنية الجديدة غادي تعتمد عليها إدارة الهجرة الكندية (IRCC) لتحديد شروط التأهل لبرامج الإقامة الدائمة، بحال نظام الدخول السريع (Express Entry)، وبرامج ترشيح المقاطعات، وتصاريح العمل للأزواج (SOWP)، بالإضافة لشروط استقدام العمال الأجانب المؤقتين (TFWP)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "العمال الأجانب والمهاجرون اللي كيخططو يطلبو الإقامة الدائمة (Permanent Residence) عبر برامج الهجرة الاقتصادية.",
+      "المرشحون لنظام الدخول السريع (Express Entry) اللي كيحتاجو يثبتو خبرة مهنية في المستويات المطلوبة (TEER 0 أو 1 أو 2 أو 3).",
+      "حاملو تصاريح العمل المؤقتة وأزواجهم المعنيين بتصريح العمل المفتوح للزوج (Spousal Open Work Permit).",
+      "الشركات وأرباب العمل اللي كيستقدمو عمال أجانب عبر دراسة تأثير سوق العمل (LMIA) وبرنامج التنقل الدولي (IMP)."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير دابا؟",
+     "paragraphs": [],
+     "bullets": [
+      "ما كاين حتى تغيير فوري حالياً؛ المساطر باقة خدامة بالنظام القديم (NOC 2021) حتى يبدا التطبيق الفعلي للنظام الجديد.",
+      "إلى كنتي كتوجد لملف الهجرة أو الإقامة الدائمة، كمل الإجراءات ديالك بالرموز والشروط الحالية المعتمدة."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "خريف 2027: الموعد المتوقع باش يبدا العمل رسمياً بنظام (NOC 2026).",
+      "1 مارس 2027: بدء تطبيق قيود مهنية جديدة على بعض الوظائف في المقاطعات اللي غادي تختار هاد الإجراء.",
+      "سنة 2031: التاريخ المحدد للتحديث الكبير المقبل للتصنيف الوطني للمهن."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/2026-NOC-release.jpg",
+   "translations": {
+    "fr": {
+     "title": "Le Canada annonce une nouvelle classification des professions (CNP 2026) pour l'immigration et les permis de travail",
+     "summary": "Le ministère canadien de l'Emploi a dévoilé la nouvelle mise à jour de la Classification nationale des professions (CNP 2026), qui déterminera les conditions de la résidence permanente et des permis de travail à l'avenir. Ce nouveau système n'entrera en vigueur qu'à l'automne 2027 ; d'ici là, le système actuel (CNP 2021) reste en vigueur.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Emploi et Développement social Canada (EDSC) a publié la nouvelle version de la Classification nationale des professions (CNP 2026), qui comporte des modifications pour 165 groupes professionnels par rapport au système précédent.",
+        "Selon les données disponibles, ces nouveaux codes professionnels seront utilisés par Immigration, Réfugiés et Citoyenneté Canada (IRCC) pour déterminer l'admissibilité aux programmes de résidence permanente, tels que le système Entrée express (Express Entry), les programmes des candidats des provinces et les permis de travail pour conjoints (SOWP), en plus des conditions de recrutement des travailleurs étrangers temporaires (TFWP)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les travailleurs étrangers et les immigrants qui prévoient de demander la résidence permanente (Permanent Residence) via les programmes d'immigration économique.",
+        "Les candidats au système Entrée express (Express Entry) qui doivent prouver une expérience professionnelle dans les niveaux requis (TEER 0, 1, 2 ou 3).",
+        "Les titulaires de permis de travail temporaires et leurs conjoints concernés par le permis de travail ouvert pour conjoint (Spousal Open Work Permit).",
+        "Les entreprises et employeurs qui recrutent des travailleurs étrangers via l'évaluation de l'impact sur le marché du travail (LMIA) et le Programme de mobilité internationale (IMP)."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire maintenant ?",
+       "paragraphs": [],
+       "bullets": [
+        "Aucun changement immédiat pour le moment ; les procédures continuent sous l'ancien système (CNP 2021) jusqu'à la mise en œuvre effective du nouveau système.",
+        "Si vous préparez votre dossier d'immigration ou de résidence permanente, poursuivez vos démarches avec les codes et conditions actuellement en vigueur."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Automne 2027 : Date prévue pour l'entrée en vigueur officielle du système (CNP 2026).",
+        "1er mars 2027 : Début de l'application de nouvelles restrictions professionnelles à certains emplois dans les provinces qui choisiront cette mesure.",
+        "Année 2031 : Date fixée pour la prochaine grande mise à jour de la Classification nationale des professions."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá anuncia una nueva clasificación profesional (NOC 2026) para inmigración y permisos de trabajo",
+     "summary": "El Ministerio de Empleo de Canadá ha presentado la nueva actualización de la Clasificación Nacional de Ocupaciones (NOC 2026), que determinará las condiciones para la residencia permanente y los permisos de trabajo en el futuro. Este nuevo sistema no entrará en vigor hasta el otoño de 2027, y durante este período seguirá utilizándose el sistema actual (NOC 2021).",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Ministerio de Empleo y Desarrollo Social de Canadá (ESDC) ha publicado la nueva versión de la Clasificación Nacional de Ocupaciones (NOC 2026), que incluye modificaciones en 165 grupos ocupacionales en comparación con el sistema anterior.",
+        "Según los datos disponibles, la administración de inmigración de Canadá (IRCC) utilizará estos nuevos códigos ocupacionales para determinar la elegibilidad en los programas de residencia permanente, como el sistema Express Entry, los programas de nominación provincial, los permisos de trabajo para cónyuges (SOWP), además de las condiciones para la contratación de trabajadores extranjeros temporales (TFWP)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quién está afectado?",
+       "paragraphs": [],
+       "bullets": [
+        "Los trabajadores extranjeros e inmigrantes que planean solicitar la residencia permanente (Permanent Residence) a través de programas de inmigración económica.",
+        "Los candidatos al sistema Express Entry que necesitan acreditar experiencia laboral en los niveles requeridos (TEER 0, 1, 2 o 3).",
+        "Los titulares de permisos de trabajo temporales y sus cónyuges afectados por el permiso de trabajo abierto para cónyuges (Spousal Open Work Permit).",
+        "Las empresas y empleadores que contratan trabajadores extranjeros a través de la evaluación del impacto en el mercado laboral (LMIA) y el Programa de Movilidad Internacional (IMP)."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer ahora?",
+       "paragraphs": [],
+       "bullets": [
+        "No hay ningún cambio inmediato por el momento; los trámites siguen funcionando con el sistema antiguo (NOC 2021) hasta que comience la aplicación real del nuevo sistema.",
+        "Si estás preparando un expediente de inmigración o residencia permanente, continúa tus trámites con los códigos y condiciones actuales vigentes."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Otoño de 2027: Fecha prevista para que comience a funcionar oficialmente el sistema (NOC 2026).",
+        "1 de marzo de 2027: Inicio de la aplicación de nuevas restricciones profesionales en ciertos empleos en las provincias que elijan esta medida.",
+        "Año 2031: Fecha fijada para la próxima gran actualización de la Clasificación Nacional de Ocupaciones."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Il Canada annuncia una nuova classificazione delle professioni (NOC 2026) per immigrazione e permessi di lavoro",
+     "summary": "Il Ministero dell'Occupazione canadese ha svelato il nuovo aggiornamento della Classificazione Nazionale delle Professioni (NOC 2026), che determinerà in futuro le condizioni per la residenza permanente e i permessi di lavoro. Questo nuovo sistema non entrerà in vigore fino all'autunno 2027; fino ad allora rimane in uso il sistema attuale (NOC 2021).",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il Ministero dell'Occupazione e dello Sviluppo Sociale del Canada (ESDC) ha pubblicato la nuova versione della Classificazione Nazionale delle Professioni (NOC 2026), che prevede modifiche a 165 gruppi professionali rispetto al sistema precedente.",
+        "Secondo i dati disponibili, questi nuovi codici professionali saranno utilizzati dall'autorità per l'immigrazione canadese (IRCC) per determinare l'ammissibilità ai programmi di residenza permanente, come il sistema Express Entry, i programmi di candidatura provinciale e i permessi di lavoro per i coniugi (SOWP), oltre alle condizioni per il reclutamento di lavoratori stranieri temporanei (TFWP)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I lavoratori stranieri e gli immigrati che pianificano di richiedere la residenza permanente (Permanent Residence) tramite programmi di immigrazione economica.",
+        "I candidati al sistema Express Entry che devono dimostrare un'esperienza lavorativa nei livelli richiesti (TEER 0, 1, 2 o 3).",
+        "I titolari di permessi di lavoro temporanei e i loro coniugi interessati dal permesso di lavoro aperto per il coniuge (Spousal Open Work Permit).",
+        "Le aziende e i datori di lavoro che assumono lavoratori stranieri tramite la valutazione dell'impatto sul mercato del lavoro (LMIA) e il Programma di Mobilità Internazionale (IMP)."
+       ]
+      },
+      {
+       "heading": "Cosa devi fare adesso?",
+       "paragraphs": [],
+       "bullets": [
+        "Nessun cambiamento immediato per il momento; le procedure continuano con il vecchio sistema (NOC 2021) fino all'effettiva entrata in vigore del nuovo sistema.",
+        "Se stai preparando la documentazione per l'immigrazione o la residenza permanente, prosegui le tue pratiche con i codici e i requisiti attualmente in vigore."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "Autunno 2027: Data prevista per l'entrata in vigore ufficiale del sistema (NOC 2026).",
+        "1° marzo 2027: Inizio dell'applicazione di nuove restrizioni professionali per alcune occupazioni nelle province che sceglieranno questa misura.",
+        "Anno 2031: Data stabilita per il prossimo grande aggiornamento della Classificazione Nazionale delle Professioni."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada kondigt nieuwe beroepenclassificatie (NOC 2026) aan voor immigratie en werkvergunningen",
+     "summary": "Het Canadese Ministerie van Werkgelegenheid heeft de nieuwe update van de Nationale Beroepenclassificatie (NOC 2026) onthuld, die in de toekomst de voorwaarden voor permanente verblijfsvergunningen en werkvergunningen zal bepalen. Dit nieuwe systeem treedt pas in het najaar van 2027 in werking; tot die tijd blijft het huidige systeem (NOC 2021) van kracht.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Het Canadese Ministerie van Werkgelegenheid en Sociale Ontwikkeling (ESDC) heeft de nieuwe versie van de Nationale Beroepenclassificatie (NOC 2026) gepubliceerd, waarin 165 beroepsgroepen zijn gewijzigd ten opzichte van het vorige systeem.",
+        "Volgens de beschikbare gegevens zullen deze nieuwe beroepscodes door de Canadese immigratiedienst (IRCC) worden gebruikt om te bepalen wie in aanmerking komt voor programma's voor permanente residentie, zoals Express Entry, provinciale nominatieprogramma's en werkvergunningen voor echtgenoten (SOWP), evenals voor de voorwaarden voor de werving van tijdelijke buitenlandse werknemers (TFWP)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Buitenlandse werknemers en immigranten die van plan zijn een permanente verblijfsvergunning (Permanent Residence) aan te vragen via economische immigratieprogramma's.",
+        "Kandidaten voor het Express Entry-systeem die werkervaring moeten aantonen op de vereiste niveaus (TEER 0, 1, 2 of 3).",
+        "Houders van tijdelijke werkvergunningen en hun echtgenoten die in aanmerking komen voor een open werkvergunning voor echtgenoten (Spousal Open Work Permit).",
+        "Bedrijven en werkgevers die buitenlandse werknemers aanwerven via de arbeidsmarkteffectbeoordeling (LMIA) en het International Mobility Program (IMP)."
+       ]
+      },
+      {
+       "heading": "Wat moet je nu doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Er is op dit moment geen onmiddellijke verandering; de procedures blijven verlopen via het oude systeem (NOC 2021) totdat het nieuwe systeem daadwerkelijk wordt toegepast.",
+        "Als je een dossier voorbereidt voor immigratie of permanente residentie, ga dan door met je aanvraag op basis van de huidige goedgekeurde codes en voorwaarden."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "Najaar 2027: Verwachte datum voor de officiële inwerkingtreding van het systeem (NOC 2026).",
+        "1 maart 2027: Start van de toepassing van nieuwe beroepsbeperkingen voor bepaalde functies in de provincies die voor deze maatregel kiezen.",
+        "Jaar 2031: Geplande datum voor de volgende grote herziening van de Nationale Beroepenclassificatie."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada kündigt neue Berufsklassifikation (NOC 2026) für Einwanderung und Arbeitserlaubnisse an",
+     "summary": "Das kanadische Beschäftigungsministerium hat die Neufassung der Nationalen Berufsklassifikation (NOC 2026) vorgestellt, die künftig die Bedingungen für Daueraufenthaltstitel und Arbeitserlaubnisse festlegen wird. Das neue System wird erst im Herbst 2027 in Kraft treten; bis dahin bleibt das aktuelle System (NOC 2021) gültig.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Beschäftigung und soziale Entwicklung Kanada (ESDC) hat die neue Version der Nationalen Berufsklassifikation (NOC 2026) veröffentlicht, die Änderungen für 165 Berufsgruppen im Vergleich zum vorherigen System beinhaltet.",
+        "Den verfügbaren Daten zufolge werden diese neuen Berufscodes von der kanadischen Einwanderungsbehörde (IRCC) verwendet, um die Berechtigung für Programme zum Daueraufenthalt wie Express Entry, provinciale Nominierungsprogramme und Arbeitserlaubnisse für Ehepartner (SOWP) sowie die Bedingungen für die Einstellung temporärer ausländischer Arbeitskräfte (TFWP) festzulegen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Ausländische Arbeitskräfte und Zuwanderer, die planen, über wirtschaftliche Einwanderungsprogramme einen Daueraufenthaltstitel (Permanent Residence) zu beantragen.",
+        "Bewerber im Express-Entry-System, die Nachweise über Berufserfahrung in den erforderlichen Stufen (TEER 0, 1, 2 oder 3) erbringen müssen.",
+        "Inhaber befristeter Arbeitserlaubnisse und deren Ehepartner, die für eine offene Arbeitserlaubnis für Ehepartner (Spousal Open Work Permit) infrage kommen.",
+        "Unternehmen und Arbeitgeber, die ausländische Arbeitskräfte über die Arbeitsmarktauswirkungsprüfung (LMIA) und das International Mobility Program (IMP) einstellen."
+       ]
+      },
+      {
+       "heading": "Was sollten Sie jetzt tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Derzeit gibt es keine unmittelbare Änderung; die Verfahren laufen bis zur tatsächlichen Einführung des neuen Systems weiterhin unter dem alten System (NOC 2021).",
+        "Wenn Sie Ihre Unterlagen für die Einwanderung oder den Daueraufenthalt vorbereiten, setzen Sie Ihre Schritte mit den derzeit gültigen Codes und Bedingungen fort."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "Herbst 2027: Voraussichtlicher Termin für das offizielle Inkrafttreten des Systems (NOC 2026).",
+        "1. März 2027: Beginn der Anwendung neuer beruflicher Einschränkungen für bestimmte Berufe in den Provinzen, die sich für diese Maßnahme entscheiden.",
+        "Jahr 2031: Festgelegtes Datum für die nächste große Aktualisierung der Nationalen Berufsklassifikation."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada announces new occupational classification (NOC 2026) for immigration and work permits",
+     "summary": "Employment and Social Development Canada has revealed the new update to the National Occupational Classification (NOC 2026), which will determine the requirements for permanent residence and work permits in the future. This new system will not come into effect until autumn 2027, and until then, the current system (NOC 2021) remains in place.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Employment and Social Development Canada (ESDC) has published the new version of the National Occupational Classification (NOC 2026), which introduces changes to 165 occupational groups compared to the previous system.",
+        "According to available data, these new occupational codes will be used by Immigration, Refugees and Citizenship Canada (IRCC) to determine eligibility for permanent residence programs, such as Express Entry, Provincial Nominee Programs, and Spousal Open Work Permits (SOWP), in addition to conditions for hiring under the Temporary Foreign Worker Program (TFWP)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Foreign workers and immigrants planning to apply for Permanent Residence through economic immigration programs.",
+        "Express Entry candidates who need to prove work experience in required levels (TEER 0, 1, 2, or 3).",
+        "Temporary work permit holders and their spouses eligible for the Spousal Open Work Permit.",
+        "Businesses and employers hiring foreign workers through the Labour Market Impact Assessment (LMIA) and the International Mobility Program (IMP)."
+       ]
+      },
+      {
+       "heading": "What should you do now?",
+       "paragraphs": [],
+       "bullets": [
+        "There is no immediate change right now; procedures continue under the old system (NOC 2021) until the new system is actually implemented.",
+        "If you are preparing your application for immigration or Permanent Residence, continue your procedures using the current approved codes and conditions."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "Autumn 2027: Expected official implementation date for the NOC 2026 system.",
+        "March 1, 2027: Start of new occupational restrictions on certain jobs in provinces that choose to adopt this measure.",
+        "2031: The target year for the next major update to the National Occupational Classification."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 3,
+   "date": "2026-12-09T21:15:39.681Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "708edf8c71e2",
+   "title": "إيطاليا: إعادة فتح منصة مرسوم التدفقات لتعديل الطلبات قبل أيام الإرسال",
+   "summary": "فتحات وزارة الداخلية الإيطالية البوابة الإلكترونية من جديد باش المشغلين يكملو ويصححو طلبات استقدام العمال الأجانب اللي ديجا تعمرات. المنصة غتبقى مفتوحة حتى لـ 13 دجنبر 2026 تمهيداً لأيام الإرسال الرسمية (click days).",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، علنات وزارة الداخلية الإيطالية على إعادة فتح البوابة المخصصة لمرسوم التدفقات (Decreto Flussi) بشكل جزئي ولمدة خمس أيام. هاد الخطوة جات باش تمكن المشغلين اللي بداو تعمار الطلبات من قبل، باش يراجعو المعلومات ويصلحو الأخطاء ويكملو الوثائق الناقصة، ولكن ما يمكنش فهاد المرحلة إضافة طلبات جديدة كلياً."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "أرباب العمل والمشغلين فإيطاليا اللي سبق ليهم عمّرو مسبقاً طلبات رخصة الدخول (nulla osta) لجلب عمال أجانب من خارج إيطاليا.",
+      "المواطنين المغاربة المرشحين لعقود العمل الموسمية وغير الموسمية اللي كيتسناو إرسال ملفاتهم."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "المشغلين خاصهم يدخلو للبوابة الإلكترونية باستعمال الهوية الرقمية (SPID) ولا بطاقة التعريف الإلكترونية (CIE).",
+      "التأكد من صحة البيانات وتصحيح الأخطاء وإكمال الخانات الضرورية.",
+      "حفظ الطلب والتأكد بلي الوضعية ديالو تبدلات من \"DA COMPLETARE\" (قيد الاستكمال) إلى \"DA INVIARE\" (جاهز للإرسال).",
+      "الانتباه إلى أن إكمال الطلب دابا ما كيعنيش راه تم الإيداع، حيت الإرسال الفعلي كيكون نهار \"كليك داي\" (click day) الخاص بكل قطاع مع 9 ديال الصباح."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "13 دجنبر 2026 (حتى للساعة 8 مساءً): آخر أجل لتعديل واستكمال الطلبات المسجلة.",
+      "12 يناير 2027: يوم إرسال الطلبات للعمل الموسمي فالفلاحة.",
+      "9 فبراير 2027: يوم إرسال الطلبات للعمل الموسمي فالسياحة والفنادق.",
+      "16 فبراير 2027: يوم إرسال الطلبات للعمل غير الموسمي.",
+      "18 فبراير 2027: يوم إرسال الطلبات للعمل غير الموسمي فمجال الرعاية الأسرية والمساعدة المنزلية."
+     ]
+    }
+   ],
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/10/stranieri.jpg",
+   "translations": {
+    "fr": {
+     "title": "Italie : Réouverture de la plateforme du Decreto Flussi pour modifier les demandes avant les « click days »",
+     "summary": "Le ministère italien de l'Intérieur a rouvert le portail en ligne pour permettre aux employeurs de compléter et corriger les demandes d'embauche de travailleurs étrangers déjà pré-remplies. La plateforme restera accessible jusqu'au 13 décembre 2026, en préparation des journées officielles d'envoi (« click days »).",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des informations médiatiques, le ministère italien de l'Intérieur a annoncé la réouverture partielle, pour une durée de cinq jours, du portail dédié au Decreto Flussi. Cette mesure permet aux employeurs ayant déjà commencé à remplir des demandes de vérifier les informations, de corriger d'éventuelles erreurs et d'ajouter les pièces manquantes. En revanche, il n'est pas possible d'ajouter de nouvelles demandes durant cette phase."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les employeurs en Italie ayant déjà pré-rempli des demandes d'autorisation d'entrée (nulla osta) pour faire venir des travailleurs étrangers hors d'Italie.",
+        "Les ressortissants marocains candidats à des contrats de travail saisonniers ou non saisonniers en attente de l'envoi de leur dossier."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les employeurs doivent se connecter au portail électronique à l'aide de leur identité numérique (SPID) ou de leur carte d'identité électronique (CIE).",
+        "Vérifier l'exactitude des informations, rectifier les erreurs et remplir les champs obligatoires.",
+        "Enregistrer la demande et s'assurer que son statut passe de « DA COMPLETARE » (à compléter) à « DA INVIARE » (prête pour l'envoi).",
+        "Attention : la finalisation de la demande maintenant ne signifie pas qu'elle est déposée ; l'envoi effectif a lieu le jour du « click day » propre à chaque secteur à 9h00 du matin."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "13 décembre 2026 (jusqu'à 20h00) : date limite pour modifier et finaliser les demandes enregistrées.",
+        "12 janvier 2027 : journée d'envoi des demandes pour le travail saisonnier dans l'agriculture.",
+        "9 février 2027 : journée d'envoi des demandes pour le travail saisonnier dans le tourisme et l'hôtellerie.",
+        "16 février 2027 : journée d'envoi des demandes pour le travail non saisonnier.",
+        "18 février 2027 : journée d'envoi des demandes pour le travail non saisonnier dans les soins à la personne et l'aide à domicile."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Italia: Reapertura de la plataforma del Decreto Flussi para modificar solicitudes antes de los «click days»",
+     "summary": "El Ministerio del Interior italiano ha vuelto a abrir el portal web para que los empleadores completen y corrijan las solicitudes de contratación de trabajadores extranjeros ya rellenadas. La plataforma estará disponible hasta el 13 de diciembre de 2026 de cara a las jornadas oficiales de envío («click days»).",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de los medios, el Ministerio del Interior italiano ha anunciado la reapertura parcial del portal dedicado al Decreto Flussi durante un periodo de cinco días. Esta medida permite a los empleadores que ya habían comenzado a tramitar solicitudes revisar los datos, subsanar errores y adjuntar documentación pendiente, aunque en esta fase no se permite crear solicitudes completamente nuevas."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Empleadores en Italia que hayan rellenado previamente solicitudes de autorización de entrada (nulla osta) para contratar a trabajadores extranjeros procedentes de fuera del país.",
+        "Ciudadanos marroquíes candidatos a contratos de trabajo de temporada y no temporales que están a la espera del envío de sus expedientes."
+       ]
+      },
+      {
+       "heading": "¿Qué hay que hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Los empleadores deben acceder al portal electrónico mediante identidad digital (SPID) o documento de identidad electrónico (CIE).",
+        "Comprobar la veracidad de los datos, corregir posibles errores y rellenar los campos obligatorios.",
+        "Guardar la solicitud y verificar que su estado cambie de «DA COMPLETARE» (pendiente de completar) a «DA INVIARE» (lista para enviar).",
+        "Tener en cuenta que completar la solicitud ahora no equivale a su presentación, ya que el envío oficial se realiza el día del «click day» correspondiente a cada sector a las 09:00 horas."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "13 de diciembre de 2026 (hasta las 20:00 h): fecha límite para modificar y completar las solicitudes registradas.",
+        "12 de enero de 2027: jornada de envío de solicitudes para trabajo de temporada en el sector agrícola.",
+        "9 de febrero de 2027: jornada de envío de solicitudes para trabajo de temporada en hostelería y turismo.",
+        "16 de febrero de 2027: jornada de envío de solicitudes para trabajo no estacional.",
+        "18 de febrero de 2027: jornada de envío de solicitudes para trabajo no estacional en el ámbito de cuidados familiares y asistencia domiciliaria."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Italia: Riapertura della piattaforma del Decreto Flussi per modificare le domande prima dei click day",
+     "summary": "Il Ministero dell'Interno italiano ha riaperto il portale telematico per consentire ai datori di lavoro di completare e correggere le domande di assunzione di lavoratori stranieri già precompilate. La piattaforma rimarrà attiva fino al 13 dicembre 2026 in preparazione dei click day ufficiali.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, il Ministero dell'Interno ha annunciato la riapertura parziale del portale dedicato al Decreto Flussi per una durata di cinque giorni. Questa misura offre ai datori di lavoro che avevano iniziato la compilazione delle istanze l'opportunità di verificare i dati, correggere eventuali errori e integrare i documenti mancanti; in questa fase non è tuttavia consentito inserire domande del tutto nuove."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "A chi è rivolto?",
+       "paragraphs": [],
+       "bullets": [
+        "Ai datori di lavoro in Italia che hanno precompilato domande di nulla osta all'ingresso per lavoratori stranieri residenti all'estero.",
+        "Ai cittadini marocchini candidati a contratti di lavoro stagionale e non stagionale in attesa dell'invio formale della propria pratica."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "I datori di lavoro devono accedere al portale tramite la propria identità digitale (SPID) o con la Carta di Identità Elettronica (CIE).",
+        "Verificare la correttezza delle informazioni, correggere eventuali errori e compilare tutti i campi obbligatori.",
+        "Salvare la domanda e verificare che lo stato cambi da «DA COMPLETARE» a «DA INVIARE».",
+        "Attenzione: completare la richiesta ora non costituisce invio; la trasmissione effettiva avverrà solo durante il «click day» previsto per ciascun settore a partire dalle ore 09:00."
+       ]
+      },
+      {
+       "heading": "Date da ricordare",
+       "paragraphs": [],
+       "bullets": [
+        "13 dicembre 2026 (fino alle ore 20:00): termine ultimo per modificare e completare le domande registrate.",
+        "12 gennaio 2027: giornata di invio per il lavoro stagionale nel settore agricolo.",
+        "9 febbraio 2027: giornata di invio per il lavoro stagionale nei settori turistico e alberghiero.",
+        "16 febbraio 2027: giornata di invio per il lavoro non stagionale.",
+        "18 febbraio 2027: giornata di invio per il lavoro non stagionale nell'assistenza familiare e domestica."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Italië: Heropening portaal Decreto Flussi om aanvragen aan te passen vóór de «click days»",
+     "summary": "Het Italiaanse ministerie van Binnenlandse Zaken heeft het online portaal opnieuw geopend zodat werkgevers reeds ingevulde aanvragen voor buitenlandse werknemers kunnen aanvullen en corrigeren. Het platform blijft geopend tot 13 december 2026, ter voorbereiding op de officiële verzenddagen («click days»).",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft het Italiaanse ministerie van Binnenlandse Zaken de gedeeltelijke heropening van het Decreto Flussi-portaal aangekondigd voor een periode van vijf dagen. Hiermee kunnen werkgevers die al eerder aanvragen hadden voorbereid, gegevens controleren, fouten herstellen en ontbrekende documenten toevoegen. Het is in deze fase niet mogelijk om geheel nieuwe aanvragen in te dienen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Voor wie is dit van belang?",
+       "paragraphs": [],
+       "bullets": [
+        "Werkgevers in Italië die al aanvragen voor een tewerkstellingsvergunning (nulla osta) hebben klaargezet om buitenlandse werknemers van buiten Italië aan te trekken.",
+        "Marokkaanse staatsburgers die kandidaat zijn voor seizoensgebonden of reguliere arbeidscontracten en wachten op het indienen van hun dossier."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Werkgevers dienen in te loggen op het online portaal met hun digitale identiteit (SPID) of elektronische identiteitskaart (CIE).",
+        "Alle gegevens nakijken, eventuele fouten herstellen en de verplichte velden invullen.",
+        "De aanvraag opslaan en controleren of de status is gewijzigd van «DA COMPLETARE» (aan te vullen) naar «DA INVIARE» (klaar voor verzending).",
+        "Let op: het afronden van de aanvraag betekent nog niet dat deze is ingediend; de definitieve verzending vindt pas plaats tijdens de «click day» van de betreffende sector om 09:00 uur 's ochtends."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "13 december 2026 (tot 20:00 uur): uiterste datum om geregistreerde aanvragen te wijzigen en te voltooien.",
+        "12 januari 2027: verzenddag voor seizoensarbeid in de landbouw.",
+        "9 februari 2027: verzenddag voor seizoensarbeid in toerisme en horeca.",
+        "16 februari 2027: verzenddag voor reguliere (niet-seizoensgebonden) arbeid.",
+        "18 februari 2027: verzenddag voor reguliere arbeid in de thuis- en gezinszorg."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Italien: Wiedereröffnung des Decreto-Flussi-Portals zur Bearbeitung von Anträgen vor den «Click Days»",
+     "summary": "Das italienische Innenministerium hat das Online-Portal erneut geöffnet, damit Arbeitgeber bereits ausgefüllte Anträge für ausländische Arbeitskräfte vervollständigen und korrigieren können. Die Plattform bleibt bis zum 13. Dezember 2026 zugänglich, um sich auf die offiziellen Absendetage («Click Days») vorzubereiten.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge hat das italienische Innenministerium eine teilweise Wiedereröffnung des Portals für das Decreto Flussi für die Dauer von fünf Tagen bekannt gegeben. Dadurch können Arbeitgeber, die bereits mit dem Ausfüllen von Anträgen begonnen hatten, Daten überprüfen, Fehler berichtigen und fehlende Unterlagen nachreichen. Vollständig neue Anträge können in dieser Phase jedoch nicht eingereicht werden."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Arbeitgeber in Italien, die bereits Anträge auf eine Einreise- und Arbeitserlaubnis (nulla osta) für ausländische Arbeitskräfte von außerhalb Italiens vorbereitet haben.",
+        "Marokkanische Staatsangehörige, die sich auf Saison- oder reguläre Arbeitsverträge bewerben und auf die Einreichung ihrer Unterlagen warten."
+       ]
+      },
+      {
+       "heading": "Was ist zu tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Arbeitgeber müssen sich über ihre digitale Identität (SPID) oder ihren elektronischen Personalausweis (CIE) im Portal anmelden.",
+        "Angaben auf Richtigkeit prüfen, Fehler korrigieren und Pflichtfelder vervollständigen.",
+        "Den Antrag speichern und prüfen, ob sich der Status von «DA COMPLETARE» (zu vervollständigen) auf «DA INVIARE» (versandbereit) geändert hat.",
+        "Wichtiger Hinweis: Das Vervollständigen des Antrags gilt noch nicht als Einreichung. Die tatsächliche Absendung erfolgt erst am jeweiligen branchenspezifischen «Click Day» um 09:00 Uhr morgens."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "13. Dezember 2026 (bis 20:00 Uhr): Letzte Frist zur Bearbeitung und Fertigstellung registrierter Anträge.",
+        "12. Januar 2027: Absendetag für Saisonarbeit in der Landwirtschaft.",
+        "9. Februar 2027: Absendetag für Saisonarbeit in Tourismus und Gastgewerbe.",
+        "16. Februar 2027: Absendetag für reguläre (nicht-saisonale) Arbeit.",
+        "18. Februar 2027: Absendetag für reguläre Beschäftigung in der häuslichen Pflege und Familienhilfe."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Italy: Decreto Flussi Platform Reopened to Edit Applications Ahead of Click Days",
+     "summary": "The Italian Ministry of the Interior has reopened its online portal to allow employers to complete and amend pre-filled applications for foreign workers. The platform will remain open until December 13, 2026, in preparation for the official submission dates (click days).",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the Italian Ministry of the Interior announced a partial reopening of the Decreto Flussi portal for a period of five days. This step allows employers who had previously started filling out applications to review information, correct mistakes, and attach missing documents. However, completely new applications cannot be added during this phase."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Employers in Italy who have already pre-filled entry clearance (nulla osta) applications to hire foreign workers from outside Italy.",
+        "Moroccan citizens applying for seasonal and non-seasonal work contracts who are waiting for their applications to be submitted."
+       ]
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [],
+       "bullets": [
+        "Employers must log into the portal using their digital identity (SPID) or electronic ID card (CIE).",
+        "Check data accuracy, correct errors, and complete all required fields.",
+        "Save the application and confirm that its status changes from \"DA COMPLETARE\" (to be completed) to \"DA INVIARE\" (ready to send).",
+        "Please note that completing the application now does not mean it has been submitted; actual submission takes place on the sector-specific \"click day\" at 9:00 AM."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 13, 2026 (until 8:00 PM): Final deadline to edit and finalize pre-registered applications.",
+        "January 12, 2027: Click day for seasonal agricultural work.",
+        "February 9, 2027: Click day for seasonal tourism and hotel work.",
+        "February 16, 2027: Click day for non-seasonal work.",
+        "February 18, 2027: Click day for non-seasonal work in domestic care and family assistance."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-09T21:20:16.874Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "5b671c397b09",
+   "title": "كندا: سحب جديد فـ \"Express Entry\" ودعوة 6000 شخص للإقامة الدائمة",
+   "summary": "وجهات وزارة الهجرة الكندية دعوات لـ 6000 مرشح من فئة الخبرة الكندية (CEC) باش يدفعو لطلب الإقامة الدائمة. هاد السحب عرف ارتفاع فالنقط المطلوبة اللي وصلات لـ 550 نقطة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، دارت إدارة الهجرة واللاجئين والمواطنة الكندية (IRCC) سحب جديد خاص بنظام \"Express Entry\"، وعزلات فيه 6000 مرشح من برنامج الخبرة الكندية (Canadian Experience Class - CEC) باش يحصلو على الإقامة الدائمة (PR).",
+      "النقطة الدنيا المطلوبة فهاد السحب فـ نظام الترتيب الشامل (CRS) وصلات لـ 550 نقطة، مسجلة ارتفاع بـ 31 نقطة مقارنة بالسحب السابق، وهادشي كيرجع للتغييرات الأخيرة اللي دخلات حيز التنفيذ فـ نونبر وعطات نقط إضافية للمهن ذات الأجور المرتفعة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني بهاد السحب؟",
+     "paragraphs": [],
+     "bullets": [
+      "المرشحين المسجلين فـ برنامج الخبرة الكندية (CEC).",
+      "الناس اللي جابو معدل 550 نقطة أو أكثر فـ نظام الترتيب (CRS).",
+      "المرشحين اللي فتحو الحساب ديالهم فـ \"Express Entry\" قبل 30 نونبر 2026 مع الساعة 07:58 صباحاً بتوقيت (UTC)."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير وإيلا كنتي فكندا؟",
+     "paragraphs": [],
+     "bullets": [
+      "إيلا توصلتي بالدعوة (ITA) ودفعتي ملف الإقامة الدائمة، كتقدر تطلب تصريح عمل مفتوح انتقالي (BOWP) باش تستمر فالخدمة.",
+      "إيلا دفعتي لـ (BOWP) قبل ما يسالي تصريح العمل ديالك الحالي، كتقدر تبقى خدام بنفس الشروط القانونية (maintained status) حتى يخرج القرار، بشرط تبقى داخل كندا.",
+      "إيلا كنتي باغي تطلع النقط ديالك فالسحوبات الجاية، تحسين نتايج امتحانات اللغة (بحال الإنجليزية أو الفرنسية) كيتعتبر من أسرع الطرق لربح نقط إضافية فـ (CRS)."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "9 دجنبر 2026: تاريخ إجراء هاد السحب ودعوة 6000 مرشح.",
+      "30 نونبر 2026: آخر أجل محدد لإنشاء الحساب باش يتشمل فهاد الفرز."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/EE-draw-30may-Dec.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : Nouveau tirage « Express Entry » et invitation de 6 000 personnes pour la résidence permanente",
+     "summary": "Le ministère canadien de l'Immigration a invité 6 000 candidats de la catégorie de l'expérience canadienne (CEC) à présenter une demande de résidence permanente. Ce tirage a enregistré une hausse du score minimum requis, qui a atteint 550 points.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, Immigration, Réfugiés et Citoyenneté Canada (IRCC) a procédé à un nouveau tirage au sort dans le cadre du système « Express Entry », sélectionnant 6 000 candidats du programme de la catégorie de l'expérience canadienne (Canadian Experience Class - CEC) pour obtenir la résidence permanente (PR).",
+        "Le score minimum requis au Système de classement global (CRS) lors de ce tirage s'est élevé à 550 points, enregistrant une hausse de 31 points par rapport au tirage précédent. Cette augmentation est attribuée aux récents changements entrés en vigueur en novembre, accordant des points supplémentaires aux professions à salaires élevés."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné par ce tirage ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats inscrits au programme de la catégorie de l'expérience canadienne (CEC).",
+        "Les personnes ayant obtenu un score de 550 points ou plus dans le système de classement (CRS).",
+        "Les candidats ayant créé leur profil « Express Entry » avant le 30 novembre 2026 à 07 h 58 (UTC)."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire si vous êtes au Canada ?",
+       "paragraphs": [],
+       "bullets": [
+        "Si vous avez reçu une invitation à présenter une demande (ITA) et déposé votre dossier de résidence permanente, vous pouvez demander un permis de travail ouvert transitoire (BOWP) pour continuer à travailler.",
+        "Si vous faites votre demande de BOWP avant l'expiration de votre permis de travail actuel, vous pouvez continuer à travailler sous les mêmes conditions légales (« maintained status ») jusqu'à ce qu'une décision soit rendue, à condition de rester sur le territoire canadien.",
+        "Si vous souhaitez augmenter votre score pour les prochains tirages, l'amélioration des résultats aux tests linguistiques (en anglais ou en français) constitue l'un des moyens les plus rapides de gagner des points supplémentaires au CRS."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "9 décembre 2026 : Date du tirage au sort et de l'invitation de 6 000 candidats.",
+        "30 novembre 2026 : Date limite de création de profil pour être inclus dans cette sélection."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Nuevo sorteo de «Express Entry» e invitación a 6.000 personas para la residencia permanente",
+     "summary": "El Ministerio de Inmigración de Canadá invitó a 6.000 candidatos de la categoría Canadian Experience Class (CEC) a solicitar la residencia permanente. Este sorteo registró un aumento en la puntuación exigida, que alcanzó los 550 puntos.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de medios, Inmigración, Refugiados y Ciudadanía de Canadá (IRCC) realizó un nuevo sorteo del sistema «Express Entry», en el que seleccionó a 6.000 candidatos del programa Canadian Experience Class (CEC) para obtener la residencia permanente (PR).",
+        "La puntuación mínima requerida en el Sistema de Clasificación Integral (CRS) llegó a 550 puntos, lo que supone un incremento de 31 puntos en comparación con el sorteo anterior. Esto se debe a los cambios recientes que entraron en vigor en noviembre, los cuales otorgan puntos adicionales a ocupaciones con salarios altos."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién va dirigido este sorteo?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidatos inscritos en el programa Canadian Experience Class (CEC).",
+        "Personas que alcanzaron una puntuación de 550 puntos o más en el sistema de clasificación (CRS).",
+        "Candidatos que crearon su cuenta en «Express Entry» antes del 30 de noviembre de 2026 a las 07:58 horas (UTC)."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer si estás en Canadá?",
+       "paragraphs": [],
+       "bullets": [
+        "Si recibiste la invitación (ITA) y presentaste tu solicitud de residencia permanente, puedes solicitar un permiso de trabajo abierto puente (BOWP) para seguir trabajando.",
+        "Si solicitas el BOWP antes de que expire tu permiso de trabajo actual, puedes seguir trabajando bajo las mismas condiciones legales («maintained status») hasta que se tome una decisión, siempre que permanezcas dentro de Canadá.",
+        "Si deseas subir tu puntuación para futuros sorteos, mejorar los resultados de los exámenes de idiomas (como inglés o francés) es una de las vías más rápidas para conseguir puntos extra en el CRS."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "9 de diciembre de 2026: Fecha de realización de este sorteo e invitación a 6.000 candidatos.",
+        "30 de noviembre de 2026: Fecha límite de creación del perfil para entrar en esta selección."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: Nuova estrazione «Express Entry» e invito a 6.000 persone per la residenza permanente",
+     "summary": "Il Ministero dell'Immigrazione canadese ha invitato 6.000 candidati della categoria Canadian Experience Class (CEC) a richiedere la residenza permanente. L'estrazione ha visto un aumento del punteggio richiesto, salito a 550 punti.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, Immigration, Refugees and Citizenship Canada (IRCC) ha effettuato una nuova estrazione tramite il sistema «Express Entry», selezionando 6.000 candidati del programma Canadian Experience Class (CEC) per ottenere la residenza permanente (PR).",
+        "Il punteggio minimo richiesto nel Comprehensive Ranking System (CRS) ha raggiunto i 550 punti, segnando un aumento di 31 punti rispetto all'estrazione precedente. Questo rialzo è dovuto alle recenti modifiche entrate in vigore a novembre, che attribuiscono punteggi aggiuntivi alle professioni con retribuzioni elevate."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda questa estrazione?",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati registrati nel programma Canadian Experience Class (CEC).",
+        "Chi ha ottenuto un punteggio pari o superiore a 550 punti nel sistema di graduatoria (CRS).",
+        "I candidati che hanno aperto il proprio profilo su «Express Entry» prima del 30 novembre 2026 alle 07:58 (UTC)."
+       ]
+      },
+      {
+       "heading": "Cosa fare se ti trovi in Canada?",
+       "paragraphs": [],
+       "bullets": [
+        "Se hai ricevuto l'invito (ITA) e hai inoltrato la domanda per la residenza permanente, puoi richiedere un permesso di lavoro aperto transitorio (BOWP) per continuare a lavorare.",
+        "Se fai domanda per il BOWP prima della scadenza del tuo attuale permesso di lavoro, puoi continuare a lavorare con lo stesso status legale («maintained status») fino alla decisione, a condizione di rimanere in Canada.",
+        "Se desideri migliorare il tuo punteggio per le prossime estrazioni, perfezionare i risultati dei test linguistici (come inglese o francese) rappresenta uno dei metodi più rapidi per ottenere punti aggiuntivi nel CRS."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "9 dicembre 2026: Data in cui si è tenuta l'estrazione con l'invito a 6.000 candidati.",
+        "30 novembre 2026: Termine ultimo fissato per la creazione del profilo per essere inclusi in questa selezione."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Nieuwe «Express Entry»-trekking en uitnodiging aan 6.000 personen voor permanent verblijf",
+     "summary": "Het Canadese ministerie van Immigratie heeft 6.000 kandidaten uit de categorie Canadian Experience Class (CEC) uitgenodigd om een aanvraag voor permanent verblijf in te dienen. De minimumscore steeg tijdens deze ronde naar 550 punten.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft Immigration, Refugees and Citizenship Canada (IRCC) een nieuwe trekking gehouden binnen het «Express Entry»-systeem. Daarbij werden 6.000 kandidaten uit het Canadian Experience Class (CEC)-programma geselecteerd voor een permanente verblijfsvergunning (PR).",
+        "De minimaal vereiste score in het Comprehensive Ranking System (CRS) kwam uit op 550 punten, een stijging van 31 punten ten opzichte van de vorige trekking. Deze toename is het gevolg van recente wijzigingen die in november van kracht werden en extra punten toekennen aan beroepen met hoge salarissen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt in aanmerking voor deze trekking?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten die zijn ingeschreven in het Canadian Experience Class (CEC)-programma.",
+        "Mensen met een score van 550 punten of meer in het CRS-rangschikkingssysteem.",
+        "Kandidaten die hun «Express Entry»-profiel vóór 30 november 2026 om 07:58 uur (UTC) hebben aangemaakt."
+       ]
+      },
+      {
+       "heading": "Wat moet je doen als je in Canada bent?",
+       "paragraphs": [],
+       "bullets": [
+        "Als je een uitnodiging (ITA) hebt ontvangen en je aanvraag voor permanent verblijf hebt ingediend, kun je een overbruggende open werkvergunning (BOWP) aanvragen om te blijven werken.",
+        "Als je de BOWP aanvraagt voordat je huidige werkvergunning verloopt, mag je onder dezelfde wettelijke voorwaarden blijven werken («maintained status») totdat er een besluit is genomen, mits je in Canada blijft.",
+        "Wil je je score voor toekomstige trekkingen verhogen, dan is het verbeteren van je taaltoetsresultaten (zoals Engels of Frans) een van de snelste manieren om extra CRS-punten te behalen."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "9 december 2026: Datum van de trekking waarin 6.000 kandidaten zijn uitgenodigd.",
+        "30 november 2026: Uiterste datum waarop het profiel moet zijn aangemaakt om mee te dingen in deze ronde."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Neue „Express Entry“-Ziehung und Einladung von 6.000 Personen zur dauerhaften Aufenthaltsgenehmigung",
+     "summary": "Das kanadische Einwanderungsministerium hat 6.000 Kandidaten der Canadian Experience Class (CEC) eingeladen, einen Antrag auf dauerhaften Aufenthalt zu stellen. Die Mindestpunktzahl stieg bei dieser Ziehung auf 550 Punkte.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge hat die kanadische Einwanderungsbehörde (Immigration, Refugees and Citizenship Canada – IRCC) eine neue Ziehung im „Express Entry“-System durchgeführt und dabei 6.000 Kandidaten aus dem Programm Canadian Experience Class (CEC) für den dauerhaften Aufenthalt (PR) ausgewählt.",
+        "Die erforderliche Mindestpunktzahl im Comprehensive Ranking System (CRS) lag bei dieser Ziehung bei 550 Punkten, was einem Anstieg von 31 Punkten im Vergleich zur vorherigen Ziehung entspricht. Zurückzuführen ist dies auf kürzliche Änderungen, die im November in Kraft traten und Berufen mit hohen Gehältern zusätzliche Punkte einbringen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wen betrifft diese Ziehung?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten, die im Programm Canadian Experience Class (CEC) registriert sind.",
+        "Personen, die eine Punktzahl von 550 Punkten oder mehr im CRS-Rangsystem erreicht haben.",
+        "Kandidaten, die ihr „Express Entry“-Profil vor dem 30. November 2026 um 07:58 Uhr (UTC) erstellt haben."
+       ]
+      },
+      {
+       "heading": "Was ist zu tun, wenn Sie sich in Kanada aufhalten?",
+       "paragraphs": [],
+       "bullets": [
+        "Wenn Sie eine Einladung zur Bewerbung (ITA) erhalten und Ihren Antrag auf Daueraufenthalt eingereicht haben, können Sie eine überbrückende offene Arbeitserlaubnis (BOWP) beantragen, um weiterarbeiten zu können.",
+        "Wenn Sie die BOWP vor Ablauf Ihrer aktuellen Arbeitserlaubnis beantragen, können Sie unter denselben rechtlichen Bedingungen weiterarbeiten („maintained status“), bis eine Entscheidung fällt, sofern Sie in Kanada bleiben.",
+        "Wenn Sie Ihre Punktzahl für künftige Runden erhöhen möchten, gehört die Verbesserung der Ergebnisse bei Sprachtests (wie Englisch oder Französisch) zu den schnellsten Wegen, zusätzliche CRS-Punkte zu sammeln."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "9. Dezember 2026: Datum der Ziehung und Einladung der 6.000 Kandidaten.",
+        "30. November 2026: Stichtag für die Profilerstellung, um in dieser Ziehung berücksichtigt zu werden."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: New \"Express Entry\" Draw and Invitation of 6,000 Candidates for Permanent Residency",
+     "summary": "The Canadian immigration ministry has issued invitations to 6,000 Canadian Experience Class (CEC) candidates to apply for permanent residence. This draw saw the required score increase to 550 points.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, Immigration, Refugees and Citizenship Canada (IRCC) conducted a new draw under the \"Express Entry\" system, issuing invitations to 6,000 candidates from the Canadian Experience Class (CEC) program to obtain permanent residence (PR).",
+        "The minimum Comprehensive Ranking System (CRS) score required in this draw reached 550 points, an increase of 31 points compared to the previous draw. This increase is attributed to recent changes implemented in November that grant additional points to high-wage occupations."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible under this draw?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidates registered under the Canadian Experience Class (CEC) program.",
+        "Applicants who scored 550 points or higher in the CRS ranking system.",
+        "Candidates who created their \"Express Entry\" profile before November 30, 2026, at 07:58 AM (UTC)."
+       ]
+      },
+      {
+       "heading": "What should you do if you are in Canada?",
+       "paragraphs": [],
+       "bullets": [
+        "If you received an Invitation to Apply (ITA) and submitted your permanent residence application, you can apply for a Bridging Open Work Permit (BOWP) to keep working.",
+        "If you apply for a BOWP before your current work permit expires, you can continue working under the same legal conditions (\"maintained status\") until a decision is made, provided you stay inside Canada.",
+        "If you want to raise your score for upcoming draws, improving your language test results (such as English or French) is one of the fastest ways to gain extra CRS points."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 9, 2026: Date of this draw and the issuance of invitations to 6,000 candidates.",
+        "November 30, 2026: Profile creation cutoff date to be included in this selection round."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-09T21:22:09.653Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "1f35a77bec5d",
+   "title": "أمريكا: توضيحات جديدة ومشددة بخصوص تبديل العنوان عند إدارة الهجرة (USCIS)",
+   "summary": "إدارة الهجرة الأمريكية (USCIS) حطات تعليمات جديدة كتوضح كيفاش الأجانب خاصهم يعلموها إيلا بدلو سكنهم، وأكدات بلي تبديل العنوان فالبوسطة ماكافيش. عدم التبليغ فـ 10 أيام يقدر يعرض صاحبو لغرامة، حبس، ولا حتى الترحيل.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حدّثات إدارة خدمات المواطنة والهجرة الأمريكية (USCIS) الدليل الإداري ديالها بخصوص شروط الإبلاغ عن تغيير العنوان. الإدارة وضحات أنها ما كتعترفش بأي تغيير ديال العنوان تدفع لإدارات أخرى بحال مصلحة البريد الأمريكية (USPS)، وخاص التبليغ يدار مباشرة عندها عبر مساطرها الخاصة.",
+      "وحسب هاد التوجيهات، عدم التبليغ عن تبديل العنوان كيتعتبر جنحة قانونية كتعاقب عليها القوانين بغرامة كتوصل لـ 5,000 دولار، ولا الحبس حتى لـ 30 يوم، أو بجوج، وممكن يتسبب حتى فإجراءات الترحيل."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني بهاد القرار؟",
+     "paragraphs": [],
+     "bullets": [
+      "جميع الأجانب اللي مقيمين فـ ميريكان، سواء عندهم طلبات معلقة (pending cases) عند الهجرة ولا ما عندهمش.",
+      "الأشخاص اللي جالسين فـ ميريكان لمدة 30 يوم ولا أكثر (بما فيهم زوار برنامج الإعفاء من التأشيرة).",
+      "الاستثناء الوحيد كينطبق على الدبلوماسيين وموظفي المنظمات الدولية (فيزا A و G)، والناس اللي جالسين فميريكان أقل من 30 يوم."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "خاصك تبلغ إدارة (USCIS) بعنوانك الجديد فظرف 10 أيام من تاريخ التغيير.",
+      "ما تعولش على تغيير العنوان فالبوسطة (USPS)، لحقاش إدارة الهجرة ما كتاخدش بيه.",
+      "تقدر تبدل العنوان دغيا وبشكل رسمي عن طريق الحساب الإلكتروني ديالك فموقع (USCIS online account) باش التحديث يدوز فالحين وما يضيعوش ليك المراسلات والوثائق المهمة."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "هاد الدليل التوجيهي الجديد كيدخل حيز التنفيذ رسمياً نهار 8 يناير 2027."
+     ]
+    }
+   ],
+   "image": null,
+   "translations": {
+    "fr": {
+     "title": "États-Unis : Nouvelles consignes strictes concernant le changement d'adresse auprès des services d'immigration (USCIS)",
+     "summary": "L'Agence américaine de la citoyenneté et de l'immigration (USCIS) a publié de nouvelles directives précisant la procédure à suivre par les ressortissants étrangers pour signaler un déménagement, insistant sur le fait qu'un changement d'adresse auprès de la poste ne suffit pas. Le non-signalement dans un délai de 10 jours peut entraîner une amende, une peine de prison, voire l'expulsion.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Les services de la citoyenneté et de l'immigration des États-Unis (USCIS) ont mis à jour leur manuel administratif concernant les obligations de déclaration de changement d'adresse. L'agence a précisé qu'elle ne prenait pas en compte les changements d'adresse transmis à d'autres organismes, tels que le service postal américain (USPS), et que la notification devait être faite directement auprès d'elle via ses propres démarches.",
+        "Selon ces directives, l'omission de déclarer un changement d'adresse est considérée comme un délit passible d'une amende pouvant atteindre 5 000 dollars, d'une peine de prison allant jusqu'à 30 jours, ou des deux, et peut également déboucher sur une procédure d'expulsion."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné par cette décision ?",
+       "paragraphs": [],
+       "bullets": [
+        "Tous les ressortissants étrangers résidant aux États-Unis, qu'ils aient ou non des dossiers en cours (pending cases) auprès de l'USCIS.",
+        "Toute personne séjournant aux États-Unis pour une durée de 30 jours ou plus (y compris les visiteurs dans le cadre du programme d'exemption de visa).",
+        "La seule exception s'applique aux diplomates et membres d'organisations internationales (visas A et G), ainsi qu'aux personnes séjournant aux États-Unis moins de 30 jours."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Vous devez impérativement notifier votre nouvelle adresse à l'USCIS dans un délai de 10 jours à compter du déménagement.",
+        "Ne comptez pas sur le changement d'adresse auprès de la poste (USPS), car l'administration de l'immigration n'en tient pas compte.",
+        "Vous pouvez mettre à jour votre adresse rapidement et officiellement via votre compte en ligne (USCIS online account), garantissant une prise en compte immédiate pour ne pas perdre vos courriers et documents importants."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Ces nouvelles directives entreront officiellement en vigueur le 8 janvier 2027."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "EE. UU.: Nuevas y estrictas aclaraciones sobre el cambio de dirección ante el servicio de inmigración (USCIS)",
+     "summary": "El Servicio de Ciudadanía e Inmigración de Estados Unidos (USCIS) ha emitido nuevas directrices que aclaran cómo los extranjeros deben notificar un cambio de residencia, advirtiendo de que cambiar la dirección en Correos no es suficiente. No informar en un plazo de 10 días puede conllevar multas, prisión o incluso la deportación.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "El Servicio de Ciudadanía e Inmigración de los Estados Unidos (USCIS) ha actualizado su manual de políticas respecto a los requisitos para notificar un cambio de dirección. El organismo aclaró que no reconoce las modificaciones de domicilio tramitadas ante otras entidades como el Servicio Postal estadounidense (USPS), y que el aviso debe realizarse directamente ante USCIS mediante sus procedimientos establecidos.",
+        "Según estas instrucciones, no notificar el cambio de dirección se considera un delito menor sancionado por ley con multas de hasta 5.000 dólares, penas de prisión de hasta 30 días, o ambas, e incluso podría derivar en un proceso de deportación."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién afecta esta medida?",
+       "paragraphs": [],
+       "bullets": [
+        "A todos los ciudadanos extranjeros que residan en Estados Unidos, tengan o no solicitudes pendientes (pending cases) ante USCIS.",
+        "A las personas que permanezcan en Estados Unidos durante 30 días o más (incluidos los visitantes del Programa de Exención de Visado).",
+        "La única excepción contempla a diplomáticos y empleados de organismos internacionales (visados A y G), así como a quienes permanezcan en el país menos de 30 días."
+       ]
+      },
+      {
+       "heading": "¿Qué debe hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Debe informar a USCIS sobre su nueva dirección en un plazo máximo de 10 días desde la fecha del traslado.",
+        "No confíe únicamente en el cambio de dirección postal ante USPS, ya que inmigración no lo acepta.",
+        "Puede actualizar su domicilio de manera rápida y oficial a través de su cuenta en línea (USCIS online account), garantizando una actualización instantánea para no perder correspondencia ni documentos importantes."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Esta nueva guía entrará en vigor de forma oficial el 8 de enero de 2027."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "USA: Nuovi e severi chiarimenti sul cambio di indirizzo presso l'ufficio immigrazione (USCIS)",
+     "summary": "L'Ufficio per la cittadinanza e l'immigrazione degli Stati Uniti (USCIS) ha pubblicato nuove linee guida su come i cittadini stranieri devono notificare il cambio di residenza, specificando che la variazione presso le poste non è sufficiente. La mancata notifica entro 10 giorni può comportare multe, carcere o persino l'espulsione.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "L'Ufficio per la cittadinanza e l'immigrazione degli Stati Uniti (USCIS) ha aggiornato il proprio manuale amministrativo in merito all'obbligo di comunicazione del cambio di indirizzo. L'agenzia ha chiarito di non riconoscere le modifiche comunicate ad altri enti, come il servizio postale statunitense (USPS), e che la segnalazione deve avvenire direttamente presso l'USCIS tramite le sue procedure dedicate.",
+        "In base a queste disposizioni, la mancata comunicazione del cambio di indirizzo è considerata un reato minore punibile con una multa fino a 5.000 dollari, l'arresto fino a 30 giorni, o entrambi, e può condurre all'avvio di procedimenti di espulsione."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda questa decisione?",
+       "paragraphs": [],
+       "bullets": [
+        "Tutti i cittadini stranieri residenti negli Stati Uniti, a prescindere dal fatto che abbiano o meno pratiche pendenti (pending cases) presso l'USCIS.",
+        "Chiunque soggiorni negli Stati Uniti per 30 giorni o più (compresi i visitatori del programma di esenzione dal visto).",
+        "L'unica eccezione riguarda diplomatici e funzionari di organizzazioni internazionali (visti A e G), nonché le persone che soggiornano negli Stati Uniti per meno di 30 giorni."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "È obbligatorio comunicare il nuovo indirizzo all'USCIS entro 10 giorni dall'avvenuto trasferimento.",
+        "Non bisogna fare affidamento sul cambio di indirizzo postale con USPS, poiché non viene preso in considerazione dall'immigrazione.",
+        "È possibile aggiornare i propri dati rapidamente e ufficialmente tramite il proprio account telematico (USCIS online account), consentendo un aggiornamento istantaneo ed evitando lo smarrimento di comunicazioni e documenti importanti."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "Queste nuove linee guida entreranno ufficialmente in vigore l'8 gennaio 2027."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "VS: Nieuwe en strengere richtlijnen rond adreswijzigingen bij de immigratiedienst (USCIS)",
+     "summary": "De Amerikaanse immigratiedienst (USCIS) heeft nieuwe instructies gepubliceerd over de manier waarop buitenlanders een verhuizing moeten doorgeven. De dienst benadrukt dat een adreswijziging bij de post niet volstaat. Wie dit niet binnen 10 dagen meldt, riskeert een boete, gevangenisstraf of zelfs uitzetting.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Amerikaanse dienst voor staatsburgerschap en immigratie (USCIS) heeft zijn administratieve handleiding met betrekking tot het doorgeven van adreswijzigingen bijgewerkt. De instantie verduidelijkte dat zij adreswijzigingen die bij andere diensten zijn ingediend, zoals de Amerikaanse postdienst (USPS), niet erkent. Meldingen moeten rechtstreeks bij USCIS via de eigen procedures worden gedaan.",
+        "Volgens deze richtlijnen wordt het niet melden van een adreswijziging beschouwd als een overtreding waarop een boete tot 5.000 dollar, een gevangenisstraf van maximaal 30 dagen of beide staat. Het kan bovendien leiden tot uitzettingsprocedures."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Voor wie geldt dit besluit?",
+       "paragraphs": [],
+       "bullets": [
+        "Alle buitenlanders die in de Verenigde Staten verblijven, ongeacht of zij lopende aanvragen (pending cases) hebben bij de immigratiedienst of niet.",
+        "Personen die 30 dagen of langer in de Verenigde Staten verblijven (inclusief reizigers onder het visumvrijstellingsprogramma).",
+        "De enige uitzondering geldt voor diplomaten en medewerkers van internationale organisaties (A- en G-visums), en personen die minder dan 30 dagen in de VS verblijven."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "U moet uw nieuwe adres binnen 10 dagen na de verhuizing aan USCIS doorgeven.",
+        "Vertrouw niet op een adreswijziging bij het postkantoor (USPS), want de immigratiedienst accepteert dit niet.",
+        "U kunt uw adres snel en officieel aanpassen via uw online profiel (USCIS online account), zodat de update direct wordt verwerkt en u geen belangrijke post of documenten misloopt."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "Deze nieuwe richtlijn treedt officieel in werking op 8 januari 2027."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "USA: Neue und verschärfte Vorgaben zur Adressänderung bei der Einwanderungsbehörde (USCIS)",
+     "summary": "Die US-Einwanderungsbehörde (USCIS) hat neue Richtlinien zur Meldepflicht bei Wohnortwechseln für Ausländer herausgegeben und betont, dass eine Adressänderung bei der Post nicht ausreicht. Wer den Umzug nicht innerhalb von 10 Tagen meldet, riskiert Geldstrafen, Haft oder sogar die Ausweisung.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Die US-Bürgerschafts- und Einwanderungsbehörde (USCIS) hat ihr Handbuch zu den Meldepflichten bei Adressänderungen aktualisiert. Die Behörde stellte klar, dass Adressänderungen, die bei anderen Stellen wie dem United States Postal Service (USPS) eingereicht wurden, nicht anerkannt werden. Die Meldung muss direkt über die offiziellen Verfahren der USCIS erfolgen.",
+        "Nach diesen Vorgaben gilt das Versäumnis, eine Adressänderung anzuzeigen, als Vergehen, das mit Geldstrafen von bis zu 5.000 US-Dollar, Freiheitsstrafen von bis zu 30 Tagen oder beidem geahndet werden kann. Zudem können Ausweisungsverfahren eingeleitet werden."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist von dieser Regelung betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Alle in den USA lebenden ausländischen Staatsangehörigen, unabhängig davon, ob sie anhängige Verfahren (pending cases) bei der Einwanderungsbehörde haben oder nicht.",
+        "Personen, die sich 30 Tage oder länger in den USA aufhalten (einschließlich Besuchern im Rahmen des Visa-Waiver-Programms).",
+        "Die einzige Ausnahme gilt für Diplomaten und Bedienstete internationaler Organisationen (Visa A und G) sowie Personen, die sich weniger als 30 Tage in den USA aufhalten."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Sie müssen der USCIS Ihre neue Adresse innerhalb von 10 Tagen nach dem Umzug mitteilen.",
+        "Verlassen Sie sich keinesfalls auf einen Nachsendeauftrag bei der Post (USPS), da die Einwanderungsbehörde diesen nicht berücksichtigt.",
+        "Sie können Ihre Adresse schnell und offiziell über Ihr Online-Konto (USCIS online account) aktualisieren, damit die Änderung sofort wirksam wird und wichtige Dokumente nicht verloren gehen."
+       ]
+      },
+      {
+       "heading": "Wichtige Daten",
+       "paragraphs": [],
+       "bullets": [
+        "Diese neue Richtlinie tritt offiziell am 8. Januar 2027 in Kraft."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "US: New and Strict Clarifications on Address Changes with Immigration (USCIS)",
+     "summary": "U.S. Citizenship and Immigration Services (USCIS) has issued new guidance clarifying how foreign nationals must report changes of address, emphasizing that updating an address with the post office is not sufficient. Failing to report within 10 days can result in fines, imprisonment, or even deportation.",
+     "sections": [
+      {
+       "heading": "What Happened?",
+       "paragraphs": [
+        "U.S. Citizenship and Immigration Services (USCIS) has updated its Policy Manual regarding address change reporting requirements. The agency clarified that it does not recognize address changes submitted to other entities, such as the U.S. Postal Service (USPS), and that notifications must be made directly to USCIS through its designated procedures.",
+        "Under these guidelines, failure to report an address change is considered a misdemeanor punishable by a fine of up to $5,000, imprisonment for up to 30 days, or both, and may even lead to deportation proceedings."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who Is Affected by This Decision?",
+       "paragraphs": [],
+       "bullets": [
+        "All foreign nationals residing in the United States, whether they have pending cases with USCIS or not.",
+        "Individuals staying in the United States for 30 days or more (including visitors under the Visa Waiver Program).",
+        "The only exception applies to diplomats and international organization staff (A and G visas), as well as individuals staying in the U.S. for less than 30 days."
+       ]
+      },
+      {
+       "heading": "What Must You Do?",
+       "paragraphs": [],
+       "bullets": [
+        "You must report your new address to USCIS within 10 days of moving.",
+        "Do not rely on an address change with the post office (USPS), as USCIS does not accept it.",
+        "You can update your address quickly and officially through your USCIS online account to ensure immediate processing and avoid missing important notices and documents."
+       ]
+      },
+      {
+       "heading": "Important Dates",
+       "paragraphs": [],
+       "bullets": [
+        "This new policy guidance officially takes effect on January 8, 2027."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "US"
+   ],
+   "status": "official",
+   "priority": 2,
+   "date": "2026-12-09T21:25:35.785Z",
+   "officialUrl": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
+   "videoId": null
+  },
   {
    "id": "4cabcb44bb6e",
    "title": "كندا: تحديث جديد فـ مُدد معالجة طلبات الإقامة الدائمة والجنسية",
