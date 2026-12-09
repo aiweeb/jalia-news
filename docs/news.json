@@ -1,7 +1,321 @@
 {
- "updatedAt": "2026-12-08T18:50:12.146Z",
- "count": 8,
+ "updatedAt": "2026-12-09T05:56:18.394Z",
+ "count": 9,
  "items": [
+  {
+   "id": "4cabcb44bb6e",
+   "title": "كندا: تحديث جديد فـ مُدد معالجة طلبات الإقامة الدائمة والجنسية",
+   "summary": "نشرات إدارة الهجرة الكندية تحديث جديد لمدد الانتظار الخاصة بطلبات الإقامة الدائمة والجنسية، مع تسجيل تحسن فبعض برامج لمّ الشمل العائلي.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب معطيات رسمية جديدة تحينات فـ 7 دجنبر، كشفت إدارة الهجرة الكندية (IRCC) على التقديرات الجديدة للوقت اللي كياخدو معالجة طلبات الإقامة الدائمة (Permanent Residence) والجنسية. التحديث بيّن تحسن ملحوظ فبعض برامج لمّ الشمل العائلي، بينما بقات برامج الهجرة الاقتصادية مستقرة عموماً باستثناء تغييرات طفيفة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الناس اللي دفعو ولا معولين يدفعو على الإقامة الدائمة عبر برامج (Express Entry) بحال (CEC) و(FSWP).",
+      "العائلات اللي دايرين طلبات الكفالة ولمّ الشمل (Sponsoring) للأزواج، الآباء أو الأجداد.",
+      "المرشحين عبر برامج المقاطعات (PNP) وبرامج الهجرة الخاصة بكيبيك.",
+      "الناس اللي كيتسناو البت فـ طلبات الحصول على الجنسية الكندية."
+     ]
+    },
+    {
+     "heading": "شنو تبدل فالأوقات؟",
+     "paragraphs": [],
+     "bullets": [
+      "كفالة الآباء والأجداد (PGP) خارج كيبيك: هبط وقت الانتظار لشهرين، ووصل دابا لـ 24 شهر.",
+      "كفالة الزوج أو الزوجة خارج كندا: نقص بشهر ورجع 18 شهر (وفـ داخل كندا باقي مستقر فـ 27 شهر).",
+      "الدخول السريع (Express Entry): المدة باقية مستقرة فـ 6 أشهر لأصحاب الخبرة الكندية (CEC)، و9 أشهر للعمال المهرة الفيدراليين (FSWP).",
+      "برامج ترشيح المقاطعات العادية (Base PNP): تزاد فيها شهر، ووصلات لـ 13 شهر، بينما المرتبطة بـ Express Entry باقية فـ 7 أشهر.",
+      "برامج كيبيك: برنامج العمال المهرة (PSTQ) بقى فـ 11 شهر، ولمّ شمل الأزواج فـ حدود 33 إلى 34 شهر.",
+      "طلبات الجنسية الكندية: وقت المعالجة بقى مستقر فـ 12 شهر."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "إلا كنتي مقيم فـ كندا وكتتسنى القرار فـ طلب الإقامة الدائمة، تقدر تكون مؤهل لطلب تصريح عمل مفتوح مؤقت (BOWP) باش تستمر فالخدمة بشكل قانوني.",
+      "من الضروري تدفع طلب تصريح العمل (BOWP) قبل ما يسالي تصريح العمل الحالي ديالك، باش تحافظ على الوضع القانوني (Maintained status) حتى يخرج القرار ديال الهجرة."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/December-PR-CIT-processing-times.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : nouvelle mise à jour des délais de traitement des demandes de résidence permanente et de citoyenneté",
+     "summary": "L'immigration canadienne a publié une nouvelle mise à jour des délais d'attente pour les demandes de résidence permanente et de citoyenneté, avec une amélioration constatée dans certains programmes de regroupement familial.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon de nouvelles données officielles mises à jour le 7 décembre, Immigration, Réfugiés et Citoyenneté Canada (IRCC) a dévoilé les nouvelles estimations de délais pour le traitement des demandes de résidence permanente (Permanent Residence) et de citoyenneté. Cette mise à jour montre une amélioration notable pour certains programmes de regroupement familial, tandis que les filières d'immigration économique restent globalement stables, à quelques légères variations près."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes ayant déposé ou prévoyant de déposer une demande de résidence permanente via les programmes d'Entrée express (Express Entry) tels que le CEC et le FSWP.",
+        "Les familles ayant déposé des demandes de parrainage et de regroupement familial (Sponsoring) pour les conjoints, les parents ou les grands-parents.",
+        "Les candidats des programmes des candidats des provinces (PNP) et des programmes d'immigration du Québec.",
+        "Les personnes en attente d'une décision concernant leur demande de citoyenneté canadienne."
+       ]
+      },
+      {
+       "heading": "Qu'est-ce qui a changé dans les délais ?",
+       "paragraphs": [],
+       "bullets": [
+        "Parrainage des parents et grands-parents (PGP) hors Québec : le délai d'attente a diminué de 2 mois pour atteindre désormais 24 mois.",
+        "Parrainage de l'époux ou de l'épouse hors du Canada : réduit d'un mois, il est passé à 18 mois (à l'intérieur du Canada, il reste stable à 27 mois).",
+        "Entrée express (Express Entry) : le délai reste stable à 6 mois pour la Catégorie de l'expérience canadienne (CEC) et à 9 mois pour le Programme des travailleurs qualifiés (fédéral) (FSWP).",
+        "Programmes provinciaux classiques (Base PNP) : augmentation d'un mois, passant à 13 mois, tandis que ceux alignés sur Express Entry restent à 7 mois.",
+        "Programmes du Québec : le Programme de sélection des travailleurs qualifiés (PSTQ) reste à 11 mois, et le regroupement d'époux se situe entre 33 et 34 mois.",
+        "Demandes de citoyenneté canadienne : le délai de traitement reste stable à 12 mois."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Si vous résidez au Canada en attente d'une décision sur votre demande de résidence permanente, vous pourriez être admissible à un permis de travail ouvert transitoire (BOWP) pour continuer à travailler légalement.",
+        "Il est essentiel de présenter la demande de permis de travail (BOWP) avant l'expiration de votre permis de travail actuel afin de conserver votre statut légal conservé (Maintained status) jusqu'à ce que la décision d'immigration soit rendue."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: nueva actualización en los tiempos de tramitación de residencia permanente y ciudadanía",
+     "summary": "Inmigración de Canadá ha publicado una nueva actualización de los tiempos de espera para las solicitudes de residencia permanente y ciudadanía, registrándose mejoras en algunos programas de reunificación familiar.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según los nuevos datos oficiales actualizados el 7 de diciembre, el departamento de inmigración canadiense (IRCC) ha publicado las nuevas estimaciones de los plazos de tramitación para las solicitudes de residencia permanente (Permanent Residence) y ciudadanía. La actualización refleja una mejora notable en ciertos programas de reunificación familiar, mientras que los programas de inmigración económica se mantienen generalmente estables con solo ligeras variaciones."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién va dirigido?",
+       "paragraphs": [],
+       "bullets": [
+        "A las personas que hayan solicitado o tengan previsto solicitar la residencia permanente a través de programas de Express Entry como CEC y FSWP.",
+        "A las familias con solicitudes de patrocinio y reagrupación familiar (Sponsoring) para cónyuges, padres o abuelos.",
+        "A los candidatos a través de programas de nominación provincial (PNP) y programas de inmigración específicos de Quebec.",
+        "A las personas a la espera de una resolución sobre su solicitud de ciudadanía canadiense."
+       ]
+      },
+      {
+       "heading": "¿Qué cambios hay en los tiempos de espera?",
+       "paragraphs": [],
+       "bullets": [
+        "Patrocinio de padres y abuelos (PGP) fuera de Quebec: el tiempo de espera se ha reducido en 2 meses, situándose ahora en 24 meses.",
+        "Patrocinio de cónyuge fuera de Canadá: se redujo en un mes y se sitúa en 18 meses (dentro de Canadá continúa estable en 27 meses).",
+        "Express Entry: el tiempo sigue estable en 6 meses para la Clase de Experiencia Canadiense (CEC) y en 9 meses para trabajadores calificados federales (FSWP).",
+        "Programas de nominación provincial tradicionales (Base PNP): han aumentado un mes, alcanzando los 13 meses, mientras que los vinculados a Express Entry se mantienen en 7 meses.",
+        "Programas de Quebec: el programa de trabajadores calificados (PSTQ) se mantiene en 11 meses, y la reagrupación conyugal entre 33 y 34 meses.",
+        "Solicitudes de ciudadanía canadiense: el tiempo de tramitación se mantiene estable en 12 meses."
+       ]
+      },
+      {
+       "heading": "¿Qué debe hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Si reside en Canadá y está esperando una decisión sobre su solicitud de residencia permanente, podría ser elegible para un permiso de trabajo abierto puente (BOWP) para seguir trabajando legalmente.",
+        "Es fundamental solicitar el permiso de trabajo (BOWP) antes de que expire su permiso de trabajo actual para mantener el estatus legal conservado (Maintained status) hasta que se emita la decisión de inmigración."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: nuovo aggiornamento sui tempi di elaborazione delle domande di residenza permanente e cittadinanza",
+     "summary": "L'immigrazione canadese ha pubblicato un nuovo aggiornamento sui tempi di attesa per le domande di residenza permanente e cittadinanza, con miglioramenti in alcuni programmi di ricongiungimento familiare.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo i nuovi dati ufficiali aggiornati al 7 dicembre, il dipartimento dell'immigrazione canadese (IRCC) ha reso note le nuove stime sui tempi di elaborazione per le domande di residenza permanente (Permanent Residence) e di cittadinanza. L'aggiornamento mostra un miglioramento significativo in alcuni programmi di ricongiungimento familiare, mentre i canali di immigrazione economica rimangono sostanzialmente stabili, salvo lievi variazioni."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Le persone che hanno fatto domanda o intendono richiederla tramite i programmi Express Entry come CEC e FSWP.",
+        "Le famiglie che hanno presentato domande di sponsorizzazione e ricongiungimento (Sponsoring) per coniugi, genitori o nonni.",
+        "I candidati tramite i programmi di nomina provinciale (PNP) e i programmi di immigrazione specifici del Quebec.",
+        "Le persone in attesa di decisione sulla domanda di cittadinanza canadese."
+       ]
+      },
+      {
+       "heading": "Cosa è cambiato nei tempi?",
+       "paragraphs": [],
+       "bullets": [
+        "Sponsorizzazione di genitori e nonni (PGP) fuori dal Quebec: il tempo di attesa è sceso di 2 mesi, arrivando ora a 24 mesi.",
+        "Sponsorizzazione del coniuge fuori dal Canada: è diminuito di un mese, passando a 18 mesi (all'interno del Canada resta stabile a 27 mesi).",
+        "Express Entry: la tempistica resta stabile a 6 mesi per l'esperienza canadese (CEC) e a 9 mesi per i lavoratori qualificati federali (FSWP).",
+        "Programmi provinciali ordinari (Base PNP): sono aumentati di un mese, arrivando a 13 mesi, mentre quelli legati a Express Entry rimangono a 7 mesi.",
+        "Programmi del Quebec: il programma per lavoratori qualificati (PSTQ) rimane a 11 mesi, e il ricongiungimento tra coniugi si attesta tra 33 e 34 mesi.",
+        "Domande di cittadinanza canadese: il tempo di elaborazione resta invariato a 12 mesi."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Se risiedi in Canada e sei in attesa di una decisione sulla richiesta di residenza permanente, potresti avere diritto a richiedere un permesso di lavoro aperto temporaneo (BOWP) per continuare a lavorare legalmente.",
+        "È fondamentale presentare la domanda per il permesso di lavoro (BOWP) prima della scadenza del permesso attuale, così da mantenere lo status legale (Maintained status) fino alla decisione definitiva sull'immigrazione."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: nieuwe update van verwerkingstijden voor permanente verblijfsvergunning en staatsburgerschap",
+     "summary": "De Canadese immigratiedienst heeft een nieuwe update gepubliceerd over de wachttijden voor permanente verblijfsvergunningen en staatsburgerschap, met verbeteringen in enkele programma's voor gezinshereniging.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens nieuwe officiële gegevens, bijgewerkt op 7 december, heeft de Canadese immigratiedienst (IRCC) de nieuwe geschatte verwerkingstijden bekendgemaakt voor aanvragen van permanente verblijfsvergunningen (Permanent Residence) en staatsburgerschap. De update toont een merkbare verbetering in bepaalde programma's voor gezinshereniging, terwijl de economische immigratiekanalen over het algemeen stabiel zijn gebleven, op enkele kleine wijzigingen na."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Voor wie geldt dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Mensen die een aanvraag hebben ingediend of willen indienen voor permanent verblijf via Express Entry-programma's zoals CEC en FSWP.",
+        "Gezinnen met aanvragen voor sponsoring en gezinshereniging (Sponsoring) voor partners, ouders of grootouders.",
+        "Kandidaten via provinciale nominatieprogramma's (PNP) en immigratieprogramma's van Quebec.",
+        "Mensen die wachten op een besluit over hun aanvraag voor het Canadese staatsburgerschap."
+       ]
+      },
+      {
+       "heading": "Wat is er veranderd in de wachttijden?",
+       "paragraphs": [],
+       "bullets": [
+        "Sponsoring van ouders en grootouders (PGP) buiten Quebec: de wachttijd is met 2 maanden gedaald naar nu 24 maanden.",
+        "Sponsoring van partners buiten Canada: gedaald met één maand naar 18 maanden (binnen Canada blijft deze stabiel op 27 maanden).",
+        "Express Entry: de termijn blijft stabiel op 6 maanden voor de Canadian Experience Class (CEC) en 9 maanden voor Federal Skilled Workers (FSWP).",
+        "Reguliere provinciale programma's (Base PNP): met een maand toegenomen tot 13 maanden, terwijl programma's gekoppeld aan Express Entry op 7 maanden blijven.",
+        "Programma's van Quebec: het programma voor geschoolde werknemers (PSTQ) blijft op 11 maanden en partnerhereniging ligt rond de 33 tot 34 maanden.",
+        "Aanvragen voor Canadees staatsburgerschap: de verwerkingstijd blijft stabiel op 12 maanden."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Als u in Canada verblijft en wacht op een beslissing over uw aanvraag voor een permanente verblijfsvergunning, komt u mogelijk in aanmerking voor een overbruggingswerkvergunning (BOWP) om legaal te kunnen blijven werken.",
+        "Het is van essentieel belang om de BOWP-werkvergunning aan te vragen voordat uw huidige werkvergunning verloopt, zodat u uw geldige verblijfsstatus behoudt (Maintained status) totdat er een immigratiebesluit is genomen."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Neues Update zu Bearbeitungszeiten für Daueraufenthalt und Staatsbürgerschaft",
+     "summary": "Die kanadische Einwanderungsbehörde hat eine neue Aktualisierung der Wartezeiten für Daueraufenthalts- und Einbürgerungsanträge veröffentlicht, wobei es bei einigen Programmen zur Familienzusammenführung Verbesserungen gibt.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Laut neuen offiziellen Daten vom 7. Dezember hat die kanadische Einwanderungsbehörde (IRCC) neue Schätzungen für die Bearbeitungszeiten von Anträgen auf Daueraufenthalt (Permanent Residence) und Staatsbürgerschaft bekannt gegeben. Die Aktualisierung zeigt eine spürbare Verbesserung bei einigen Programmen zur Familienzusammenführung, während die wirtschaftlichen Einwanderungsprogramme bis auf geringfügige Änderungen weitgehend stabil blieben."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen, die einen Antrag auf Daueraufenthalt über Express Entry-Programme wie CEC und FSWP eingereicht haben oder planen einzureichen.",
+        "Familien mit Sponsoring- und Zusammenführungsanträgen für Ehepartner, Eltern oder Großeltern.",
+        "Bewerber über die Provinzkandidatenprogramme (PNP) und spezifische Einwanderungsprogramme für Quebec.",
+        "Personen, die auf die Entscheidung über ihren Antrag auf kanadische Staatsbürgerschaft warten."
+       ]
+      },
+      {
+       "heading": "Was hat sich bei den Zeiten geändert?",
+       "paragraphs": [],
+       "bullets": [
+        "Sponsoring von Eltern und Großeltern (PGP) außerhalb von Quebec: Die Wartezeit ist um 2 Monate auf nun 24 Monate gesunken.",
+        "Ehegatten-Sponsoring außerhalb Kanadas: Um einen Monat gesunken auf 18 Monate (innerhalb Kanadas weiterhin stabil bei 27 Monaten).",
+        "Express Entry: Die Frist bleibt stabil bei 6 Monaten für CEC (Canadian Experience Class) und 9 Monaten für FSWP (Federal Skilled Worker Program).",
+        "Reguläre Provinzkandidatenprogramme (Base PNP): Haben sich um einen Monat auf 13 Monate verlängert, während an Express Entry gekoppelte Programme bei 7 Monaten verbleiben.",
+        "Programme für Quebec: Das Fachkräfteprogramm (PSTQ) bleibt bei 11 Monaten, die Ehegattenzusammenführung liegt bei 33 bis 34 Monaten.",
+        "Anträge auf kanadische Staatsbürgerschaft: Die Bearbeitungszeit bleibt stabil bei 12 Monaten."
+       ]
+      },
+      {
+       "heading": "Was sollten Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Wenn Sie in Kanada leben und auf eine Entscheidung über Ihren Daueraufenthaltsantrag warten, haben Sie möglicherweise Anspruch auf eine offene Übergangsarbeitserlaubnis (BOWP), um weiterhin legal arbeiten zu können.",
+        "Es ist wichtig, den Antrag auf die Arbeitserlaubnis (BOWP) vor Ablauf Ihrer aktuellen Arbeitserlaubnis einzureichen, um Ihren legalen Status (Maintained status) bis zur Einwanderungsentscheidung aufrechtzuerhalten."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: New update on processing times for permanent residence and citizenship applications",
+     "summary": "Canadian immigration authorities have released an updated timeline for permanent residence and citizenship processing times, noting improvements in certain family reunification programs.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to new official data updated on December 7, Immigration, Refugees and Citizenship Canada (IRCC) released updated estimates for the processing times of Permanent Residence and citizenship applications. The update highlighted a noticeable improvement in some family reunification streams, while economic immigration pathways remained generally stable, with only minor adjustments."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Individuals who have applied or plan to apply for permanent residence through Express Entry programs such as CEC and FSWP.",
+        "Families who have submitted sponsorship and reunification applications for spouses, parents, or grandparents.",
+        "Applicants through Provincial Nominee Programs (PNP) and Quebec-specific immigration streams.",
+        "Individuals waiting for a decision on their Canadian citizenship applications."
+       ]
+      },
+      {
+       "heading": "What changed in processing times?",
+       "paragraphs": [],
+       "bullets": [
+        "Parents and Grandparents Program (PGP) outside Quebec: Waiting time dropped by 2 months, down to 24 months.",
+        "Spousal sponsorship outside Canada: Decreased by one month to 18 months (inside Canada remains stable at 27 months).",
+        "Express Entry: Processing time remains stable at 6 months for the Canadian Experience Class (CEC) and 9 months for Federal Skilled Worker Program (FSWP) candidates.",
+        "Base Provincial Nominee Programs (Base PNP): Increased by one month to 13 months, while Express Entry-aligned PNP streams remain at 7 months.",
+        "Quebec programs: The Skilled Worker Program (PSTQ) remains at 11 months, and spousal sponsorship stands at approximately 33 to 34 months.",
+        "Canadian citizenship applications: Processing time remains stable at 12 months."
+       ]
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [],
+       "bullets": [
+        "If you currently reside in Canada and are awaiting a decision on your permanent residence application, you may be eligible to apply for a Bridging Open Work Permit (BOWP) to continue working legally.",
+        "It is crucial to submit your BOWP application before your current work permit expires to ensure you preserve your legal status (Maintained status) until your immigration decision is issued."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-09T05:56:18.394Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "f66179d55de7",
    "title": "سفارة ألمانيا بالرباط توضح أسباب تأخر مواعيد فيزا التجمع العائلي وتعلن عن حلول جديدة",
