@@ -1,7 +1,231 @@
 {
- "updatedAt": "2026-12-09T21:25:35.785Z",
- "count": 13,
+ "updatedAt": "2026-12-10T09:47:59.903Z",
+ "count": 14,
  "items": [
+  {
+   "id": "c41a02c64efd",
+   "title": "مجلس الدولة الفرنسي يرفض منح الجنسية لمغربيين بسبب \"عدم الاندماج الاجتماعي\"",
+   "summary": "أيد مجلس الدولة الفرنسي قرارات حكومية تمنع مواطنين مغربيين من الحصول على الجنسية الفرنسية عن طريق الزواج. السلطات القضائية اعتبرت أن الاندماج كيتطلب نمط حياة وعلاقات اجتماعية متوافقة مع المجتمع، وما كيعتمدش غير على إتقان اللغة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "أيد مجلس الدولة الفرنسي (Conseil d'État) قرارات صاردة عن الحكومة الفرنسية برفض منح الجنسية الفرنسية عن طريق الزواج (nationalité par mariage) لمواطنة ومواطن مغربيين.",
+      "المحكمة اعتبرت أن الحكومة طبقات القانون بشكل صحيح فاش اعتمدات على شرط الاندماج لأسباب غير لغوية (défaut d'assimilation autre que linguistique) الوارد فـ المادة 21-4 من القانون المدني (Code civil)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو هي أسباب الرفض؟",
+     "paragraphs": [],
+     "bullets": [
+      "الملف الأول: الإدارة الفرنسية سجلات فـ مقابلات تقييم الاندماج أن المواطنة المغربية عبرات على رفضها زواج أبنائها من أشخاص غير مسلمين، واعتبرت السلطات أن نمط حياتها كيبين ابتعاد متعمد على المجتمع الفرنسي.",
+      "الملف الثاني: اعتبرت السلطات أن المواطن المغربي حاصر حياته المهنية والاجتماعية والأسرية غير داخل محيط ديني مرتبط بحركة التبليغ، وهادشي اعتبراته المحكمة مبرر قانوني لرفض منح الجنسية."
+     ]
+    },
+    {
+     "heading": "شنو كيقول القانون الفرنسي فـ هاد الحالة؟",
+     "paragraphs": [],
+     "bullets": [
+      "المادة 21-2 من القانون المدني (Code civil) كتمكّن الأجنبي المتزوج من مواطن فرنسي من التقديم على الجنسية بعد مرور 4 سنوات على الزواج، بشرط استمرار الحياة الزوجية.",
+      "المادة 21-4 كتعطي للحكومة صلاحية الاعتراض على منح الجنسية بموجب مرسوم خلال أجل سنتين من تاريخ التسليم، فـ حالة عدم الجدارة أو عدم الاندماج لأسباب غير لغوية."
+     ]
+    }
+   ],
+   "image": "https://i1.hespress.com/wp-content/overlay/2026/12/france-paris.jpg",
+   "translations": {
+    "fr": {
+     "title": "Le Conseil d'État français refuse d'accorder la nationalité à deux Marocains pour \"défaut d'assimilation sociale\"",
+     "summary": "Le Conseil d'État français a confirmé les décisions du gouvernement refusant la nationalité française par mariage à deux citoyens marocains. Les autorités judiciaires ont estimé que l'assimilation exige un mode de vie et des relations sociales compatibles avec la société, et ne repose pas uniquement sur la maîtrise de la langue.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le Conseil d'État français a confirmé les décisions prises par le gouvernement français refusant l'octroi de la nationalité française par mariage (nationalité par mariage) à une citoyenne et un citoyen marocains.",
+        "Le tribunal a estimé que le gouvernement a correctement appliqué la loi en se fondant sur la condition d'assimilation pour « défaut d'assimilation autre que linguistique », prévue à l'article 21-4 du Code civil."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Quels sont les motifs du refus ?",
+       "paragraphs": [],
+       "bullets": [
+        "Premier dossier : L'administration française a noté lors des entretiens d'évaluation de l'assimilation que la ressortissante marocaine a exprimé son refus de voir ses enfants épouser des non-musulmans. Les autorités ont estimé que son mode de vie témoignait d'un éloignement volontaire de la société française.",
+        "Second dossier : Les autorités ont estimé que le ressortissant marocain avait limité sa vie professionnelle, sociale et familiale exclusivement à un milieu religieux lié au mouvement Tabligh, ce que le tribunal a considéré comme un motif juridique valable pour refuser la nationalité."
+       ]
+      },
+      {
+       "heading": "Que dit la loi française dans ce cas ?",
+       "paragraphs": [],
+       "bullets": [
+        "L'article 21-2 du Code civil permet à l'étranger marié à un citoyen français de demander la nationalité après un délai de 4 ans à compter du mariage, à condition que la communauté de vie se soit poursuivie.",
+        "L'article 21-4 donne au gouvernement le pouvoir de s'opposer, par décret, à l'octroi de la nationalité dans un délai de deux ans à compter de la délivrance du récépissé, pour indignité ou défaut d'assimilation autre que linguistique."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "El Consejo de Estado francés deniega la nacionalidad a dos marroquíes por \"falta de integración social\"",
+     "summary": "El Consejo de Estado francés ha respaldado las decisiones gubernamentales que impiden a dos ciudadanos marroquíes obtener la nacionalidad francesa por matrimonio. Las autoridades judiciales consideraron que la integración exige un estilo de vida y relaciones sociales compatibles con la sociedad, y no depende únicamente del dominio del idioma.",
+     "sections": [
+      {
+       "heading": "¿Qué ocurrió?",
+       "paragraphs": [
+        "El Consejo de Estado francés (Conseil d'État) confirmó las decisiones dictadas por el Gobierno francés de denegar la concesión de la nacionalidad francesa por matrimonio (nationalité par mariage) a una ciudadana y a un ciudadano marroquíes.",
+        "El tribunal consideró que el Gobierno aplicó correctamente la ley al basarse en el requisito de integración por \"défaut d'assimilation autre que linguistique\", recogido en el artículo 21-4 del Código Civil (Code civil)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Cuáles son los motivos de la denegación?",
+       "paragraphs": [],
+       "bullets": [
+        "Primer expediente: La administración francesa registró en las entrevistas de evaluación de la integración que la ciudadana marroquí expresó su rechazo a que sus hijos se casaran con personas no musulmanas, y las autoridades consideraron que su estilo de vida demostraba un alejamiento deliberado de la sociedad francesa.",
+        "Segundo expediente: Las autoridades consideraron que el ciudadano marroquí limitó su vida profesional, social y familiar únicamente a un entorno religioso vinculado al movimiento Tabligh, lo que el tribunal consideró un motivo legal justificado para denegar la concesión de la nacionalidad."
+       ]
+      },
+      {
+       "heading": "¿Qué dice la ley francesa en este caso?",
+       "paragraphs": [],
+       "bullets": [
+        "El artículo 21-2 del Código Civil (Code civil) permite al extranjero casado con un ciudadano francés solicitar la nacionalidad transcurridos 4 años desde el matrimonio, a condición de que continúe la convivencia matrimonial.",
+        "El artículo 21-4 otorga al Gobierno la facultad de oponerse mediante decreto a la concesión de la nacionalidad en un plazo de dos años desde la fecha de expedición, por motivos de indignidad o \"défaut d'assimilation autre que linguistique\"."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Il Consiglio di Stato francese nega la cittadinanza a due marocchini per \"mancata integrazione sociale\"",
+     "summary": "Il Consiglio di Stato francese ha confermato le decisioni del governo che impediscono a due cittadini marocchini di ottenere la cittadinanza francese per matrimonio. Le autorità giudiziarie hanno ritenuto che l'integrazione richieda uno stile di vita e relazioni sociali compatibili con la società, e non dipenda solo dalla padronanza della lingua.",
+     "sections": [
+      {
+       "heading": "Che cosa è successo?",
+       "paragraphs": [
+        "Il Consiglio di Stato francese (Conseil d'État) ha confermato le decisioni del governo francese di rifiutare la concessione della cittadinanza francese per matrimonio (nationalité par mariage) a una cittadina e a un cittadino marocchini.",
+        "Il tribunale ha ritenuto che il governo abbia applicato correttamente la legge basandosi sul requisito di integrazione per \"défaut d'assimilation autre que linguistique\" previsto dall'articolo 21-4 del Codice civile (Code civil)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Quali sono i motivi del rifiuto?",
+       "paragraphs": [],
+       "bullets": [
+        "Primo fascicolo: L'amministrazione francese ha registrato nei colloqui di valutazione dell'integrazione che la cittadina marocchina ha espresso il suo rifiuto che i propri figli sposino persone non musulmane, e le autorità hanno ritenuto che il suo stile di vita evidenziasse un allontanamento deliberato dalla società francese.",
+        "Secondo fascicolo: Le autorità hanno ritenuto che il cittadino marocchino abbia limitato la propria vita professionale, sociale e familiare esclusivamente all'interno di un ambiente religioso legato al movimento Tabligh, il che è stato considerato dal tribunale un motivo legale valido per rifiutare la concessione della cittadinanza."
+       ]
+      },
+      {
+       "heading": "Cosa dice la legge francese in questo caso?",
+       "paragraphs": [],
+       "bullets": [
+        "L'articolo 21-2 del Codice civile (Code civil) consente allo straniero sposato con un cittadino francese di richiedere la cittadinanza trascorsi 4 anni dal matrimonio, a condizione che continui la convivenza matrimoniale.",
+        "L'articolo 21-4 attribuisce al governo la facoltà di opporsi con decreto alla concessione della cittadinanza entro un termine di due anni dalla data del rilascio, per indegnità o per \"défaut d'assimilation autre que linguistique\"."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Franse Raad van State weigert nationaliteit aan twee Marokkanen wegens \"gebrek aan sociale integratie\"",
+     "summary": "De Franse Raad van State heeft overheidsbesluiten bekrachtigd die voorkomen dat twee Marokkaanse burgers de Franse nationaliteit verkrijgen via het huwelijk. De rechterlijke instanties oordeelden dat integratie een levensstijl en sociale relaties vereist die verenigbaar zijn met de samenleving, en niet louter afhangt van taalbeheersing.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Franse Raad van State (Conseil d'État) heeft de besluiten van de Franse regering bekrachtigd om het verlenen van de Franse nationaliteit door huwelijk (nationalité par mariage) aan een Marokkaanse echtgenote en echtgenoot te weigeren.",
+        "De rechtbank oordeelde dat de regering de wet correct heeft toegepast door zich te baseren op de integratievoorwaarde wegens \"défaut d'assimilation autre que linguistique\" conform artikel 21-4 van het Burgerlijk Wetboek (Code civil)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat zijn de redenen voor de weigering?",
+       "paragraphs": [],
+       "bullets": [
+        "Eerste dossier: De Franse administratie stelde tijdens de integratiegesprekken vast dat de Marokkaanse echtgenote weigerde dat haar kinderen met niet-moslims zouden trouwen. De autoriteiten oordeelden dat haar levensstijl getuigde van een bewuste afstand tot de Franse samenleving.",
+        "Tweede dossier: De autoriteiten oordeelden dat de Marokkaanse echtgenoot zijn professionele, sociale en gezinsleven uitsluitend had beperkt tot een religieuze kring verbonden aan de Tabligh-beweging. De rechtbank beschouwde dit als een wettige grond om het verlenen van de nationaliteit te weigeren."
+       ]
+      },
+      {
+       "heading": "Wat zegt de Franse wet in dit geval?",
+       "paragraphs": [],
+       "bullets": [
+        "Artikel 21-2 van het Burgerlijk Wetboek (Code civil) stelt een vreemdeling die getrouwd is met een Frans staatsburger in staat om na 4 jaar huwelijk de nationaliteit aan te vragen, op voorwaarde dat de echtelijke samenleving voortduurt.",
+        "Artikel 21-4 geeft de regering de bevoegdheid om binnen twee jaar na afgifte bij decreet bezwaar te maken tegen het verlenen van de nationaliteit op grond van onwaardigheid of \"défaut d'assimilation autre que linguistique\"."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Französischer Staatsrat verweigert zwei Marokkanern die Staatsbürgerschaft wegen \"mangelnder sozialer Integration\"",
+     "summary": "Der französische Staatsrat hat Regierungsentscheidungen bestätigt, die zwei marokkanischen Staatsbürgern die Erlangung der französischen Staatsbürgerschaft durch Eheschließung verwehren. Die Gerichtsbehörden vertraten die Auffassung, dass Integration eine mit der Gesellschaft vereinbare Lebensweise und soziale Beziehungen erfordert und sich nicht nur auf Sprachkenntnisse stützt.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Der französische Staatsrat (Conseil d'État) hat die Beschlüsse der französischen Regierung bestätigt, einer marokkanischen Staatsbürgerin und einem marokkanischen Staatsbürger die Verleihung der französischen Staatsbürgerschaft durch Eheschließung (nationalité par mariage) zu verweigern.",
+        "Das Gericht befand, dass die Regierung das Gesetz korrekt angewendet hat, indem sie sich auf die Integrationsvoraussetzung wegen \"défaut d'assimilation autre que linguistique\" gemäß Artikel 21-4 des Zivilgesetzbuches (Code civil) stützte."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was sind die Gründe für die Ablehnung?",
+       "paragraphs": [],
+       "bullets": [
+        "Erster Fall: Die französische Verwaltung hielt in den Gesprächen zur Integrationsbewertung fest, dass die marokkanische Staatsbürgerin ihre Ablehnung einer Eheschließung ihrer Kinder mit Nicht-Muslimen zum Ausdruck brachte. Die Behörden vertraten die Ansicht, dass ihre Lebensweise eine bewusste Distanzierung von der französischen Gesellschaft zeige.",
+        "Zweiter Fall: Die Behörden vertraten die Ansicht, dass der marokkanische Staatsbürger sein berufliches, soziales und familiäres Leben ausschließlich auf ein religiöses Umfeld im Zusammenhang mit der Tabligh-Bewegung beschränkt habe, was das Gericht als rechtlich begründete Ursache für die Verweigerung der Einbürgerung ansah."
+       ]
+      },
+      {
+       "heading": "Was sagt das französische Gesetz in diesem Fall?",
+       "paragraphs": [],
+       "bullets": [
+        "Artikel 21-2 des Zivilgesetzbuches (Code civil) ermöglicht es einem Ausländer, der mit einem französischen Staatsbürger verheiratet ist, nach Ablauf von 4 Jahren nach der Eheschließung die Staatsbürgerschaft zu beantragen, vorausgesetzt, die eheliche Lebensgemeinschaft besteht fort.",
+        "Artikel 21-4 verleiht der Regierung die Befugnis, der Verleihung der Staatsbürgerschaft per Dekret innerhalb von zwei Jahren ab Ausstellungsdatum wegen Unwürdigkeit oder \"défaut d'assimilation autre que linguistique\" zu widersprechen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "French Council of State denies citizenship to two Moroccans over \"lack of social integration\"",
+     "summary": "The French Council of State has upheld government decisions preventing two Moroccan citizens from acquiring French citizenship by marriage. Judicial authorities ruled that integration requires a lifestyle and social relations compatible with society, and does not depend solely on language proficiency.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The French Council of State (Conseil d'État) upheld decisions issued by the French government refusing to grant French citizenship by marriage (nationalité par mariage) to a female and a male Moroccan citizen.",
+        "The court considered that the government correctly applied the law when relying on the condition of assimilation for \"défaut d'assimilation autre que linguistique\", set out in Article 21-4 of the Civil Code (Code civil)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What are the reasons for refusal?",
+       "paragraphs": [],
+       "bullets": [
+        "First case: The French administration recorded during integration assessment interviews that the Moroccan citizen expressed her refusal for her children to marry non-Muslims, and authorities considered her lifestyle demonstrated a deliberate distance from French society.",
+        "Second case: Authorities considered that the Moroccan citizen restricted his professional, social, and family life exclusively to a religious environment linked to the Tabligh movement, which the court deemed a legally justified ground for refusing to grant citizenship."
+       ]
+      },
+      {
+       "heading": "What does French law say in this case?",
+       "paragraphs": [],
+       "bullets": [
+        "Article 21-2 of the Civil Code (Code civil) allows a foreign national married to a French citizen to apply for citizenship 4 years after the marriage, provided that marital cohabitation continues.",
+        "Article 21-4 gives the government the authority to oppose the grant of citizenship by decree within two years of issue, on grounds of unworthiness or \"défaut d'assimilation autre que linguistique\"."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "nationality",
+   "countries": [
+    "FR",
+    "MA"
+   ],
+   "status": "official",
+   "priority": 3,
+   "date": "2026-12-10T09:47:59.902Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "257bd760ed69",
    "title": "كندا كتعلن على تصنيف مهني جديد (NOC 2026) للهجرة وتصاريح العمل",
