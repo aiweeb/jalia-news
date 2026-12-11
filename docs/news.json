@@ -1,7 +1,475 @@
 {
- "updatedAt": "2026-12-10T09:47:59.903Z",
- "count": 14,
+ "updatedAt": "2026-12-11T05:57:50.074Z",
+ "count": 16,
  "items": [
+  {
+   "id": "33df3edcf911",
+   "title": "كيبيك كتسد نهائياً باب برنامج الإقامة الدائمة (PEQ)",
+   "summary": "حسب تقارير إعلامية، قررات حكومة كيبيك إلغاء فتح دورة جديدة لاستقبال طلبات الإقامة الدائمة عبر برنامج الخبرة الكيبيكية (PEQ). والطلبات اللي تدفعات قبل غيتم المعالجة ديالها على مدى عدة سنوات مع التوجه لخفض عدد المهاجرين الدائمين.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية نقلاً عن بيان لحكومة مقاطعة كيبيك، وزيرة الهجرة أعلنات باللي ما غتكونش فترة ثانية لاستقبال طلبات الحصول على الإقامة الدائمة عبر برنامج الخبرة الكيبيكية (PEQ - Programme de l'expérience québécoise)، وهادشي كيعني إغلاق هاد المسار بشكل نهائي.",
+      "الوزارة وضحات بلي الملفات اللي تم الاستلام ديالها فالأصل غادي تعالج على مدى سنوات، فـ وقت كتخطط فيه الحكومة تخفض سقف القبول السنوي للإقامة الدائمة لـ 35,000 شخص فالسنة مقارنة بـ 45,000 سابقاً."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "العمال الأجانب والطلبة المتخرجين اللي عندهم تجربة أو دراسة فـ كيبيك وكانوا كيتسناو يترشحو للإقامة الدائمة عبر مسار (PEQ).",
+      "الأشخاص اللي دفعو طلباتهم قبل إغلاق الاستقبال، ملفاتهم ما تلغاتش وغادي تستمر معالجتها."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "31 أكتوبر 2026: انتهاء آخر مرحلة لاستقبال الطلبات فـ برنامج (PEQ).",
+      "2 فبراير 2027: الموعد المرتقب لتقديم خطة مستويات الهجرة الجديدة أمام الجمعية الوطنية لكيبيك."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/PEQ-NO-SECOND-INTAKE.jpg",
+   "translations": {
+    "fr": {
+     "title": "Le Québec ferme définitivement la porte au Programme de l'expérience québécoise (PEQ)",
+     "summary": "Selon des rapports de presse, le gouvernement du Québec a décidé de ne pas ouvrir de nouvelle période de réception des demandes de résidence permanente via le Programme de l'expérience québécoise (PEQ). Les demandes déjà déposées seront traitées sur plusieurs années, dans le cadre d'un plan visant à réduire le nombre d'immigrants permanents.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques citant un communiqué du gouvernement provincial du Québec, la ministre de l'Immigration a annoncé qu'il n'y aura pas de seconde période de réception des demandes de résidence permanente par le biais du Programme de l'expérience québécoise (PEQ), ce qui marque la fermeture définitive de cette voie.",
+        "Le ministère a précisé que les dossiers déjà reçus seront traités sur plusieurs années, alors que le gouvernement prévoit d'abaisser le seuil annuel d'admission des résidents permanents à 35 000 personnes par an, contre 45 000 auparavant."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les travailleurs étrangers et les étudiants diplômés ayant une expérience ou des études au Québec et qui comptaient postuler à la résidence permanente via le volet PEQ.",
+        "Les personnes ayant déposé leur demande avant la fermeture : leurs dossiers ne sont pas annulés et leur traitement se poursuivra."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 octobre 2026 : fin de la dernière phase de réception des demandes pour le programme PEQ.",
+        "2 février 2027 : date prévue pour la présentation du nouveau plan des niveaux d'immigration devant l'Assemblée nationale du Québec."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Quebec cierra definitivamente la puerta al programa de residencia permanente (PEQ)",
+     "summary": "Según informes de prensa, el gobierno de Quebec ha decidido no abrir un nuevo ciclo para recibir solicitudes de residencia permanente a través del Programme de l'expérience québécoise (PEQ). Las solicitudes presentadas anteriormente se tramitarán a lo largo de varios años, como parte de un plan para reducir el número de inmigrantes permanentes.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según reportes en medios que citan un comunicado del gobierno de la provincia de Quebec, la ministra de Inmigración anunció que no habrá un segundo período de recepción de solicitudes de residencia permanente mediante el Programme de l'expérience québécoise (PEQ), lo que supone el cierre definitivo de esta vía.",
+        "El ministerio aclaró que los expedientes ya recibidos se tramitarán a lo largo de varios años, en un momento en que el gobierno planea reducir el cupo anual de admisión de residencia permanente a 35.000 personas al año, en comparación con las 45.000 anteriores."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes se ven afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Trabajadores extranjeros y estudiantes graduados con experiencia o estudios en Quebec que estaban a la espera de postular a la residencia permanente mediante la vía PEQ.",
+        "Las personas que presentaron su solicitud antes del cierre de recepción: sus expedientes no se han cancelado y se seguirán tramitando."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "31 de octubre de 2026: fin de la última fase de recepción de solicitudes del programa PEQ.",
+        "2 de febrero de 2027: fecha prevista para presentar el nuevo plan de niveles de inmigración ante la Asamblea Nacional de Quebec."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Il Québec chiude definitivamente il programma di residenza permanente (PEQ)",
+     "summary": "Secondo organi di stampa, il governo del Québec ha deciso di non aprire una nuova sessione di ricezione delle domande di residenza permanente tramite il Programme de l'expérience québécoise (PEQ). Le domande già presentate saranno elaborate nell'arco di diversi anni, nell'ottica di ridurre il numero di immigrati permanenti.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media citando una nota del governo della provincia del Québec, la ministra dell'Immigrazione ha annunciato che non ci sarà una seconda fase di raccolta delle domande di residenza permanente tramite il Programme de l'expérience québécoise (PEQ), segnando la chiusura definitiva di questo canale.",
+        "Il ministero ha chiarito che le pratiche già pervenute verranno esaminate nell'arco di diversi anni, mentre il governo prevede di abbassare la soglia massima annuale di ammissioni alla residenza permanente a 35.000 persone all'anno, rispetto alle precedenti 45.000."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Lavoratori stranieri e neolaureati con esperienza lavorativa o di studio in Québec che aspettavano di candidarsi alla residenza permanente tramite il canale PEQ.",
+        "Coloro che hanno inviato la domanda prima della chiusura dello sportello: i loro fascicoli non sono stati annullati e continueranno a essere elaborati."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "31 ottobre 2026: termine dell'ultima fase di ricezione delle domande per il programma PEQ.",
+        "2 febbraio 2027: data prevista per la presentazione del nuovo piano sui livelli di immigrazione davanti all'Assemblea nazionale del Québec."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Quebec sluit definitief de deur voor permanent verblijfsprogramma (PEQ)",
+     "summary": "Volgens mediaberichten heeft de regering van Quebec besloten geen nieuwe aanvraagronde voor een permanente verblijfsvergunning te openen via het Programme de l'expérience québécoise (PEQ). Reeds ingediende aanvragen worden over meerdere jaren verwerkt, binnen het beleid om het aantal permanente immigranten te verlagen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten op basis van een verklaring van de provinciale regering van Quebec heeft de minister van Immigratie aangekondigd dat er geen tweede aanvraagperiode komt voor permanente verblijfsaanvragen via het Programme de l'expérience québécoise (PEQ), wat het definitieve einde van deze route betekent.",
+        "Het ministerie lichtte toe dat de reeds ontvangen dossiers over een periode van meerdere jaren zullen worden verwerkt, terwijl de overheid van plan is het jaarlijkse toelatingsplafond voor permanente verblijvers te verlagen naar 35.000 personen per jaar, vergeleken met 45.000 voorheen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Buitenlandse werknemers en afgestudeerden met werk- of studie-ervaring in Quebec die wachtten om permanent verblijf aan te vragen via het PEQ-traject.",
+        "Mensen die hun aanvraag al vóór de sluiting hadden ingediend: hun dossiers zijn niet geannuleerd en worden gewoon verder behandeld."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "31 oktober 2026: einde van de laatste aanvraagfase voor het PEQ-programma.",
+        "2 februari 2027: verwachte datum voor de presentatie van het nieuwe immigratieniveausplan voor de Nationale Vergadering van Quebec."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Québec schließt dauerhaft das Programm für Daueraufenthaltsgenehmigungen (PEQ)",
+     "summary": "Medienberichten zufolge hat die Regierung von Québec beschlossen, keine neue Antragsrunde für Daueraufenthaltsgenehmigungen über das Programme de l'expérience québécoise (PEQ) zu eröffnen. Bereits eingereichte Anträge werden über mehrere Jahre hinweg bearbeitet, da die Zahl der dauerhaften Einwanderer gesenkt werden soll.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge, die sich auf eine Erklärung der Regierung der Provinz Québec berufen, gab die Einwanderungsministerin bekannt, dass es keine zweite Runde zur Einreichung von Anträgen auf Daueraufenthalt über das Programme de l'expérience québécoise (PEQ) geben wird. Damit ist dieser Einwanderungsweg endgültig geschlossen.",
+        "Das Ministerium stellte klar, dass die bereits eingegangenen Akten über mehrere Jahre hinweg bearbeitet werden, während die Regierung plant, die jährliche Aufnahmeobergrenze für Daueraufenthalter von zuvor 45.000 auf 35.000 Personen pro Jahr zu senken."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Ausländische Arbeitskräfte und Hochschulabsolventen mit Studien- oder Berufserfahrung in Québec, die darauf gewartet hatten, sich über das PEQ für einen Daueraufenthalt zu bewerben.",
+        "Personen, die ihren Antrag vor dem Annahmestopp eingereicht haben: Ihre Akten wurden nicht storniert und werden weiterhin bearbeitet."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "31. Oktober 2026: Ende der letzten Antragsphase für das PEQ-Programm.",
+        "2. Februar 2027: Voraussichtlicher Termin für die Vorlage des neuen Einwanderungsstufenplans vor der Nationalversammlung von Québec."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Quebec permanently shuts down permanent residency program (PEQ)",
+     "summary": "According to media reports, the Government of Quebec has decided not to open a new intake round for permanent residency applications through the Programme de l'expérience québécoise (PEQ). Applications submitted earlier will be processed over several years, in line with plans to reduce the number of permanent immigrants.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports citing a statement from the Government of the Province of Quebec, the Minister of Immigration announced that there will be no second application intake period for permanent residency via the Programme de l'expérience québécoise (PEQ), marking the definitive closure of this immigration pathway.",
+        "The ministry clarified that applications already received will be processed over several years, at a time when the government plans to lower the annual admission ceiling for permanent residents to 35,000 people per year, down from 45,000 previously."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Foreign workers and graduating students who have study or work experience in Quebec and were waiting to apply for permanent residence through the PEQ stream.",
+        "People who submitted their applications before the intake was closed: their files have not been cancelled and will continue to be processed."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "October 31, 2026: End of the last intake phase for applications under the PEQ program.",
+        "February 2, 2027: Expected date for presenting the new immigration levels plan before the National Assembly of Quebec."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 3,
+   "date": "2026-12-11T05:56:55.988Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "9a109d2fd6f5",
+   "title": "كندا: تحديث جديد فـ مَدَد معالجة طلبات الإقامة المؤقتة وتصاريح العمل والدراسة",
+   "summary": "نشرات إدارة الهجرة الكندية تحديث جديد لأوقات الانتظار التقديرية لطلبات الإقامة المؤقتة وتمديدها. التحديث كيبين انخفاض فـ مدة معالجة تمديد تصاريح العمل والدراسة للناس اللي كيدفعو من داخل كندا.",
+   "sections": [
+    {
+     "heading": "شنو تبدل؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية نقلا عن إدارة الهجرة واللاجئين والمواطنة الكندية (IRCC)، تم تحديث أوقات المعالجة التقديرية بين 2 و9 دجنبر لهاد الطلبات:",
+      "تمديد تصاريح العمل (work permit extensions) من داخل كندا نقصات مدة الانتظار ديالو لجوج سيمانات، ولات دابا كتاخد تقديريا 9 ديال السيمانات عوض 11 سيمانة. هاد التقدير كيشمل تصاريح العمل لما بعد التخرج (PGWP) وتصاريح العمل المفتوحة الانتقالية (BOWP).",
+      "تمديد تصاريح الدراسة (study permit extensions) من داخل كندا نقصات حتى هي بجوج سيمانات، ولات دابا فحدود 6 ديال السيمانات عوض 8.",
+      "طلبات تصاريح العمل الجديدة من داخل كندا ولات كتاخد تقديريا 15 سيمانة (كانت 16)، بينما الطلبات اللي كتدفع من ميريكان طلعات لـ 6 ديال السيمانات (كانت 4 سيمانات).",
+      "سجلات الزوار (visitor records) من داخل كندا تراجعات مدة معالجتها لـ 248 يوم مقارنة بـ 262 يوم فالسيمانة اللي قبل."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الناس اللي مقيمين فكندا وباغيين يديرو تمديد لتصريح العمل (work permit) أو تصريح الدراسة (study permit).",
+      "العمال والطلبة والزوار اللي كيدفعو طلبات جديدة من داخل كندا أو من الولايات المتحدة."
+     ]
+    },
+    {
+     "heading": "شنو خاصك تعرف؟",
+     "paragraphs": [],
+     "bullets": [
+      "هاد الأوقات هي مجرد أوقات تقديرية (processing times) وماشي مواعيد نهائية مضمونة ولا ملزمة للإدارة.",
+      "المدة الحقيقية تقدر تختلف من ملف لآخر على حساب تعقيد الطلب، وواش خاص وثائق إضافية أو تدقيقات أمنية وإدارية."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/IRCC-temp-res-processing-times.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : mise à jour des délais de traitement des demandes de résidence temporaire, permis de travail et d'études",
+     "summary": "L'administration canadienne de l'immigration a publié une nouvelle mise à jour des délais de traitement estimés pour les demandes de résidence temporaire et de prolongation. Cette mise à jour indique une réduction des délais pour la prolongation des permis de travail et d'études pour les personnes postulant depuis le Canada.",
+     "sections": [
+      {
+       "heading": "Qu'est-ce qui a changé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques citant Immigration, Réfugiés et Citoyenneté Canada (IRCC), les délais de traitement estimés ont été mis à jour entre le 2 et le 9 décembre pour les demandes suivantes :",
+        "La prolongation des permis de travail (work permit extensions) depuis le Canada a diminué de deux semaines, prenant désormais environ 9 semaines au lieu de 11. Cette estimation inclut les permis de travail postdiplôme (PGWP) et les permis de travail ouverts transitoires (BOWP).",
+        "La prolongation des permis d'études (study permit extensions) depuis le Canada a également diminué de deux semaines, se situant désormais autour de 6 semaines au lieu de 8.",
+        "Les nouvelles demandes de permis de travail déposées depuis le Canada prennent désormais environ 15 semaines (contre 16 auparavant), tandis que les demandes soumises depuis les États-Unis sont passées à 6 semaines (contre 4 auparavant).",
+        "Le traitement des fiches du visiteur (visitor records) depuis le Canada a été réduit à 248 jours, contre 262 jours la semaine précédente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes résidant au Canada qui souhaitent prolonger leur permis de travail (work permit) ou leur permis d'études (study permit).",
+        "Les travailleurs, étudiants et visiteurs qui soumettent de nouvelles demandes depuis le Canada ou depuis les États-Unis."
+       ]
+      },
+      {
+       "heading": "Ce qu'il faut savoir",
+       "paragraphs": [],
+       "bullets": [
+        "Ces délais ne sont que des estimations (processing times) et ne constituent en aucun cas des dates limites garanties ou contraignantes pour l'administration.",
+        "La durée réelle peut varier d'un dossier à l'autre selon la complexité de la demande et la nécessité éventuelle de documents supplémentaires ou de vérifications sécuritaires et administratives."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: nueva actualización en los plazos de tramitación de residencia temporal, permisos de trabajo y de estudio",
+     "summary": "La administración de inmigración de Canadá ha publicado una nueva actualización de los tiempos estimados de espera para las solicitudes y extensiones de residencia temporal. La actualización muestra una reducción en el tiempo de tramitación para la extensión de permisos de trabajo y estudio para quienes solicitan desde dentro de Canadá.",
+     "sections": [
+      {
+       "heading": "¿Qué ha cambiado?",
+       "paragraphs": [
+        "Según informes de prensa que citan a Inmigración, Refugiados y Ciudadanía de Canadá (IRCC), se han actualizado los tiempos de tramitación estimados entre el 2 y el 9 de diciembre para las siguientes solicitudes:",
+        "La extensión de los permisos de trabajo (work permit extensions) desde dentro de Canadá se ha reducido en dos semanas, tardando ahora unas 9 semanas en lugar de 11. Esta estimación incluye los permisos de trabajo de posgraduación (PGWP) y los permisos de trabajo abiertos puente (BOWP).",
+        "La extensión de los permisos de estudio (study permit extensions) desde dentro de Canadá también se ha reducido en dos semanas, situándose ahora en unas 6 semanas en lugar de 8.",
+        "Las nuevas solicitudes de permisos de trabajo desde dentro de Canadá tardan ahora aproximadamente 15 semanas (antes 16), mientras que las solicitudes enviadas desde Estados Unidos han aumentado a 6 semanas (antes 4 semanas).",
+        "El tiempo de tramitación de los registros de visitante (visitor records) desde dentro de Canadá ha bajado a 248 días, frente a los 262 días de la semana anterior."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas que residen en Canadá y desean extender su permiso de trabajo (work permit) o permiso de estudio (study permit).",
+        "Trabajadores, estudiantes y visitantes que presentan nuevas solicitudes desde dentro de Canadá o desde Estados Unidos."
+       ]
+      },
+      {
+       "heading": "¿Qué debes saber?",
+       "paragraphs": [],
+       "bullets": [
+        "Estos plazos son meramente tiempos estimados (processing times) y no fechas límite garantizadas ni vinculantes para la administración.",
+        "El tiempo real puede variar de un expediente a otro según la complejidad de la solicitud y si se requieren documentos adicionales o comprobaciones de seguridad y administrativas."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: nuovo aggiornamento sui tempi di elaborazione di residenza temporanea, permessi di lavoro e di studio",
+     "summary": "L'autorità per l'immigrazione canadese ha pubblicato un nuovo aggiornamento sui tempi di attesa stimati per le domande di residenza temporanea e le relative proroghe. L'aggiornamento mostra una diminuzione dei tempi di elaborazione per l'estensione dei permessi di lavoro e di studio per chi fa domanda dall'interno del Canada.",
+     "sections": [
+      {
+       "heading": "Cosa è cambiato?",
+       "paragraphs": [
+        "Secondo fonti giornalistiche che citano Immigration, Refugees and Citizenship Canada (IRCC), i tempi di elaborazione stimati sono stati aggiornati tra il 2 e il 9 dicembre per le seguenti domande:",
+        "La proroga dei permessi di lavoro (work permit extensions) dall'interno del Canada è diminuita di due settimane, richiedendo ora circa 9 settimane anziché 11. Questa stima include i permessi di lavoro post-laurea (PGWP) e i permessi di lavoro aperti transitori (BOWP).",
+        "Anche la proroga dei permessi di studio (study permit extensions) dall'interno del Canada è diminuita di due settimane, attestandosi ora intorno alle 6 settimane anziché 8.",
+        "Le nuove richieste di permesso di lavoro presentate dall'interno del Canada richiedono ora circa 15 settimane (erano 16), mentre le richieste inviate dagli Stati Uniti sono salite a 6 settimane (erano 4).",
+        "I tempi di elaborazione per i registri dei visitatori (visitor records) dall'interno del Canada sono scesi a 248 giorni rispetto ai 262 giorni della settimana precedente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Le persone residenti in Canada che desiderano prorogare il proprio permesso di lavoro (work permit) o permesso di studio (study permit).",
+        "Lavoratori, studenti e visitatori che presentano nuove domande dall'interno del Canada o dagli Stati Uniti."
+       ]
+      },
+      {
+       "heading": "Cosa c'è da sapere?",
+       "paragraphs": [],
+       "bullets": [
+        "Questi tempi sono solo stime indicative (processing times) e non scadenze garantite o vincolanti per l'amministrazione.",
+        "La durata effettiva può variare da una pratica all'altra a seconda della complessità della domanda e dell'eventuale necessità di documenti aggiuntivi o verifiche amministrative e di sicurezza."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: nieuwe update over verwerkingstijden voor tijdelijk verblijf, werk- en studievergunningen",
+     "summary": "De Canadese immigratiedienst heeft een nieuwe update gepubliceerd over de geschatte wachttijden voor aanvragen en verlengingen van tijdelijk verblijf. De update laat een daling zien in de verwerkingstijd voor het verlengen van werk- en studievergunningen voor wie vanuit Canada aanvraagt.",
+     "sections": [
+      {
+       "heading": "Wat is er veranderd?",
+       "paragraphs": [
+        "Volgens mediaberichten op basis van Immigration, Refugees and Citizenship Canada (IRCC) zijn de geschatte verwerkingstijden tussen 2 en 9 december bijgewerkt voor de volgende aanvragen:",
+        "De verlenging van werkvergunningen (work permit extensions) vanuit Canada is met twee weken verkort en duurt nu naar schatting 9 weken in plaats van 11 weken. Deze schatting omvat ook post-graduation work permits (PGWP) en bridging open work permits (BOWP).",
+        "De verlenging van studievergunningen (study permit extensions) vanuit Canada is eveneens met twee weken afgenomen en bedraagt nu circa 6 weken in plaats van 8.",
+        "Nieuwe aanvragen voor een werkvergunning vanuit Canada duren nu naar schatting 15 weken (was 16), terwijl aanvragen ingediend vanuit de Verenigde Staten zijn gestegen naar 6 weken (was 4 weken).",
+        "De verwerking van bezoekersdossiers (visitor records) vanuit Canada is gedaald naar 248 dagen, vergeleken met 262 dagen de week ervoor."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Mensen die in Canada verblijven en hun werkvergunning (work permit) of studievergunning (study permit) willen verlengen.",
+        "Werknemers, studenten en bezoekers die nieuwe aanvragen indienen vanuit Canada of vanuit de Verenigde Staten."
+       ]
+      },
+      {
+       "heading": "Wat moet u weten?",
+       "paragraphs": [],
+       "bullets": [
+        "Deze termijnen zijn louter geschatte tijden (processing times) en geen gegarandeerde of bindende deadlines voor de overheid.",
+        "De werkelijke duur kan per dossier verschillen afhankelijk van de complexiteit van de aanvraag en of er extra documenten of veiligheids- en administratieve controles nodig zijn."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Neue Aktualisierung der Bearbeitungszeiten für befristeten Aufenthalt, Arbeits- und Studienerlaubnisse",
+     "summary": "Die kanadische Einwanderungsbehörde hat eine neue Aktualisierung der geschätzten Wartezeiten für Anträge auf befristeten Aufenthalt und deren Verlängerung veröffentlicht. Die Aktualisierung zeigt kürzere Bearbeitungszeiten für die Verlängerung von Arbeits- und Studienerlaubnissen bei Antragstellung aus Kanada.",
+     "sections": [
+      {
+       "heading": "Was hat sich geändert?",
+       "paragraphs": [
+        "Laut Medienberichten unter Berufung auf Immigration, Refugees and Citizenship Canada (IRCC) wurden die geschätzten Bearbeitungszeiten zwischen dem 2. und 9. Dezember für folgende Anträge aktualisiert:",
+        "Die Verlängerung von Arbeitserlaubnissen (work permit extensions) aus Kanada verkürzte sich um zwei Wochen und dauert nun schätzungsweise 9 statt 11 Wochen. Diese Schätzung umfasst auch Post-Graduation Work Permits (PGWP) und Bridging Open Work Permits (BOWP).",
+        "Die Verlängerung von Studienerlaubnissen (study permit extensions) aus Kanada verkürzte sich ebenfalls um zwei Wochen und liegt nun bei etwa 6 statt 8 Wochen.",
+        "Neue Anträge auf eine Arbeitserlaubnis aus Kanada dauern jetzt schätzungsweise 15 Wochen (zuvor 16), während Anträge aus den USA auf 6 Wochen angestiegen sind (zuvor 4 Wochen).",
+        "Die Bearbeitungsdauer für Besuchernachweise (visitor records) aus Kanada sank auf 248 Tage im Vergleich zu 262 Tagen in der Vorwoche."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen mit Wohnsitz in Kanada, die ihre Arbeitserlaubnis (work permit) oder Studienerlaubnis (study permit) verlängern möchten.",
+        "Arbeitskräfte, Studierende und Besuchende, die neue Anträge aus Kanada oder den Vereinigten Staaten einreichen."
+       ]
+      },
+      {
+       "heading": "Was Sie wissen müssen",
+       "paragraphs": [],
+       "bullets": [
+        "Diese Fristen sind lediglich Richtwerte (processing times) und stellen keine garantierten oder für die Behörde bindenden Fristen dar.",
+        "Die tatsächliche Dauer kann je nach Einzelfall variieren, abhängig von der Komplexität des Antrags sowie eventuell erforderlichen zusätzlichen Dokumenten oder Sicherheits- und Verwaltungsprüfungen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: New Update on Processing Times for Temporary Residence, Work, and Study Permits",
+     "summary": "Canadian immigration authorities have published a new update on estimated processing times for temporary residence and extension applications. The update shows a reduction in processing times for work and study permit extensions submitted from inside Canada.",
+     "sections": [
+      {
+       "heading": "What has changed?",
+       "paragraphs": [
+        "According to media reports citing Immigration, Refugees and Citizenship Canada (IRCC), estimated processing times were updated between December 2 and December 9 for the following applications:",
+        "Work permit extensions applied for from inside Canada decreased by two weeks, now taking an estimated 9 weeks instead of 11. This estimate includes post-graduation work permits (PGWP) and bridging open work permits (BOWP).",
+        "Study permit extensions from inside Canada also decreased by two weeks, now taking approximately 6 weeks instead of 8.",
+        "New work permit applications submitted from inside Canada now take an estimated 15 weeks (down from 16), while applications submitted from the United States increased to 6 weeks (up from 4 weeks).",
+        "The processing time for visitor records from inside Canada dropped to 248 days, compared to 262 days the previous week."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Individuals residing in Canada who wish to extend their work permit or study permit.",
+        "Workers, students, and visitors submitting new applications from inside Canada or from the United States."
+       ]
+      },
+      {
+       "heading": "What do you need to know?",
+       "paragraphs": [],
+       "bullets": [
+        "These processing times are only estimates and are neither guaranteed deadlines nor legally binding on the department.",
+        "The actual timeframe may vary from one application to another depending on its complexity and whether additional documents or security and administrative checks are required."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA",
+    "US"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-11T05:57:50.074Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "c41a02c64efd",
    "title": "مجلس الدولة الفرنسي يرفض منح الجنسية لمغربيين بسبب \"عدم الاندماج الاجتماعي\"",
