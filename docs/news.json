@@ -1,7 +1,259 @@
 {
- "updatedAt": "2026-12-13T21:43:07.981Z",
- "count": 16,
+ "updatedAt": "2026-12-14T14:37:05.252Z",
+ "count": 17,
  "items": [
+  {
+   "id": "29a9ca4ed296",
+   "title": "منح الاستحقاق العالقة تربك حسابات الطلبة المغاربة بفرنسا",
+   "summary": "يواجه عشرات الطلبة المغاربة بمدارس المهندسين في فرنسا أزمة مالية بسبب تأخر صرف منح الاستحقاق، مما دفعهم لإطلاق عريضة إلكترونية للمطالبة بتسريع المستحقات.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "عشرات الطلبة المغاربة المتفوقين بمدارس المهندسين في فرنسا كيعانيو من أزمة مالية بسبب تعطل صرف منح الاستحقاق المخصصة لهم من طرف السلطات المغربية برسم الموسم الجامعي الحالي."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الطلبة المغاربة المتتابعون لدراستهم بمدارس المهندسين في فرنسا بعد تخرجهم من الأقسام التحضيرية."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "التنسيق ومتابعة العريضة الإلكترونية المفتوحة عبر منصة \"Change.org\" للمطالبة بالتعجيل بصرف المستحقات."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "7 دجنبر 2026: إطلاق العريضة الإلكترونية عبر منصة \"Change.org\"."
+     ]
+    }
+   ],
+   "image": "https://i1.hespress.com/wp-content/overlay/2026/09/universite-france.jpeg",
+   "translations": {
+    "fr": {
+     "title": "Les bourses de mérite en suspens perturbent les calculs des étudiants marocains en France",
+     "summary": "Des dizaines d'étudiants marocains dans les écoles d'ingénieurs en France font face à une crise financière en raison du retard de versement des bourses de mérite, ce qui les a poussés à lancer une pétition en ligne pour réclamer l'accélération du versement de leurs dus.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Des dizaines d'étudiants marocains brillants dans les écoles d'ingénieurs en France souffrent d'une crise financière en raison du retard de versement des bourses de mérite qui leur sont octroyées par les autorités marocaines pour l'année universitaire en cours."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les étudiants marocains poursuivant leurs études dans les écoles d'ingénieurs en France après avoir réussi les classes préparatoires."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Coordonner et suivre la pétition électronique ouverte sur la plateforme \"Change.org\" pour réclamer l'accélération du versement des dus."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "7 décembre 2026 : Lancement de la pétition électronique sur la plateforme \"Change.org\"."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Las becas de mérito pendientes desconciertan los planes de los estudiantes marroquíes en Francia",
+     "summary": "Decenas de estudiantes marroquíes en escuelas de ingenieros en Francia se enfrentan a una crisis financiera debido al retraso en el pago de las becas de mérito, lo que les ha llevado a lanzar una petición en línea para exigir la aceleración de sus pagos.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Decenas de destacados estudiantes marroquíes en escuelas de ingenieros en Francia sufren una crisis financiera debido a la interrupción en el pago de las becas de mérito asignadas por las autoridades marroquíes para el presente curso universitario."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los estudiantes marroquíes que continúan sus estudios en escuelas de ingenieros en Francia tras graduarse de las clases preparatorias."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Coordinar y seguir la petición electrónica abierta a través de la plataforma \"Change.org\" para exigir la pronta entrega de los pagos."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "7 de diciembre de 2026: Lanzamiento de la petición electrónica a través de la plataforma \"Change.org\"."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Le borse di merito in sospeso scompigliano i piani degli studenti marocchini in Francia",
+     "summary": "Decine di studenti marocchini nelle scuole di ingegneria in Francia affrontano una crisi finanziaria a causa del ritardo nell'erogazione delle borse di merito, spingendoli a lanciare una petizione online per chiedere di accelerare i pagamenti.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Decine di brillanti studenti marocchini nelle scuole di ingegneria in Francia stanno affrontando una crisi finanziaria a causa del blocco nell'erogazione delle borse di merito assegnate loro dalle autorità marocchine per l'anno accademico in corso."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è coinvolto?",
+       "paragraphs": [],
+       "bullets": [
+        "Gli studenti marocchini che proseguono gli studi nelle scuole di ingegneria in Francia dopo aver completato le classi preparatorie."
+       ]
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Coordinarsi e seguire la petizione elettronica aperta sulla piattaforma \"Change.org\" per chiedere l'accelerazione dell'erogazione delle spettanze."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "7 dicembre 2026: Lancio della petizione elettronica sulla piattaforma \"Change.org\"."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Openstaande meritobeurzen verstoren de plannen van Marokkaanse studenten in Frankrijk",
+     "summary": "Tientalls Marokkaanse studenten aan hogescholen voor ingenieurswetenschappen in Frankrijk worden geconfronteerd met een financiële crisis vanwege de vertraging in de uitbetaling van de meritobeurzen, wat hen ertoe heeft gebracht een online petitie te starten om te eisen dat de betalingen worden versneld.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Tientalls uitstekende Marokkaanse studenten aan ingenieursscholen in Frankrijk kampen met een financiële crisis als gevolg van de vertraagde uitbetaling van de meritobeurzen die hun door de Marokkaanse autoriteiten zijn toegekend voor het huidige academische jaar."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie is erbij betrokken?",
+       "paragraphs": [],
+       "bullets": [
+        "De Marokkaanse studenten die hun studie voortzetten aan ingenieursscholen in Frankrijk na hun afstuderen aan de voorbereidende klassen."
+       ]
+      },
+      {
+       "heading": "Wat moet je doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Coördineren en de open online petitie via het platform \"Change.org\" volgen om aan te dringen op een snelle uitbetaling van de tegoeden."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "7 december 2026: Lancering van de online petitie via het platform \"Change.org\"."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Ausstehende Leistungsstipendien bringen die Planungen marokkanischer Studierender in Frankreich durcheinander",
+     "summary": "Dutzende marokkanische Studierende an Ingenieurschulen in Frankreich stehen aufgrund verzögerter Auszahlungen von Leistungsstipendien vor einer Finanzkrise, weshalb sie eine Online-Petition gestartet haben, um die Beschleunigung der Auszahlungen zu fordern.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Dutzende herausragende marokkanische Studierende an Ingenieurschulen in Frankreich leiden unter einer Finanzkrise aufgrund der verzögerten Auszahlung der ihnen von den marokkanischen Behörden für das laufende akademische Jahr zugewiesenen Leistungsstipendien."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Die marokkanischen Studierenden, die ihr Studium an Ingenieurschulen in Frankreich nach ihrem Abschluss an den Vorbereitungsklassen fortsetzen."
+       ]
+      },
+      {
+       "heading": "Was musst du tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Sich koordinieren und die offene Online-Petition über die Plattform „Change.org“ verfolgen, um die beschleunigte Auszahlung der Gelder zu fordern."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "7. Dezember 2026: Start der Online-Petition über die Plattform „Change.org“."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Pending merit scholarships disrupt plans of Moroccan students in France",
+     "summary": "Dozens of Moroccan students in engineering schools in France are facing a financial crisis due to delayed disbursement of merit scholarships, prompting them to launch an online petition demanding the acceleration of their dues.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Dozens of brilliant Moroccan students in engineering schools in France are suffering from a financial crisis due to the disruption in the disbursement of merit scholarships allocated to them by the Moroccan authorities for the current academic year."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Moroccan students continuing their studies in engineering schools in France after graduating from preparatory classes."
+       ]
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [],
+       "bullets": [
+        "Coordinate and follow the open electronic petition via the \"Change.org\" platform to demand the prompt disbursement of dues."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 7, 2026: Launch of the electronic petition via the \"Change.org\" platform."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "other",
+   "countries": [
+    "FR",
+    "MA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-14T14:33:05.662Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "33df3edcf911",
    "title": "كيبيك كتسد نهائياً باب برنامج الإقامة الدائمة (PEQ)",
