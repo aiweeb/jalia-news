@@ -1,7 +1,831 @@
 {
- "updatedAt": "2026-12-14T14:37:05.252Z",
- "count": 17,
+ "updatedAt": "2026-12-15T12:32:21.379Z",
+ "count": 20,
  "items": [
+  {
+   "id": "4d26fdb1488f",
+   "title": "قنصلية متنقلة فـ سيوداد ريال لتسهيل الوثائق الإدارية للمغاربة فـ إسبانيا",
+   "summary": "نظمات القنصلية العامة للمملكة المغربية بمدريد قنصلية متنقلة فـ مدينة سيوداد ريال الإسبانية، باش تقدم خدمات إدارية وقنصلية للمغاربة المقيمين فـ المنطقة وتجنبهم عناء التنقل لمدريد.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "نظمات القنصلية العامة المغربية بمدريد قنصلية متنقلة فـ مدينة سيوداد ريال (Ciudad Real) التابعة لجهة كاستيا لا مانتشا (Castilla-La Mancha)، باش تقدم خدماتها للمغاربة المقيمين فـ المنطقة. هاد المبادرة كتعتبَر الثالثة من نوعها فـ هاد المدينة من سنة 2023، وجات فـ إطار سياسة القرب وتسهيل المساطر الإدارية، خصوصاً مع قرب عطلة نهاية السنة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو هي الخدمات اللي تقدمات؟",
+     "paragraphs": [],
+     "bullets": [
+      "إنجاز وتسليم جوازات السفر وبطاقات التعريف الوطنية.",
+      "تصحيح الإمضاءات.",
+      "تقديم استشارات قانونية وعدلية."
+     ]
+    },
+    {
+     "heading": "شنو المبادرات والأخبار الجديدة؟",
+     "paragraphs": [],
+     "bullets": [
+      "عقد القنصل العام لقاء مع جمعيات الجالية فـ المنطقة لمناقشة انشغالات المغاربة وتعزيز ارتباط الشباب بالهوية الوطنية.",
+      "استعراض إجراءات رقمنة وتبسيط المساطر الإدارية اعتماداً على نظام حجز المواعيد.",
+      "تقديم برامج حكومية مشتركة بين المغرب وإسبانيا لتدريس اللغة العربية والثقافة المغربية فـ المدارس الإسبانية.",
+      "الاستعداد لتنظيم قنصليات متنقلة فـ مناطق أخرى مستقبلاً، وتخصيص أيام نهاية الأسبوع لتنظيم أبواب مفتوحة فـ مقر القنصلية بمدريد."
+     ]
+    }
+   ],
+   "image": "https://i1.hespress.com/wp-content/overlay/2026/12/consulat-madrid-2.jpg",
+   "translations": {
+    "fr": {
+     "title": "Un consulat mobile à Ciudad Real pour faciliter les démarches administratives des Marocains en Espagne",
+     "summary": "Le consulat général du Royaume du Maroc à Madrid a organisé un consulat mobile dans la ville espagnole de Ciudad Real, afin d'offrir des services administratifs et consulaires aux Marocains résidant dans la région et leur éviter de devoir se déplacer à Madrid.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le consulat général du Maroc à Madrid a organisé un consulat mobile dans la ville de Ciudad Real, située dans la région de Castille-La Manche (Castilla-La Mancha), afin de fournir ses services aux Marocains résidant dans la région. Cette initiative est la troisième du genre dans cette ville depuis 2023 et s'inscrit dans le cadre de la politique de proximité et de simplification des procédures administratives, notamment à l'approche des vacances de fin d'année."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Quels sont les services fournis ?",
+       "paragraphs": [],
+       "bullets": [
+        "Établissement et délivrance des passeports et des cartes d'identité nationales.",
+        "Légalisation de signatures.",
+        "Prestation de conseils juridiques et adoulaires."
+       ]
+      },
+      {
+       "heading": "Quelles sont les nouvelles initiatives et actualités ?",
+       "paragraphs": [],
+       "bullets": [
+        "Le consul général a tenu une réunion avec des associations de la communauté marocaine de la région pour discuter de leurs préoccupations et renforcer l'attachement des jeunes à l'identité nationale.",
+        "Présentation des mesures de numérisation et de simplification des démarches administratives basées sur un système de prise de rendez-vous.",
+        "Présentation de programmes gouvernementaux conjoints entre le Maroc et l'Espagne pour l'enseignement de la langue arabe et de la culture marocaine dans les écoles espagnoles.",
+        "Préparation de futurs consulats mobiles dans d'autres régions, et organisation de journées portes ouvertes les week-ends au siège du consulat à Madrid."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Un consulado móvil en Ciudad Real para facilitar los trámites administrativos a los marroquíes en España",
+     "summary": "El Consulado General del Reino de Marruecos en Madrid organizó un consulado móvil en la ciudad española de Ciudad Real para prestar servicios administrativos y consulares a los marroquíes residentes en la región y evitarles el desplazamiento a Madrid.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Consulado General de Marruecos en Madrid organizó un consulado móvil en la ciudad de Ciudad Real, ubicada en la región de Castilla-La Mancha, para ofrecer sus servicios a los marroquíes residentes en la zona. Esta iniciativa es la tercera de este tipo en esta ciudad desde 2023 y se enmarca en la política de proximidad y simplificación de los trámites administrativos, especialmente ante la proximidad de las vacaciones de fin de año."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué servicios se prestaron?",
+       "paragraphs": [],
+       "bullets": [
+        "Expedición y entrega de pasaportes y Documentos Nacionales de Identidad.",
+        "Legitimación de firmas.",
+        "Prestación de asesoramiento legal y notarial."
+       ]
+      },
+      {
+       "heading": "¿Cuáles son las nuevas iniciativas y novedades?",
+       "paragraphs": [],
+       "bullets": [
+        "El cónsul general mantuvo una reunión con asociaciones de la comunidad marroquí de la zona para debatir sus preocupaciones y reforzar el vínculo de los jóvenes con la identidad nacional.",
+        "Presentación de las medidas de digitalización y simplificación de los trámites administrativos basadas en el sistema de cita previa.",
+        "Presentación de programas gubernamentales conjuntos entre Marruecos y España para la enseñanza de la lengua árabe y la cultura marroquí en las escuelas españolas.",
+        "Preparación para la organización de futuros consulados móviles en otras regiones y la programación de jornadas de puertas abiertas los fines de semana en la sede del consulado en Madrid."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Un consolato mobile a Ciudad Real per facilitare i documenti amministrativi dei marocchini in Spagna",
+     "summary": "Il Consolato Generale del Regno del Marocco a Madrid ha organizzato un consolato mobile nella città spagnola di Ciudad Real per fornire servizi amministrativi e consolari ai marocchini residenti nella regione ed evitare loro il viaggio fino a Madrid.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il Consolato Generale del Marocco a Madrid ha organizzato un consolato mobile nella città di Ciudad Real, situata nella regione di Castiglia-La Mancia (Castilla-La Mancha), per offrire i suoi servizi ai marocchini residenti nella zona. Questa iniziativa è la terza del suo genere in questa città dal 2023 e rientra nel quadro della politica di prossimità e di semplificazione delle procedure amministrative, soprattutto in vista delle vacanze di fine anno."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Quali servizi sono stati forniti?",
+       "paragraphs": [],
+       "bullets": [
+        "Rilascio e consegna di passaporti e carte d'identità nazionali.",
+        "Autenticazione delle firme.",
+        "Consulenza legale e notarile."
+       ]
+      },
+      {
+       "heading": "Quali sono le nuove iniziative e novità?",
+       "paragraphs": [],
+       "bullets": [
+        "Il Console Generale ha tenuto un incontro con le associazioni della comunità marocchina della regione per discutere le loro preoccupazioni e rafforzare il legame dei giovani con l'identità nazionale.",
+        "Presentazione delle misure di digitalizzazione e semplificazione delle procedure amministrative basate su un sistema di prenotazione degli appuntamenti.",
+        "Presentazione di programmi governativi congiunti tra Marocco e Spagna per l'insegnamento della lingua araba e della cultura marocchina nelle scuole spagnole.",
+        "Preparativi per l'organizzazione di futuri consolati mobili in altre regioni e l'organizzazione di giornate porte aperte nei fine settimana presso la sede del consolato a Madrid."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Mobiel consulaat in Ciudad Real om administratieve documenten voor Marokkanen in Spanje te vergemakkelijken",
+     "summary": "Het Consulaat-Generaal van het Koninkrijk Marokko in Madrid heeft een mobiel consulaat georganiseerd in de Spaanse stad Ciudad Real om administratieve en consulaire diensten te verlenen aan Marokkanen die in de regio wonen, zodat zij niet naar Madrid hoeven te reizen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Het Consulaat-Generaal van Marokko in Madrid heeft een mobiel consulaat georganiseerd in de stad Ciudad Real, gelegen in de regio Castilla-La Mancha, om diensten te verlenen aan Marokkanen die in de regio wonen. Dit initiatief is de derde in zijn soort in deze stad sinds 2023 en maakt deel uit van het beleid van nabijheid en vereenvoudiging van administratieve procedures, vooral met het oog op de komende eindejaarsvakantie."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Welke diensten zijn er verleend?",
+       "paragraphs": [],
+       "bullets": [
+        "Aanvraag en afgifte van paspoorten en nationale identiteitskaarten.",
+        "Legalisatie van handtekeningen.",
+        "Verlenen van juridisch en notarieel advies."
+       ]
+      },
+      {
+       "heading": "Wat zijn de nieuwe initiatieven en het nieuws?",
+       "paragraphs": [],
+       "bullets": [
+        "De consul-generaal hield een bijeenkomst met verenigingen van de Marokkaanse gemeenschap in de regio om hun zorgen te bespreken en de verbondenheid van jongeren met de nationale identiteit te versterken.",
+        "Presentatie van maatregelen voor digitalisering en vereenvoudiging van administratieve procedures op basis van een afsprakensysteem.",
+        "Presentatie van gezamenlijke overheidsplannen tussen Marokko en Spanje voor het onderwijs van de Arabische taal en de Marokkaanse cultuur in Spaanse scholen.",
+        "Voorbereidingen voor het organiseren van toekomstige mobiele consulaten in andere regio's en het reserveren van weekenden voor open dagen op het hoofdkantoor van het consulaat in Madrid."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Mobiles Konsulat in Ciudad Real zur Erleichterung administrativer Formalitäten für Marokkaner in Spanien",
+     "summary": "Das Generalkonsulat des Königreichs Marokko in Madrid hat ein mobiles Konsulat in der spanischen Stadt Ciudad Real organisiert, um den in der Region lebenden Marokkanern administrative und konsularische Dienstleistungen anzubieten und ihnen den Weg nach Madrid zu ersparen.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Das marokkanische Generalkonsulat in Madrid hat ein mobiles Konsulat in der Stadt Ciudad Real in der Region Kastilien-La Mancha (Castilla-La Mancha) organisiert, um den in der Region ansässigen Marokkanern seine Dienste anzubieten. Diese Initiative ist die dritte ihrer Art in dieser Stadt seit 2023 und erfolgt im Rahmen der Politik der Bürgernähe und der Vereinfachung von Verwaltungsverfahren, insbesondere angesichts der bevorstehenden Jahresendfeiertage."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Welche Dienstleistungen wurden angeboten?",
+       "paragraphs": [],
+       "bullets": [
+        "Ausstellung und Aushändigung von Reisepässen und nationalen Personalausweisen.",
+        "Beglaubigung von Unterschriften.",
+        "Erbringung von Rechts- und Notarberatung."
+       ]
+      },
+      {
+       "heading": "Welche neuen Initiativen und Nachrichten gibt es?",
+       "paragraphs": [],
+       "bullets": [
+        "Der Generalkonsul traf sich mit Vertretern von Vereinsvertretern der marokkanischen Gemeinschaft in der Region, um ihre Anliegen zu besprechen und die Bindung der Jugendlichen an die nationale Identität zu stärken.",
+        "Vorstellung von Maßnahmen zur Digitalisierung und Vereinfachung von Verwaltungsverfahren auf der Grundlage eines Terminbuchungssystems.",
+        "Präsentation gemeinsamer Regierungsprogramme zwischen Marokko und Spanien für den Unterricht der arabischen Sprache und der marokkanischen Kultur an spanischen Schulen.",
+        "Vorbereitungen für die Organisation künftiger mobiler Konsulate in anderen Regionen sowie die Einplanung von Tagen der offenen Tür an Wochenenden am Sitz des Konsulats in Madrid."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Mobile consulate in Ciudad Real to facilitate administrative documents for Moroccans in Spain",
+     "summary": "The Consulate General of the Kingdom of Morocco in Madrid organized a mobile consulate in the Spanish city of Ciudad Real to provide administrative and consular services to Moroccans residing in the region and save them the trip to Madrid.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Consulate General of Morocco in Madrid organized a mobile consulate in the city of Ciudad Real, located in the region of Castilla-La Mancha, to serve Moroccans residing in the area. This initiative is the third of its kind in this city since 2023 and comes as part of a policy of proximity and streamlining administrative procedures, especially ahead of the end-of-year holidays."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What services were provided?",
+       "paragraphs": [],
+       "bullets": [
+        "Processing and issuance of passports and national identity cards.",
+        "Legalization of signatures.",
+        "Provision of legal and notary consultations."
+       ]
+      },
+      {
+       "heading": "What are the new initiatives and news?",
+       "paragraphs": [],
+       "bullets": [
+        "The Consul General held a meeting with community associations in the region to discuss the concerns of Moroccans and strengthen young people's connection to national identity.",
+        "Review of measures to digitize and simplify administrative procedures using an appointment scheduling system.",
+        "Presentation of joint government programs between Morocco and Spain to teach the Arabic language and Moroccan culture in Spanish schools.",
+        "Preparation for organizing future mobile consulates in other regions, and dedicating weekends to hosting open days at the consulate headquarters in Madrid."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "consular",
+   "countries": [
+    "ES",
+    "MA"
+   ],
+   "status": "official",
+   "priority": 2,
+   "date": "2026-12-15T12:17:12.763Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "83a7df1397de",
+   "title": "كندا: مقاطعة بريتيش كولومبيا كتوجه 727 دعوة جديدة للحصول على الإقامة الدائمة",
+   "summary": "وجه برنامج الترشيح الإقليمي لمقاطعة بريتيش كولومبيا (BCPNP) 727 دعوة للعمال الأجانب للتقديم على الترشيح الإقليمي المؤهل للإقامة الدائمة (PR). السحب عرف انخفاض فالحد الأدنى للنقط والأجور المطلوبة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، وباقي ماتأكدش رسمياً، أعلنات مقاطعة بريتيش كولومبيا فكندا عن سحب جديد فإطار برنامج الترشيح الإقليمي (BCPNP)، فين وجهات 727 دعوة للعمال الأجانب باش يديرو الخطوة الموالية نحو الإقامة الدائمة (PR).",
+      "هاد السحب سجل أدنى مستوى فالشروط المطلوبة هاد السنة، سواء بالنسبة لعدد النقط أو للحد الأدنى ديال الأجر المطلوب فعروض العمل."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "أصحاب عروض العمل فمهن ماهرة (TEER 0–3) براتب كيوصل لـ 47 دولار على الأقل فالساعة و92,000 دولار فالسنة (تمت دعوة 332 مرشح).",
+      "المرشحين اللي حصلو على نقط تسجيل ما تقلش على 123 نقطة (تمت دعوة 395 مرشح)."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "المرشحين اللي توصلو بالدعوات عندهم أجل 30 يوم من تاريخ الدعوة باش يرسلو ملف طلب الترشيح الإقليمي كامل.",
+      "من بعد الحصول على الترشيح الرسمي من المقاطعة، كيرجع فإمكان المرشح تقديم طلب الإقامة الدائمة (PR) للحكومة الفيدرالية الكندية."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "10 دجنبر 2026: تاريخ إجراء السحب وإرسال الدعوات للمرشحين.",
+      "داخل أجل 30 يوم: الموعد النهائي لتقديم طلب الترشيح الإقليمي بعد استلام الدعوة.",
+      "31 مارس 2027: آخر أجل للمقاطعات لاستغلال الأماكن الإضافية المخصصة للترشيح الإقليمي."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/BCPNP-DEC-10-DRAW.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : La province de la Colombie-Britannique lance 727 nouvelles invitations pour la résidence permanente",
+     "summary": "Le Programme de déclaration des candidats de la Colombie-Britannique (BCPNP) a envoyé 727 invitations à des travailleurs étrangers pour présenter une demande de nomination provinciale menant à la résidence permanente (PR). Le tirage a enregistré une baisse du nombre minimum de points et de salaire requis.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, non encore confirmés officiellement, la province de la Colombie-Britannique au Canada a annoncé un nouveau tirage dans le cadre du Programme de déclaration des candidats de la Colombie-Britannique (BCPNP), au cours duquel 727 invitations ont été envoyées à des travailleurs étrangers pour franchir l'étape suivante vers la résidence permanente (PR).",
+        "Ce tirage a enregistré le niveau le plus bas des exigences requises cette année, tant pour le nombre de points que pour le salaire minimum exigé dans les offres d'emploi."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les titulaires d'une offre d'emploi dans des professions qualifiées (TEER 0–3) avec un salaire atteignant au moins 47 dollars l'heure et 92 000 dollars par an (332 candidats invités).",
+        "Les candidats ayant obtenu un score d'inscription d'au moins 123 points (395 candidats invités)."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats ayant reçu une invitation disposent d'un délai de 30 jours à compter de la date de l'invitation pour soumettre un dossier complet de demande de nomination provinciale.",
+        "Après avoir obtenu la nomination officielle de la province, le candidat peut poser sa candidature pour la résidence permanente (PR) auprès du gouvernement fédéral canadien."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "10 décembre 2026 : Date du tirage au sort et de l'envoi des invitations aux candidats.",
+        "Dans un délai de 30 jours : Date limite pour soumettre la demande de nomination provinciale après réception de l'invitation.",
+        "31 mars 2027 : Date limite pour que les provinces utilisent les places supplémentaires allouées à la nomination provinciale."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: La provincia de Columbia Británica emite 727 nuevas invitaciones para obtener la residencia permanente",
+     "summary": "El Programa de Nominación Provincial de Columbia Británica (BCPNP) envió 727 invitaciones a trabajadores extranjeros para solicitar la nominación provincial elegible para la residencia permanente (PR). El sorteo registró una disminución en el puntaje mínimo y los salarios requeridos.",
+     "sections": [
+      {
+       "heading": "¿Qué pasó?",
+       "paragraphs": [
+        "Según informes de prensa, aún no confirmados oficialmente, la provincia de Columbia Británica en Canadá anunció un nuevo sorteo en el marco del Programa de Nominación Provincial (BCPNP), enviando 727 invitaciones a trabajadores extranjeros para dar el siguiente paso hacia la residencia permanente (PR).",
+        "Este sorteo registró el nivel más bajo en los requisitos solicitados este año, tanto en el número de puntos como en el salario mínimo requerido en las ofertas de empleo."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están interesados?",
+       "paragraphs": [],
+       "bullets": [
+        "Titulares de ofertas de trabajo en profesiones cualificadas (TEER 0–3) con un salario de al menos 47 dólares por hora y 92.000 dólares al año (332 candidatos invitados).",
+        "Candidatos que hayan obtenido una puntuación de registro de al menos 123 puntos (395 candidatos invitados)."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Los candidatos que hayan recibido una invitación tienen un plazo de 30 días a partir de la fecha de la invitación para enviar un expediente completo de solicitud de nominación provincial.",
+        "Tras obtener la nominación oficial de la provincia, el candidato puede presentar la solicitud de residencia permanente (PR) ante el gobierno federal canadiense."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "10 de diciembre de 2026: Fecha de realización del sorteo y envío de invitaciones a los candidatos.",
+        "En un plazo de 30 días: Fecha límite para presentar la solicitud de nominación provincial tras recibir la invitación.",
+        "31 de marzo de 2027: Último plazo para que las provincias aprovechen los cupos adicionales asignados a la nominación provincial."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: La provincia della Columbia Britannica invia 727 nuovi inviti per la residenza permanente",
+     "summary": "Il British Columbia Provincial Nominee Program (BCPNP) ha inviato 727 inviti a lavoratori stranieri per candidarsi alla nomina provinciale valida per la residenza permanente (PR). L'estrazione ha visto un calo dei punteggi minimi e degli stipendi richiesti.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, non ancora confermato ufficialmente, la provincia della Columbia Britannica in Canada ha annunciato una nuova estrazione nell'ambito del Provincial Nominee Program (BCPNP), inviando 727 inviti a lavoratori stranieri per fare il passo successivo verso la residenza permanente (PR).",
+        "Questa estrazione ha registrato il livello più basso nei requisiti richiesti quest'anno, sia per quanto riguarda il punteggio sia per il salario minimo richiesto nelle offerte di lavoro."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "I titolari di offerte di lavoro in professioni qualificate (TEER 0–3) con uno stipendio pari ad almeno 47 dollari all'ora e 92.000 dollari all'anno (332 candidati invitati).",
+        "I candidati che hanno ottenuto un punteggio di registrazione non inferiore a 123 punti (395 candidati invitati)."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati che hanno ricevuto l'invito hanno 30 giorni di tempo dalla data dell'invito per inviare il fascicolo completo di domanda di nomina provinciale.",
+        "Dopo aver ottenuto la nomina ufficiale dalla provincia, il candidato può presentare domanda di residenza permanente (PR) al governo federale canadese."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "10 dicembre 2026: Data di svolgimento dell'estrazione e invio degli inviti ai candidati.",
+        "Entro 30 giorni: Termine ultimo per presentare la domanda di nomina provinciale dopo aver ricevuto l'invito.",
+        "31 marzo 2027: Termine ultimo per le province per utilizzare i posti aggiuntivi assegnati alla nomina provinciale."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Provincie Brits-Columbia verstuurt 727 nieuwe uitnodigingen voor permanente verblijfsvergunning",
+     "summary": "Het British Columbia Provincial Nominee Program (BCPNP) heeft 727 uitnodigingen gestuurd naar buitenlandse werknemers om een provinciale nominatie aan te vragen die recht geeft op een permanente verblijfsvergunning (PR). Bij de loting zijn de minimale vereiste punten en salarissen gedaald.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediarapporten, die nog niet officieel zijn bevestigd, heeft de Canadese provincie Brits-Columbia een nieuwe loting aangekondigd in het kader van het Provincial Nominee Program (BCPNP), waarbij 727 uitnodigingen zijn verstuurd naar buitenlandse werknemers om de volgende stap te zetten richting een permanente verblijfsvergunning (PR).",
+        "Deze loting liet de laagste vereisten van dit jaar zien, zowel wat betreft het aantal punten als het vereiste minimumsalaris in de vacatures."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Voor wie geldt dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen met een jobaanbod in geschoolde beroepen (TEER 0–3) met een salaris van ten minste 47 dollar per uur en 92.000 dollar per jaar (332 kandidaten uitgenodigd).",
+        "Kandidaten die een registratiescore van ten minste 123 punten hebben behaald (395 kandidaten uitgenodigd)."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten die een uitnodiging hebben ontvangen, hebben vanaf de datum van de uitnodiging 30 dagen de tijd om een volledig dossier voor de provinciale nominatie in te dienen.",
+        "Na het behalen van de officiële provinciale nominatie kan de kandidaat een aanvraag voor een permanente verblijfsvergunning (PR) indienen bij de Canadese federale overheid."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "10 december 2026: Datum van de loting en verzending van de uitnodigingen naar de kandidaten.",
+        "Binnen 30 dagen: Uiterste datum voor het indienen van de provinciale nominatieaanvraag na ontvangst van de uitnodiging.",
+        "31 maart 2027: Uiterste datum voor provincies om de extra toegewezen plaatsen voor provinciale nominatie te gebruiken."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Provinz British Columbia verschickt 727 neue Einladungen für eine dauerhafte Aufenthaltsgenehmigung",
+     "summary": "Das British Columbia Provincial Nominee Program (BCPNP) hat 727 Einladungen an ausländische Arbeitskräfte verschickt, um sich für eine prowinzielle Nominierung zu bewerben, die für eine dauerhafte Aufenthaltsgenehmigung (PR) qualifiziert. Bei der Ziehung gesunken sind die Mindestpunktzahl und die geforderten Gehälter.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge, die noch nicht offiziell bestätigt wurden, hat die kanadische Provinz British Columbia eine neue Ziehung im Rahmen des Provincial Nominee Program (BCPNP) angekündigt und 727 Einladungen an ausländische Arbeitskräfte verschickt, um den nächsten Schritt in Richtung einer dauerhaften Aufenthaltsgenehmigung (PR) zu machen.",
+        "Diese Ziehung verzeichnete die niedrigsten Anforderungen dieses Jahres, sowohl bezüglich der Punktzahl als auch des geforderten Mindestgehalts bei den Stellenangeboten."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Inhaber von Stellenangeboten in qualifizierten Berufen (TEER 0–3) mit einem Gehalt von mindestens 47 Dollar pro Stunde und 92.000 Dollar pro Jahr (332 Kandidaten eingeladen).",
+        "Kandidaten mit einer Registrierungspunktzahl von mindestens 123 Punkten (395 Kandidaten eingeladen)."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten, die eine Einladung erhalten haben, haben ab dem Datum der Einladung 30 Tage Zeit, um einen vollständigen Antrag auf prowinzielle Nominierung einzureichen.",
+        "Nach Erhalt der offiziellen Nominierung durch die Provinz kann der Kandidat bei der kanadischen Bundesregierung einen Antrag auf eine dauerhafte Aufenthaltsgenehmigung (PR) stellen."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "10. Dezember 2026: Datum der Ziehung und des Versands der Einladungen an die Kandidaten.",
+        "Innerhalb von 30 Tagen: Frist zur Einreichung des Antrags auf prowinzielle Nominierung nach Erhalt der Einladung.",
+        "31. März 2027: Letzte Frist für die Provinzen, die zusätzlich zugewiesenen Plätze für die prowinzielle Nominierung zu nutzen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: British Columbia Province Issues 727 New Invitations for Permanent Residence",
+     "summary": "The British Columbia Provincial Nominee Program (BCPNP) issued 727 invitations to foreign workers to apply for provincial nomination qualifying for permanent residence (PR). The draw saw a drop in the minimum required points and salary.",
+     "sections": [
+      {
+       "heading": "What Happened?",
+       "paragraphs": [
+        "According to media reports, not yet officially confirmed, the province of British Columbia in Canada announced a new draw under the Provincial Nominee Program (BCPNP), issuing 727 invitations to foreign workers to take the next step toward permanent residence (PR).",
+        "This draw recorded the lowest requirements this year, both in terms of the number of points and the minimum required salary in job offers."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who Is Affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Job offer holders in skilled occupations (TEER 0–3) with a wage reaching at least $47 per hour and $92,000 per year (332 candidates invited).",
+        "Candidates who achieved a registration score of at least 123 points (395 candidates invited)."
+       ]
+      },
+      {
+       "heading": "What Should You Do?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidates who received invitations have 30 days from the date of the invitation to submit a complete provincial nomination application file.",
+        "After obtaining the official nomination from the province, the candidate can apply for permanent residence (PR) to the Canadian federal government."
+       ]
+      },
+      {
+       "heading": "Important Dates",
+       "paragraphs": [],
+       "bullets": [
+        "10 December 2026: Date of the draw and sending invitations to candidates.",
+        "Within 30 days: Deadline to submit the provincial nomination application after receiving the invitation.",
+        "31 March 2027: Final deadline for provinces to utilize additional allocations for provincial nomination."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-15T12:23:46.165Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "c422aa1dae36",
+   "title": "كندا: مانيتوبا تفتح المجال لحاملي تصاريح العمل المؤقتة للترشح للإقامة الدائمة",
+   "summary": "حسب تقارير إعلامية، أعلن برنامج الترشيح لإقليم مانيتوبا الكندي عن تنظيم سحوبات تستهدف حاملي تصاريح العمل المفتوحة للحصول على الترشيح الإقليمي للإقامة الدائمة. هاد السحوبات تهمّ الأشخاص اللي حصلو على رسالة دعم الإقليم بين يوليوز وغشت 2025.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، تحديث جديد فموقع برنامج الترشيح لإقليم مانيتوبا (MPNP) كيدعو حاملي تصاريح العمل المفتوحة اللي عندهم رسالة دعم الإقليم (Manitoba Support Letter - MSL) والمحصل عليها بين 1 يوليوز و31 غشت 2025، باش يقدمو طلبات الترشيح الإقليمي اللي كتوصل للإقامة الدائمة (permanent residence).",
+      "هاد التغييرات جاية فإطار السياسة العامة المؤقتة (Temporary Public Policy - TPP) الصادرة عن إدارة الهجرة الكندية (IRCC)، واللي كتعطي مهلة للمقاطعات حتى لـ 31 مارس 2027 لاستغلال المقاعد الإضافية للترشيح."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الأشخاص اللي عندهم تصريح عمل مفتوح (open work permit) صادر عن IRCC بموجب السياسة العامة المؤقتة (TPP).",
+      "اللي حصلو على رسالة دعم مانيتوبا (MSL) بين 1 يوليوز و31 غشت 2025."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير والشروط المطلوبة؟",
+     "paragraphs": [],
+     "bullets": [
+      "يكون عندك تصريح عمل مفتوح ساري المفعول صادر بموجب سياسة (TPP).",
+      "تكون خدام حاليا بدوام كامل (full-time) عند صاحب عمل فمانيتوبا يقدم ليك عرض عمل طويل الأجل.",
+      "تكون جمعتي على الأقل 6 أشهر ديال العمل المتواصل بدوام كامل فمانيتوبا (أو سنة كاملة بالنسبة للناس اللي قراو فمقاطعة كندية أخرى).",
+      "إثبات المهارات اللغوية بالإنجليزية أو الفرنسية المناسبة للمهنة.",
+      "تقديم خطة استقرار (Settlement Plan) كتوضح كيفاش غادي تعيش وتخدم وتستقر فمانيتوبا."
+     ]
+    },
+    {
+     "heading": "شكون مستثنى فهاد المرحلة؟",
+     "paragraphs": [],
+     "bullets": [
+      "الأشخاص اللي حصلو على رسالة الدعم (MSL) بعد 31 غشت 2025 ماغاديش يتم الاختيار ديالهم فهاد الجولة وخاصهم يتسناو التحديثات الجاية.",
+      "حاملو تصاريح العمل بعد التخرج (PGWP)، أو تصاريح عمل الزوج/الزوجة (spousal work permit)، أو تصاريح برنامج العمال الأجانب المؤقتين (TFWP)."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Manitoba-TPP-targeted-draws.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : le Manitoba ouvre la voie à la résidence permanente pour les titulaires de permis de travail temporaires",
+     "summary": "Selon des médias, le Programme de nomination des candidats du Manitoba a annoncé l'organisation de tirages au sort ciblant les titulaires d'un permis de travail ouvert pour l'obtention d'une nomination provinciale menant à la résidence permanente. Ces tirages concernent les personnes ayant obtenu une lettre de soutien de la province entre juillet et août 2025.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des médias, une nouvelle mise à jour sur le site du Programme de nomination des candidats du Manitoba (MPNP) invite les titulaires de permis de travail ouverts possédant une Manitoba Support Letter (MSL) obtenue entre le 1er juillet et le 31 août 2025 à soumettre leur demande de nomination provinciale menant à la permanent residence.",
+        "Ces changements interviennent dans le cadre de la Politique publique temporaire (TPP) émise par l'Immigration, Réfugiés et Citoyenneté Canada (IRCC), qui donne aux provinces un délai jusqu'au 31 mars 2027 pour utiliser les places de nomination supplémentaires."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes titulaires d'un open work permit délivré par IRCC en vertu de la politique TPP.",
+        "Les personnes ayant reçu la Manitoba Support Letter (MSL) entre le 1er juillet et le 31 août 2025."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire et quelles sont les conditions requises ?",
+       "paragraphs": [],
+       "bullets": [
+        "Avoir un open work permit valide délivré en vertu de la politique TPP.",
+        "Travailler actuellement à temps plein (full-time) auprès d'un employeur au Manitoba qui vous offre un emploi à long terme.",
+        "Avoir accumulé au moins 6 mois de travail continu à temps plein au Manitoba (ou une année complète pour les personnes ayant étudié dans une autre province canadienne).",
+        "Prouver des compétences linguistiques en anglais ou en français adaptées à la profession.",
+        "Présenter un plan d'établissement (Settlement Plan) expliquant comment vous prévoyez de vivre, travailler et vous installer au Manitoba."
+       ]
+      },
+      {
+       "heading": "Qui est exclu à cette étape ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes ayant obtenu la MSL après le 31 août 2025 ne seront pas sélectionnées lors de ce tirage et doivent attendre les prochaines mises à jour.",
+        "Les titulaires d'un permis de travail post-diplôme (PGWP), d'un permis de travail pour conjoint (spousal work permit), ou d'un permis du Programme des travailleurs étrangers temporaires (TFWP)."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Manitoba abre la puerta a la residencia permanente para titulares de permisos de trabajo temporales",
+     "summary": "Según informes de prensa, el Programa de Nominación de Candidatos de Manitoba anunció la realización de sorteos dirigidos a titulares de permisos de trabajo abiertos para obtener una nominación provincial hacia la residencia permanente. Estos sorteos conciernen a quienes recibieron una carta de apoyo provincial entre julio y agosto de 2025.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según informes de prensa, una nueva actualización en el sitio del Programa de Nominación de Candidatos de Manitoba (MPNP) invita a los titulares de permisos de trabajo abiertos que cuenten con una Manitoba Support Letter (MSL) obtenida entre el 1 de julio y el 31 de agosto de 2025 a presentar sus solicitudes de nominación provincial para la permanent residence.",
+        "Estos cambios se inscriben en el marco de la Política Pública Temporal (TPP) emitida por la autoridad de migración de Canadá (IRCC), que otorga a las provincias de plazo hasta el 31 de marzo de 2027 para aprovechar los cupos de nominación adicionales."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Personas con un open work permit emitido por IRCC en virtud de la TPP.",
+        "Quienes hayan obtenido una Manitoba Support Letter (MSL) entre el 1 de julio y el 31 de agosto de 2025."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer y cuáles son los requisitos?",
+       "paragraphs": [],
+       "bullets": [
+        "Tener un open work permit válido emitido bajo la política TPP.",
+        "Estar trabajando actualmente a tiempo completo (full-time) con un empleador en Manitoba que ofrezca una oferta de trabajo a largo plazo.",
+        "Haber acumulado al menos 6 meses de trabajo continuo a tiempo completo en Manitoba (o un año completo para quienes hayan estudiado en otra provincia canadiense).",
+        "Demostrar competencias lingüísticas en inglés o francés adecuadas para la profesión.",
+        "Presentar un plan de asentamiento (Settlement Plan) que explique cómo vas a vivir, trabajar y asentarte en Manitoba."
+       ]
+      },
+      {
+       "heading": "¿Quiénes quedan excluidos en esta etapa?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas que hayan recibido la MSL después del 31 de agosto de 2025 no serán seleccionadas en esta ronda y deberán esperar a las próximas actualizaciones.",
+        "Los titulares de permisos de trabajo posterior a la graduación (PGWP), permisos de trabajo de cónyuge (spousal work permit) o permisos del Programa de Trabajadores Extranjeros Temporales (TFWP)."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: il Manitoba apre alla residenza permanente per i titolari di permessi di lavoro temporanei",
+     "summary": "Secondo fonti di stampa, il Programma di Nomina dei Candidati del Manitoba ha annunciato l'organizzazione di estrazioni rivolte ai titolari di permessi di lavoro aperti per ottenere la nomina provinciale per la residenza permanente. Le estrazioni riguardano chi ha ricevuto una lettera di supporto della provincia tra luglio e agosto 2025.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo fonti di stampa, un nuovo aggiornamento sul sito del Programma di Nomina del Manitoba (MPNP) invita i titolari di permessi di lavoro aperti che dispongono di una Manitoba Support Letter (MSL) ottenuta tra il 1° luglio e il 31 agosto 2025 a presentare domanda di nomina provinciale per la permanent residence.",
+        "Questi cambiamenti rientrano nell'ambito della Politica Pubblica Temporanea (TPP) emanata dal ministero dell'Immigrazione canadese (IRCC), che concede alle province tempo fino al 31 marzo 2027 per utilizzare le quote di nomina aggiuntive."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Le persone in possesso di un open work permit rilasciato da IRCC nell'ambito della TPP.",
+        "Coloro che hanno ottenuto una Manitoba Support Letter (MSL) tra il 1° luglio e il 31 agosto 2025."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare e quali sono i requisiti?",
+       "paragraphs": [],
+       "bullets": [
+        "Avere un open work permit in corso di validità rilasciato nell'ambito della politica TPP.",
+        "Lavorare attualmente a tempo pieno (full-time) presso un datore di lavoro nel Manitoba che offra un'offerta di lavoro a lungo termine.",
+        "Aver accumulato almeno 6 mesi di lavoro continuo a tempo pieno nel Manitoba (o un anno intero per chi ha studiato in un'altra provincia canadese).",
+        "Dimostrare competenze linguistiche in inglese o francese adeguate alla professione.",
+        "Presentare un piano di insediamento (Settlement Plan) che spieghi come si intende vivere, lavorare e stabilirsi nel Manitoba."
+       ]
+      },
+      {
+       "heading": "Chi è escluso in questa fase?",
+       "paragraphs": [],
+       "bullets": [
+        "Chi ha ottenuto la MSL dopo il 31 agosto 2025 non sarà selezionato in questo turno e dovrà attendere i prossimi aggiornamenti.",
+        "I titolari di permessi di lavoro post-laurea (PGWP), permessi di lavoro per coniugi (spousal work permit) o permessi del Programma Lavoratori Stranieri Temporanei (TFWP)."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Manitoba opent weg naar permanente verblijfsvergunning voor houders van tijdelijke werkvergunningen",
+     "summary": "Volgens mediaberichten heeft het Manitoba Provincial Nominee Program lotingen aangekondigd gericht op houders van een open werkvergunning om een provinciale nominatie voor een permanente verblijfsvergunning te verkrijgen. Deze lotingen gelden voor personen die tussen juli en augustus 2025 een ondersteuningsbrief van de provincie hebben ontvangen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten nodigt een nieuwe update op de website van het Manitoba Provincial Nominee Program (MPNP) houders van een open werkvergunning die beschikken over een Manitoba Support Letter (MSL) verkregen tussen 1 juli en 31 augustus 2025 uit om een aanvraag in te dienen voor een provinciale nominatie die leidt tot permanent residence.",
+        "Deze wijzigingen vinden plaats in het kader van het Tijdelijke Openbaar Beleid (TPP) van de Canadese immigratiedienst (IRCC), dat provincies tot 31 maart 2027 de tijd geeft om aanvullende nominatieplaatsen te benutten."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen met een open work permit afgegeven door IRCC onder het TPP-beleid.",
+        "Personen die tussen 1 juli en 31 augustus 2025 een Manitoba Support Letter (MSL) hebben ontvangen."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen en wat zijn de voorwaarden?",
+       "paragraphs": [],
+       "bullets": [
+        "In het bezit zijn van een geldige open work permit afgegeven onder het TPP-beleid.",
+        "Momenteel fulltime werken bij een werkgever in Manitoba die een langetermijnaanbod voor werk biedt.",
+        "Minstens 6 maanden ononderbroken fulltime werkervaring hebben opgebouwd in Manitoba (of een heel jaar voor personen die in een andere Canadese provincie hebben gestudeerd).",
+        "Aantonen van taalvaardigheid in het Engels of Frans die past bij het beroep.",
+        "Indienen van een vestigingsplan (Settlement Plan) waarin wordt uitgelegd hoe u van plan bent te leven, werken en zich te vestigen in Manitoba."
+       ]
+      },
+      {
+       "heading": "Wie is in deze fase uitgesloten?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen die de MSL na 31 augustus 2025 hebben ontvangen, worden in deze ronde niet geselecteerd en moeten wachten op toekomstige updates.",
+        "Houders van een post-afstudeerwerkvergunning (PGWP), echtgenotewerkvergunning (spousal work permit) of werkvergunningen via het Tijdelijke Buitenlandse Werknemersprogramma (TFWP)."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Manitoba öffnet Weg zur dauerhaften Aufenthaltsgenehmigung für Inhaber temporärer Arbeitserlaubnisse",
+     "summary": "Medienberichten zufolge hat das Nominierungsprogramm der kanadischen Provinz Manitoba Ziehungen für Inhaber offener Arbeitserlaubnisse angekündigt, um eine prowinzielle Nominierung für eine dauerhafte Aufenthaltsgenehmigung zu erhalten. Diese Ziehungen betreffen Personen, die zwischen Juli und August 2025 ein Unterstützungsschreiben der Provinz erhalten haben.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge fordert ein neues Update auf der Website des Manitoba Provincial Nominee Program (MPNP) Inhaber offener Arbeitserlaubnisse, die zwischen dem 1. Juli und dem 31. August 2025 ein Unterstützungsschreiben der Provinz (Manitoba Support Letter - MSL) erhalten haben, dazu auf, Anträge auf prowinzielle Nominierung für eine permanent residence einzureichen.",
+        "Diese Änderungen erfolgen im Rahmen der temporären öffentlichen Richtlinie (Temporary Public Policy - TPP) der kanadischen Einwanderungsbehörde (IRCC), die den Provinzen bis zum 31. März 2027 Zeit gibt, zusätzliche Nominierungsplätze zu nutzen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen mit einer von IRCC im Rahmen der TPP ausgestellten open work permit.",
+        "Personen, die zwischen dem 1. Juli und dem 31. August 2025 einen Manitoba Support Letter (MSL) erhalten haben."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun und welche Bedingungen gelten?",
+       "paragraphs": [],
+       "bullets": [
+        "Eine gültige open work permit besitzen, die im Rahmen der TPP-Richtlinie ausgestellt wurde.",
+        "Derzeit Vollzeit (full-time) bei einem Arbeitgeber in Manitoba beschäftigt sein, der ein langfristiges Stellenangebot vorlegt.",
+        "Mindestens 6 Monate ununterbrochene Vollzeitarbeit in Manitoba nachweisen (oder ein ganzes Jahr für Personen, die in einer anderen kanadischen Provinz studiert haben).",
+        "Nachweis angemessener Sprachkenntnisse in Englisch oder Französisch passend zum Beruf.",
+        "Vorlegen eines Einlebungsplans (Settlement Plan), der erklärt, wie Sie in Manitoba leben, arbeiten und sich niederlassen wollen."
+       ]
+      },
+      {
+       "heading": "Wer ist in dieser Phase ausgeschlossen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen, die den MSL nach dem 31. August 2025 erhalten haben, werden in dieser Runde nicht berücksichtigt und müssen auf spätere Updates warten.",
+        "Inhaber von Arbeitserlaubnissen nach dem Studium (PGWP), Ehepartner-Arbeitserlaubnissen (spousal work permit) oder Arbeitserlaubnissen des temporären ausländischen Arbeitnehmerprogramms (TFWP)."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: Manitoba Opens Pathway to Permanent Residence for Temporary Work Permit Holders",
+     "summary": "According to media reports, the Manitoba Provincial Nominee Program has announced draws targeting open work permit holders to obtain provincial nomination for permanent residence. These draws apply to individuals who received a provincial support letter between July and August 2025.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, a new update on the Manitoba Provincial Nominee Program (MPNP) website invites open work permit holders with a Manitoba Support Letter (MSL) obtained between July 1 and August 31, 2025, to submit applications for provincial nomination leading to permanent residence.",
+        "These changes come under the Temporary Public Policy (TPP) issued by Immigration, Refugees and Citizenship Canada (IRCC), which gives provinces until March 31, 2027, to utilize additional nomination allocations."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible?",
+       "paragraphs": [],
+       "bullets": [
+        "Individuals holding an open work permit issued by IRCC under the Temporary Public Policy (TPP).",
+        "Those who received a Manitoba Support Letter (MSL) between July 1 and August 31, 2025."
+       ]
+      },
+      {
+       "heading": "What do you need to do and what are the requirements?",
+       "paragraphs": [],
+       "bullets": [
+        "Hold a valid open work permit issued under the TPP policy.",
+        "Be currently working full-time for an employer in Manitoba offering a long-term job offer.",
+        "Have accumulated at least 6 months of continuous full-time work in Manitoba (or a full year for individuals who studied in another Canadian province).",
+        "Provide proof of language skills in English or French suitable for the occupation.",
+        "Submit a Settlement Plan explaining how you will live, work, and settle in Manitoba."
+       ]
+      },
+      {
+       "heading": "Who is excluded at this stage?",
+       "paragraphs": [],
+       "bullets": [
+        "Individuals who received their Manitoba Support Letter (MSL) after August 31, 2025, will not be selected in this round and must wait for future updates.",
+        "Holders of Post-Graduation Work Permits (PGWP), spousal work permits, or Temporary Foreign Worker Program (TFWP) permits."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-15T12:32:21.378Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "29a9ca4ed296",
    "title": "منح الاستحقاق العالقة تربك حسابات الطلبة المغاربة بفرنسا",
