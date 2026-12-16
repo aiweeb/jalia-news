@@ -1,7 +1,1095 @@
 {
- "updatedAt": "2026-12-16T06:05:11.250Z",
- "count": 21,
+ "updatedAt": "2026-12-16T17:38:10.243Z",
+ "count": 25,
  "items": [
+  {
+   "id": "f3139f7154d2",
+   "title": "هولاندا: تغييرات فـ رسومات الإقامة وشروط الدخل الأدنى ابتداء من يناير 2027",
+   "summary": "أعلنت مصلحة الهجرة والتجنيس الهولندية (IND) على زيادات جديدة فـ رسومات طلبات الإقامة (leges) وتحديث الحد الأدنى للدخل المطلوبة (normbedragen) ابتداء من 1 يناير 2027.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "مصلحة الهجرة والتجنيس (IND) فـ هولاندا أعلنت باللي رسومات تقديم طلبات الإقامة (leges) غادي تزيد بنسبة 3.6 في المائة ابتداء من 1 يناير 2027، وهاد الزيادة كتجي بسبب ارتفاع الأسعار والأجور.",
+      "كيفما كتدير الحكومة الهولندية كل عام، تم تحديث معايير الدخل الأدنى (normbedragen) اللّي خاص تتوفر فـ المتقدمين لطلبات الإقامة المختلفة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "أي شخص باغي يقدم طلب جديد ولا يجدد الإقامة فـ هولاندا ابتداء من بداية عام 2027.",
+      "الأزواج، الأفراد العزاب، الطلبة، والمهاجرون المتخصصون (Kennismigrant) وحاملو البطاقة الزرقاء الأوروبية (Europese blauwe kaart)."
+     ]
+    },
+    {
+     "heading": "شنو هما معايير الدخل الجديدة (Normbedragen)؟",
+     "paragraphs": [],
+     "bullets": [
+      "الأزواج والمقيمون معاً: الحد الأدنى للدخل الخام هو 2385.00 يورو فـ الشهر بلا تعويض العطلة (أو 2575.80 يورو بتعويض العطلة).",
+      "العزاب أو الآباء العزاب: 1669.50 يورو فـ الشهر بلا تعويض العطلة (أو 1803.06 يورو بتعويض العطلة).",
+      "طلبة التكوين المهني (MBO): 958.85 يورو فـ الشهر.",
+      "طلبة التعليم العالي والجامعي (HBO و WO): 1167.64 يورو فـ الشهر.",
+      "المهاجر الماهر (Kennismigrant) بعمر 30 سنة أو أكثر: 6168 يورو فـ الشهر (بلا تعويض العطلة).",
+      "المهاجر الماهر أقل من 30 سنة: 4523 يورو فـ الشهر.",
+      "شرط الراتب المخفض للمهاجر الماهر: 3241 يورو فـ الشهر.",
+      "البطاقة الزرقاء الأوروبية (Europese blauwe kaart): 6168 يورو فـ الشهر (أو 4935 يورو للشرط المخفض)."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "1 يناير 2027: بداية تطبيق الرسومات والمعايير المالية الجديدة.",
+      "من 1 يناير 2027 إلى 30 يونيو 2027: صلاحية مبالغ الحد الأدنى للأجور للعمال والأزواج والعزاب المعلن عنها."
+     ]
+    }
+   ],
+   "image": null,
+   "translations": {
+    "fr": {
+     "title": "Pays-Bas : changements dans les frais de séjour et conditions de revenu minimum à partir de janvier 2027",
+     "summary": "Le Service d'immigration et de naturalisation néerlandais (IND) a annoncé de nouvelles augmentations des frais de demande de séjour (leges) et une mise à jour des montants du revenu minimum requis (normbedragen) à partir du 1er janvier 2027.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le Service d'immigration et de naturalisation (IND) aux Pays-Bas a annoncé que les frais d'introduction des demandes de séjour (leges) augmenteront de 3,6 % à partir du 1er janvier 2027, en raison de la hausse des prix et des salaires.",
+        "Comme le fait le gouvernement néerlandais chaque année, les critères de revenu minimum (normbedragen) requis pour les demandeurs des différents titres de séjour ont été mis à jour."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Toute personne souhaitant déposer une nouvelle demande ou renouveler son titre de séjour aux Pays-Bas à partir du début de l'année 2027.",
+        "Les couples, les personnes célibataires, les étudiants, les travailleurs hautement qualifiés (Kennismigrant) et les titulaires de la Carte bleue européenne (Europese blauwe kaart)."
+       ]
+      },
+      {
+       "heading": "Quels sont les nouveaux critères de revenu (Normbedragen) ?",
+       "paragraphs": [],
+       "bullets": [
+        "Couples et cohabitants : le revenu brut minimum est de 2 385,00 euros par mois sans l'indemnité de congé (ou 2 575,80 euros avec l'indemnité de congé).",
+        "Célibataires ou parents isolés : 1 669,50 euros par mois sans l'indemnité de congé (ou 1 803,06 euros avec l'indemnité de congé).",
+        "Étudiants de la formation professionnelle (MBO) : 958,85 euros par mois.",
+        "Étudiants de l'enseignement supérieur et universitaire (HBO et WO) : 1 167,64 euros par mois.",
+        "Migrant qualifié (Kennismigrant) âgé de 30 ans ou plus : 6 168 euros par mois (sans l'indemnité de congé).",
+        "Migrant qualifié de moins de 30 ans : 4 523 euros par mois.",
+        "Condition de salaire réduit pour migrant qualifié : 3 241 euros par mois.",
+        "Carte bleue européenne (Europese blauwe kaart) : 6 168 euros par mois (ou 4 935 euros pour le critère réduit)."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "1er janvier 2027 : début de l'application des nouveaux frais et critères financiers.",
+        "Du 1er janvier 2027 au 30 juin 2027 : durée de validité des montants du salaire minimum annoncés pour les travailleurs, les couples et les célibataires."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Países Bajos: cambios en las tasas de residencia y requisitos de ingreso mínimo a partir de enero de 2027",
+     "summary": "El Servicio de Inmigración y Naturalización neerlandés (IND) ha anunciado nuevos incrementos en las tasas de las solicitudes de residencia (leges) y la actualización de los ingresos mínimos requeridos (normbedragen) a partir del 1 de enero de 2027.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Servicio de Inmigración y Naturalización (IND) de los Países Bajos ha anunciado que las tasas para la presentación de solicitudes de residencia (leges) aumentarán un 3,6 por ciento a partir del 1 de enero de 2027, debido al aumento de los precios y los salarios.",
+        "Como hace el gobierno neerlandés cada año, se han actualizado los criterios de ingreso mínimo (normbedragen) requeridos para los solicitantes de los diferentes permisos de residencia."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Cualquier persona que desee presentar una nueva solicitud o renovar su residencia en los Países Bajos a partir de principios del año 2027.",
+        "Parejas, personas solteras, estudiantes, migrantes altamente cualificados (Kennismigrant) y titulares de la Tarjeta Azul Europea (Europese blauwe kaart)."
+       ]
+      },
+      {
+       "heading": "¿Cuáles son los nuevos criterios de ingresos (Normbedragen)?",
+       "paragraphs": [],
+       "bullets": [
+        "Parejas y personas que conviven: el ingreso bruto mínimo es de 2385,00 euros al mes sin la paga de vacaciones (o 2575,80 euros con paga de vacaciones).",
+        "Solteros o padres solteros: 1669,50 euros al mes sin la paga de vacaciones (o 1803,06 euros con paga de vacaciones).",
+        "Estudiantes de formación profesional (MBO): 958,85 euros al mes.",
+        "Estudiantes de educación superior y universitaria (HBO y WO): 1167,64 euros al mes.",
+        "Migrante cualificado (Kennismigrant) de 30 años o más: 6168 euros al mes (sin paga de vacaciones).",
+        "Migrante cualificado menor de 30 años: 4523 euros al mes.",
+        "Requisito de salario reducido para migrante cualificado: 3241 euros al mes.",
+        "Tarjeta Azul Europea (Europese blauwe kaart): 6168 euros al mes (o 4935 euros para el criterio reducido)."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "1 de enero de 2027: inicio de la aplicación de las nuevas tasas y criterios financieros.",
+        "Del 1 de enero de 2027 al 30 de junio de 2027: validez de los importes del salario mínimo anunciados para trabajadores, parejas y solteros."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Paesi Bassi: modifiche alle tasse di soggiorno e ai requisiti di reddito minimo a partire da gennaio 2027",
+     "summary": "Il Servizio di Immigrazione e Naturalizzazione olandese (IND) ha annunciato nuovi aumenti delle tasse per le domande di soggiorno (leges) e un aggiornamento dei requisiti di reddito minimo (normbedragen) a partire dal 1° gennaio 2027.",
+     "sections": [
+      {
+       "heading": "Cos'è successo?",
+       "paragraphs": [
+        "Il Servizio di Immigrazione e Naturalizzazione (IND) dei Paesi Bassi ha annunciato che le tasse per la presentazione delle domande di soggiorno (leges) aumenteranno del 3,6 percento a partire dal 1° gennaio 2027, a causa dell'aumento dei prezzi e dei salari.",
+        "Come fa il governo olandese ogni anno, sono stati aggiornati i criteri di reddito minimo (normbedragen) richiesti ai richiedenti per i vari permessi di soggiorno."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "Chiunque intenda presentare una nuova domanda o rinnovare il permesso di soggiorno nei Paesi Bassi a partire dall'inizio del 2027.",
+        "Coppie, persone single, studenti, lavoratori altamente qualificati (Kennismigrant) e titolari della Carta blu europea (Europese blauwe kaart)."
+       ]
+      },
+      {
+       "heading": "Quali sono i nuovi criteri di reddito (Normbedragen)?",
+       "paragraphs": [],
+       "bullets": [
+        "Coppie e conviventi: il reddito lordo minimo è di 2385,00 euro al mese senza indennità di vacanza (o 2575,80 euro con indennità di vacanza).",
+        "Single o genitori single: 1669,50 euro al mese senza indennità di vacanza (o 1803,06 euro con indennità di vacanza).",
+        "Studenti della formazione professionale (MBO): 958,85 euro al mese.",
+        "Studenti dell'istruzione superiore e universitaria (HBO e WO): 1167,64 euro al mese.",
+        "Lavoratore altamente qualificato (Kennismigrant) di 30 anni o più: 6168 euro al mese (senza indennità di vacanza).",
+        "Lavoratore altamente qualificato con meno di 30 anni: 4523 euro al mese.",
+        "Requisito di stipendio ridotto per lavoratore altamente qualificato: 3241 euro al mese.",
+        "Carta blu europea (Europese blauwe kaart): 6168 euro al mese (o 4935 euro per il requisito ridotto)."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "1° gennaio 2027: inizio dell'applicazione delle nuove tasse e dei nuovi criteri finanziari.",
+        "Dal 1° gennaio 2027 al 30 giugno 2027: validità degli importi del salario minimo annunciati per lavoratori, coppie e single."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Nederland: wijzigingen in leges en normbedragen minimuminkomen vanaf januari 2027",
+     "summary": "De Immigratie- en Naturalisatiedienst (IND) heeft nieuwe verhogingen aangekondigd voor de leges voor verblijfsaanvragen en een herziening van de vereiste normbedragen voor het minimuminkomen vanaf 1 januari 2027.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Immigratie- en Naturalisatiedienst (IND) in Nederland heeft bekendgemaakt dat de leges voor het indienen van verblijfsaanvragen per 1 januari 2027 met 3,6 procent zullen stijgen. Deze stijging is het gevolg van hogere prijzen en lonen.",
+        "Zoals de Nederlandse overheid elk jaar doet, zijn de normbedragen voor het vereiste minimuminkomen voor aanvragers van verschillende verblijfsvergunningen bijgewerkt."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Voor wie geldt dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Iedereen die vanaf begin 2027 een nieuwe aanvraag wil indienen of een verblijfsvergunning wil verlengen in Nederland.",
+        "Partners, alleenstaanden, studenten, kennismigranten (Kennismigrant) en houders van de Europese blauwe kaart (Europese blauwe kaart)."
+       ]
+      },
+      {
+       "heading": "Wat zijn de nieuwe normbedragen?",
+       "paragraphs": [],
+       "bullets": [
+        "Echtparen en samenwonenden: het bruto minimuminkomen bedraagt 2.385,00 euro per maand exclusief vakantiegeld (of 2.575,80 euro inclusief vakantiegeld).",
+        "Alleenstaanden of alleenstaande ouders: 1.669,50 euro per maand exclusief vakantiegeld (of 1.803,06 euro inclusief vakantiegeld).",
+        "MBO-studenten: 958,85 euro per maand.",
+        "HBO- en WO-studenten: 1.167,64 euro per maand.",
+        "Kennismigrant van 30 jaar of ouder: 6.168 euro per maand (exclusief vakantiegeld).",
+        "Kennismigrant jonger dan 30 jaar: 4.523 euro per maand.",
+        "Gereduceerd salariscriterium voor kennismigranten: 3.241 euro per maand.",
+        "Europese blauwe kaart (Europese blauwe kaart): 6.168 euro per maand (of 4.935 euro voor het gereduceerde criterium)."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "1 januari 2027: inwerkingtreding van de nieuwe leges en financiële criteria.",
+        "Van 1 januari 2027 tot 30 juni 2027: geldigheid van de bekendgemaakte minimumloonbedragen voor werknemers, echtparen en alleenstaanden."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Niederlande: Änderungen bei Aufenthaltsgebühren und Mindesteinkommensgrenzen ab Januar 2027",
+     "summary": "Die niederländische Einwanderungs- und Naturalisierungsbehörde (IND) hat neue Erhöhungen der Gebühren für Aufenthaltsanträge (leges) und eine Aktualisierung der Mindesteinkommensgrenzen (normbedragen) ab dem 1. Januar 2027 angekündigt.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Die Einwanderungs- und Naturalisierungsbehörde (IND) in den Niederlanden hat bekannt gegeben, dass die Gebühren für Aufenthaltsanträge (leges) ab dem 1. Januar 2027 um 3,6 Prozent steigen werden. Diese Erhöhung ist auf steigende Preise und Löhne zurückzuführen.",
+        "Wie jedes Jahr hat die niederländische Regierung die Mindesteinkommenskriterien (normbedragen) für Antragsteller verschiedener Aufenthaltstitel aktualisiert."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Jede Person, die ab Anfang 2027 einen neuen Antrag stellen oder ihren Aufenthalt in den Niederlanden verlängern möchte.",
+        "Paare, Alleinstehende, Studierende, Hochqualifizierte (Kennismigrant) und Inhaber der Blauen Karte EU (Europese blauwe kaart)."
+       ]
+      },
+      {
+       "heading": "Was sind die neuen Einkommensgrenzen (Normbedragen)?",
+       "paragraphs": [],
+       "bullets": [
+        "Ehepaare und Zusammenlebende: Das Bruttomindesteinkommen beträgt 2.385,00 Euro pro Monat ohne Urlaubsgeld (oder 2.575,80 Euro mit Urlaubsgeld).",
+        "Alleinstehende oder Alleinerziehende: 1.669,50 Euro pro Monat ohne Urlaubsgeld (oder 1.803,06 Euro mit Urlaubsgeld).",
+        "Auszubildende/MBO-Studierende: 958,85 Euro pro Monat.",
+        "Studierende an Fachhochschulen und Universitäten (HBO und WO): 1.167,64 Euro pro Monat.",
+        "Hochqualifizierte Fachkraft (Kennismigrant) im Alter von 30 Jahren oder älter: 6.168 Euro pro Monat (ohne Urlaubsgeld).",
+        "Hochqualifizierte Fachkraft unter 30 Jahren: 4.523 Euro pro Monat.",
+        "Reduziertes Gehaltskriterium für hochqualifizierte Fachkräfte: 3.241 Euro pro Monat.",
+        "Blaue Karte EU (Europese blauwe kaart): 6.168 Euro pro Monat (oder 4.935 Euro für das reduzierte Kriterium)."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "1. Januar 2027: Beginn der Anwendung der neuen Gebühren und Finanzkriterien.",
+        "Vom 1. Januar 2027 bis 30. Juni 2027: Gültigkeitsdauer der angekündigten Mindestlohnbeträge für Arbeitnehmer, Paare und Alleinstehende."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Netherlands: Changes in residence fees and minimum income requirements starting January 2027",
+     "summary": "The Dutch Immigration and Naturalisation Service (IND) has announced new increases in residence permit application fees (leges) and updated minimum income standards (normbedragen) starting January 1, 2027.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Immigration and Naturalisation Service (IND) in the Netherlands announced that residence application fees (leges) will increase by 3.6 percent starting January 1, 2027, due to rising prices and wages.",
+        "As the Dutch government does every year, the minimum income standards (normbedragen) required for applicants of various residence permits have been updated."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Anyone wishing to submit a new application or renew their residence in the Netherlands starting from the beginning of 2027.",
+        "Couples, single individuals, students, highly skilled migrants (Kennismigrant), and holders of the European Blue Card (Europese blauwe kaart)."
+       ]
+      },
+      {
+       "heading": "What are the new income standards (Normbedragen)?",
+       "paragraphs": [],
+       "bullets": [
+        "Couples and cohabitants: the minimum gross income is 2,385.00 euros per month without holiday allowance (or 2,575.80 euros with holiday allowance).",
+        "Singles or single parents: 1,669.50 euros per month without holiday allowance (or 1,803.06 euros with holiday allowance).",
+        "Vocational education students (MBO): 958.85 euros per month.",
+        "Higher education and university students (HBO and WO): 1,167.64 euros per month.",
+        "Highly skilled migrant (Kennismigrant) aged 30 or older: 6,168 euros per month (without holiday allowance).",
+        "Highly skilled migrant under 30 years old: 4,523 euros per month.",
+        "Reduced salary requirement for highly skilled migrants: 3,241 euros per month.",
+        "European Blue Card (Europese blauwe kaart): 6,168 euros per month (or 4,935 euros for the reduced criterion)."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "January 1, 2027: Start of application of the new fees and financial criteria.",
+        "From January 1, 2027 to June 30, 2027: Validity period of the announced minimum wage amounts for workers, couples, and single individuals."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "NL"
+   ],
+   "status": "official",
+   "priority": 3,
+   "date": "2026-12-16T17:27:40.579Z",
+   "officialUrl": "https://ind.nl/nl/nieuws/leges-en-normbedragen-2027-bekend",
+   "videoId": null
+  },
+  {
+   "id": "4f0fdfe2e5cd",
+   "title": "كندا كتوجه 3000 دعوة للإقامة الدائمة للمتقنين للغة الفرنسية",
+   "summary": "حسب تقارير إعلامية، وجهات كندا 3000 دعوة جديدة للمرشحين المتقنين للفرنسية باش يدفوع للإقامة الدائمة عبر نظام إكسبريس إنتري. أدنى معدل نقط (CRS) كان هو 424 نقطة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، أعلنات إدارة الهجرة الكندية (IRCC) على سحب جديد فـ نظام \"إكسبريس إنتري\" (Express Entry) استهدف المترشحين المتقنين للغة الفرنسية، ووجهات فيه 3000 دعوة للتقديم (ITA) على الإقامة الدائمة (PR)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المترشحين اللي جابو أدنى معدل نقط فـ نظام التقييم الشامل (CRS) وصل لـ 424 نقطة.",
+      "اللي قادو الملف ديالهم فـ إكسبريس إنتري قبل من 30 نونبر 2026 (مع الـ 16:33:44 بالتوقيت العالمي UTC)."
+     ]
+    },
+    {
+     "heading": "تسهيلات للعمال داخل كندا",
+     "paragraphs": [],
+     "bullets": [
+      "المترشحين اللي قدمو طلب الإقامة الدائمة (PR) ومقيمين فـ كندا، يقدر يصح ليهم يطلبو تصريح العمل المفتوح الانتقالي (Bridging Open Work Permit - BOWP).",
+      "إلا قدمتي طلب (BOWP) قبل ما يسالي تصريح العمل الحالي ديالك، كتقدر تكمل فـ الخدمة بنفس الشروط تحت وضعية الحفاظ على الوضع القانوني (Maintained status) حتى يخرج القرار فـ الملف ديالك، بشرط تبقى فـ كندا."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/EE-Upcoming-Draw-1.jpg",
+   "translations": {
+    "fr": {
+     "title": "Le Canada envoie 3 000 invitations à la résidence permanente pour les personnes maîtrisant le français",
+     "summary": "Selon des médias, le Canada a envoyé 3 000 nouvelles invitations aux candidats maîtrisant le français pour demander la résidence permanente via le système Express Entry. Le score minimum du Système de classement global (CRS) était de 424 points.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des médias, l'Immigration, Réfugiés et Citoyenneté Canada (IRCC) a annoncé un nouveau tirage dans le système « Express Entry » ciblant les candidats maîtrisant le français, en envoyant 3 000 invitations à présenter une demande (ITA) pour la résidence permanente (PR)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats ayant obtenu un score minimum de 424 points dans le Système de classement global (CRS).",
+        "Ceux qui ont soumis leur profil dans Express Entry avant le 30 novembre 2026 (à 16:33:44 UTC)."
+       ]
+      },
+      {
+       "heading": "Facilités pour les travailleurs au Canada",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats ayant présenté une demande de résidence permanente (PR) et résidant au Canada peuvent être admissibles à demander un permis de travail ouvert de transition (Bridging Open Work Permit - BOWP).",
+        "Si vous demandez le BOWP avant l'expiration de votre permis de travail actuel, vous pouvez continuer à travailler sous les mêmes conditions grâce au statut conservé (Maintained status) jusqu'à ce qu'une décision soit prise sur votre dossier, à condition de rester au Canada."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá emite 3.000 invitaciones de residencia permanente a personas con dominio del francés",
+     "summary": "Según informes de medios, Canadá ha emitido 3.000 nuevas invitaciones a candidatos con dominio del francés para solicitar la residencia permanente a través del sistema Express Entry. La puntuación mínima del CRS fue de 424 puntos.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según informes de medios, la autoridad de migración canadiense (IRCC) ha anunciado un nuevo sorteo en el sistema \"Express Entry\" dirigido a candidatos con dominio del idioma francés, emitiendo 3.000 invitaciones para solicitar (ITA) la residencia permanente (PR)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidatos que alcanzaron la puntuación mínima en el Sistema de Clasificación Global (CRS) de 424 puntos.",
+        "Quienes prepararon su perfil en Express Entry antes del 30 de noviembre de 2026 (a las 16:33:44 UTC)."
+       ]
+      },
+      {
+       "heading": "Facilidades para los trabajadores en Canadá",
+       "paragraphs": [],
+       "bullets": [
+        "Los candidatos que hayan solicitado la residencia permanente (PR) y residan en Canadá pueden solicitar un permiso de trabajo abierto de transición (Bridging Open Work Permit - BOWP).",
+        "Si solicita el BOWP antes de que expire su permiso de trabajo actual, puede continuar trabajando bajo las mismas condiciones gracias al estado mantenido (Maintained status) hasta que se tome una decisión sobre su expediente, siempre que permanezca en Canadá."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Il Canada invia 3.000 inviti di residenza permanente a persone che padroneggiano il francese",
+     "summary": "Secondo i media, il Canada ha inviato 3.000 nuovi inviti ai candidati con un'ottima conoscenza del francese per richiedere la residenza permanente tramite il sistema Express Entry. Il punteggio minimo CRS è stato di 424 punti.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo i media, l'immigrazione canadese (IRCC) ha annunciato un nuovo sorteggio nel sistema \"Express Entry\" rivolto ai candidati con un'ottima conoscenza della lingua francese, inviando 3.000 inviti a presentare domanda (ITA) per la residenza permanente (PR)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati che hanno ottenuto un punteggio minimo nel Sistema di Classificazione Globale (CRS) pari a 424 punti.",
+        "Coloro che hanno completato il proprio profilo in Express Entry prima del 30 novembre 2026 (alle 16:33:44 UTC)."
+       ]
+      },
+      {
+       "heading": "Agevolazioni per i lavoratori all'interno del Canada",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati che hanno presentato domanda di residenza permanente (PR) e risiedono in Canada possono essere idonei a richiedere un permesso di lavoro aperto transitorio (Bridging Open Work Permit - BOWP).",
+        "Se richiedi il BOWP prima della scadenza del tuo attuale permesso di lavoro, puoi continuare a lavorare alle stesse condizioni mantenendo lo stato legale (Maintained status) fino a quando non verrà presa una decisione sul tuo fascicolo, a condizione di rimanere in Canada."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada verstuurt 3.000 uitnodigingen voor permanente residentie aan Franstaligen",
+     "summary": "Volgens mediarapporten heeft Canada 3.000 nieuwe uitnodigingen verstuurd naar kandidaten die het Frans goed beheersen om permanente residentie aan te vragen via het Express Entry-systeem. De minimale CRS-score was 424 punten.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediarapporten heeft de Canadese immigratiedienst (IRCC) een nieuwe loting aangekondigd in het \"Express Entry\"-systeem gericht op kandidaten met een goede beheersing van de Franse taal, waarbij 3.000 uitnodigingen zijn verstuurd om een aanvraag in te dienen (ITA) voor permanente residentie (PR)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt in aanmerking?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten met een minimale score van 424 punten in het Comprehensive Ranking System (CRS).",
+        "Degenen die hun profiel in Express Entry hebben ingediend vóór 30 november 2026 (om 16:33:44 UTC)."
+       ]
+      },
+      {
+       "heading": "Faciliteiten voor werknemers in Canada",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten die permanente residentie (PR) hebben aangevraagd en in Canada wonen, komen mogelijk in aanmerking voor een overbruggingsvergunning voor open werk (Bridging Open Work Permit - BOWP).",
+        "Als u de BOWP aanvraagt voordat uw huidige werkvergunning afloopt, kunt u onder dezelfde voorwaarden blijven werken onder de behouden status (Maintained status) totdat er een besluit is genomen over uw dossier, op voorwaarde dat u in Canada blijft."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada verschickt 3.000 Einladungen zur dauerhaften Aufenthaltsgenehmigung an Personen mit guten Französischkenntnissen",
+     "summary": "Medienberichten zufolge hat Kanada 3.000 neue Einladungen an französischsprachige Bewerber verschickt, um eine dauerhafte Aufenthaltsgenehmigung über das Express Entry-System zu beantragen. Die Mindestpunktezahl (CRS) lag bei 424 Punkten.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge hat die kanadische Einwanderungsbehörde (IRCC) eine neue Ziehung im „Express Entry“-System angekündigt, die sich an Bewerber mit guten Französischkenntnissen richtet. Dabei wurden 3.000 Einladungen zur Bewerbung (ITA) für die dauerhafte Aufenthaltsgenehmigung (PR) ausgestellt."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Bewerber, die eine Mindestpunktezahl im Comprehensive Ranking System (CRS) von 424 Punkten erreicht haben.",
+        "Diejenigen, die ihr Profil in Express Entry vor dem 30. November 2026 (um 16:33:44 Uhr UTC) eingereicht haben."
+       ]
+      },
+      {
+       "heading": "Erleichterungen für Arbeitskräfte in Kanada",
+       "paragraphs": [],
+       "bullets": [
+        "Bewerber, die eine dauerhafte Aufenthaltsgenehmigung (PR) beantragt haben und in Kanada leben, können sich für eine Überbrückungsarbeitserlaubnis (Bridging Open Work Permit - BOWP) qualifizieren.",
+        "Wenn Sie die BOWP beantragen, bevor Ihre aktuelle Arbeitserlaubnis abläuft, können Sie unter demselben Status (Maintained status) weiterarbeiten, bis eine Entscheidung über Ihre Akte getroffen wird, vorausgesetzt, Sie bleiben in Kanada."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada Issues 3,000 Permanent Residency Invitations to French Speakers",
+     "summary": "According to media reports, Canada has issued 3,000 new invitations to candidates proficient in French to apply for permanent residency through the Express Entry system. The minimum score (CRS) was 424 points.",
+     "sections": [
+      {
+       "heading": "What Happened?",
+       "paragraphs": [
+        "According to media reports, Immigration, Refugees and Citizenship Canada (IRCC) announced a new draw under the \"Express Entry\" system targeting candidates proficient in French, issuing 3,000 invitations to apply (ITA) for permanent residency (PR)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is Eligible?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidates who achieved a minimum Comprehensive Ranking System (CRS) score of 424 points.",
+        "Those who set up their profile in Express Entry before November 30, 2026 (at 16:33:44 UTC)."
+       ]
+      },
+      {
+       "heading": "Facilitations for Workers Inside Canada",
+       "paragraphs": [],
+       "bullets": [
+        "Candidates who submitted a permanent residency (PR) application and reside in Canada may be eligible to apply for a Bridging Open Work Permit (BOWP).",
+        "If you apply for a BOWP before your current work permit expires, you can continue working under the same conditions under Maintained status until a decision is made on your file, provided you remain in Canada."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 3,
+   "date": "2026-12-16T17:34:40.438Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "ef848c08b5c9",
+   "title": "كندا: استثناءات من شرط الإقامة 3 سنوات لنقل الجنسية للأطفال المزدادين فالخارج",
+   "summary": "توضيحات قانونية حول الحالات اللي كتعفي الوالدين الكنديين من شرط قضاء 1,095 يوم فكندا باش ينقلو الجنسية لولادهم المزدادين خارج البلاد ابتداء من 15 دجنبر 2025. الإعفاء كيشمل بالخصوص المجنسين واللي الشريك ديالهم تزاد فكندا.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب معطيات قانونية منشورة، كاين استثناءات من القاعدة العامة ديال قانون الجنسية (Bill C-3)، اللي كتفرض على الوالدين الكنديين المزدادين خارج كندا يدوزو 1,095 يوم (3 سنين) فالبلاد قبل ولادة طفلهم باش يقدرو ينقلو ليه الجنسية الكندية (citizenship by descent). هاد الحالات المعفية كتسمح للطفل ياخد الجنسية بلا ما يحتاج الوالد يدوز هاد المدة فكندا."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني بهاد الاستثناءات؟",
+     "paragraphs": [],
+     "bullets": [
+      "الطفل اللي عندو الوالد لاخر (الأب أو الأم) تزاد داخل كندا.",
+      "الوالد الكندي اللي خدا الجنسية عن طريق التجنيس (naturalization) ماشي حيت ورتها على والديه، وتزاد ولدو فالخارج.",
+      "الوالد اللي حصل على الجنسية بقرار تقديري استثنائي (discretionary grant) من الوزير قبل ولادة الطفل.",
+      "العائلات اللي كان فيها الوالد أو الجد خدام خارج كندا لصالح القوات المسلحة الكندية أو الوظيفة العمومية الفيدرالية أو الإقليمية.",
+      "الوالدين اللي هاجرو وخداو الجنسية الكندية قبل سنة 1977 وفق شروط معينة."
+     ]
+    },
+    {
+     "heading": "شنو خاصك تعرف؟",
+     "paragraphs": [],
+     "bullets": [
+      "هاد الشروط والاستثناءات كتركز على الوضعية القانونية ديال الوالدين وكيفاش خداو الجنسية، ماشي على الطفل.",
+      "الأيام المحسوبة (1,095 يوم) ماشي بالضرورة تكون متتالية وكتشمل أي وضع إقامة قانوني دوزو الشخص فكندا قبل ولادة الطفل.",
+      "إلا كانو الوالدين بجوج واخدين الجنسية بالوراثة (by descent)، خاص على الأقل واحد فيهم يكون دوز 1,095 يوم بوحدو فكندا."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "15 دجنبر 2025: الأطفال المزدادين خارج كندا من هاد التاريخ والفوق هما اللي كينطبق عليهم شرط التواجد الفعلي ديال 3 سنين، إلا إلا كانو معفيين بهاد الاستثناءات."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/father-baby-citizenship-2026.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : Exceptions à l'exigence de résidence de 3 ans pour transmettre la nationalité aux enfants nés à l'étranger",
+     "summary": "Clarifications juridiques sur les cas dispensant les parents canadiens de l'obligation de passer 1 095 jours au Canada pour transmettre la nationalité à leurs enfants nés hors du pays à partir du 15 décembre 2025. L'exemption concerne notamment les naturalisés et ceux dont le partenaire est né au Canada.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des données juridiques publiées, il existe des exceptions à la règle générale de la loi sur la nationalité (Bill C-3), qui impose aux parents canadiens nés à l'étranger de passer 1 095 jours (3 ans) dans le pays avant la naissance de leur enfant afin de lui transmettre la nationalité canadienne (citizenship by descent). Ces situations d'exemption permettent à l'enfant d'obtenir la nationalité sans que le parent n'ait besoin de justifier de cette durée de présence au Canada."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné par ces exceptions ?",
+       "paragraphs": [],
+       "bullets": [
+        "L'enfant dont l'autre parent (père ou mère) est né au Canada.",
+        "Le parent canadien ayant obtenu la nationalité par naturalisation (naturalization) et non par filiation, et dont l'enfant est né à l'étranger.",
+        "Le parent ayant obtenu la nationalité par attribution discrétionnaire exceptionnelle (discretionary grant) du ministre avant la naissance de l'enfant.",
+        "Les familles où le parent ou le grand-parent travaillait à l'étranger pour les Forces armées canadiennes ou la fonction publique fédérale ou provinciale.",
+        "Les parents ayant immigré et obtenu la nationalité canadienne avant 1977 sous certaines conditions."
+       ]
+      },
+      {
+       "heading": "Ce que vous devez savoir",
+       "paragraphs": [],
+       "bullets": [
+        "Ces conditions et exceptions reposent sur le statut juridique des parents et la manière dont ils ont acquis la nationalité, et non sur l'enfant.",
+        "Les jours comptabilisés (1 095 jours) ne doivent pas obligatoirement être consécutifs et englobent tout statut de séjour légal passé au Canada avant la naissance de l'enfant.",
+        "Si les deux parents ont acquis la nationalité par filiation (by descent), au moins l'un d'eux doit avoir accumulé individuellement 1 095 jours au Canada."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "15 décembre 2025 : les enfants nés à l'étranger à partir de cette date sont soumis à l'exigence de présence effective de 3 ans, sauf s'ils bénéficient de ces exceptions."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Excepciones al requisito de residencia de 3 años para transmitir la nacionalidad a los hijos nacidos en el extranjero",
+     "summary": "Aclaraciones legales sobre los casos que eximen a los progenitores canadienses del requisito de residir 1.095 días en Canadá para transmitir la nacionalidad a sus hijos nacidos fuera del país a partir del 15 de diciembre de 2025. La exención incluye especialmente a los naturalizados y a quienes tengan una pareja nacida en Canadá.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según información jurídica publicada, existen excepciones a la regla general de la ley de ciudadanía (Bill C-3), que exige a los padres canadienses nacidos fuera de Canadá haber permanecido 1.095 días (3 años) en el país antes del nacimiento de su hijo para transmitirle la nacionalidad canadiense (citizenship by descent). Estos casos exentos permiten al menor adquirir la nacionalidad sin que el progenitor deba cumplir dicho periodo en Canadá."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están incluidos en estas excepciones?",
+       "paragraphs": [],
+       "bullets": [
+        "El menor cuyo otro progenitor (padre o madre) haya nacido dentro de Canadá.",
+        "El progenitor canadiense que haya obtenido la nacionalidad por naturalización (naturalization) y no por herencia familiar, y cuyo hijo haya nacido en el extranjero.",
+        "El progenitor que haya obtenido la nacionalidad por concesión discrecional excepcional (discretionary grant) del ministro antes del nacimiento del menor.",
+        "Las familias en las que el progenitor o abuelo trabajaba en el extranjero para las Fuerzas Armadas Canadienses o la función pública federal o provincial.",
+        "Los progenitores que emigraron y obtuvieron la nacionalidad canadiense antes de 1977 bajo ciertas condiciones."
+       ]
+      },
+      {
+       "heading": "¿Qué debe saber?",
+       "paragraphs": [],
+       "bullets": [
+        "Estas condiciones y excepciones se centran en la situación legal de los progenitores y en cómo obtuvieron la nacionalidad, no en el menor.",
+        "Los días computados (1.095 días) no tienen por qué ser consecutivos e incluyen cualquier estatus de residencia legal en Canadá antes del nacimiento del menor.",
+        "Si ambos progenitores obtuvieron la nacionalidad por descendencia (by descent), al menos uno de ellos debe haber acumulado de manera independiente 1.095 días en Canadá."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "15 de diciembre de 2025: a los niños nacidos en el extranjero a partir de esta fecha se les aplicará el requisito de presencia física de 3 años, a menos que estén exentos en virtud de estas excepciones."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: Eccezioni al requisito di residenza di 3 anni per trasmettere la cittadinanza ai figli nati all'estero",
+     "summary": "Chiarimenti legali sui casi che esentano i genitori canadesi dal requisito di trascorrere 1.095 giorni in Canada per trasmettere la cittadinanza ai figli nati all'estero a partire dal 15 dicembre 2025. L'esenzione riguarda in particolare i naturalizzati e coloro il cui partner è nato in Canada.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo i dati legali pubblicati, esistono eccezioni alla regola generale della legge sulla cittadinanza (Bill C-3), che impone ai genitori canadesi nati fuori dal Canada di trascorrere 1.095 giorni (3 anni) nel Paese prima della nascita del figlio per potergli trasmettere la cittadinanza canadese (citizenship by descent). Questi casi di esenzione permettono al bambino di ottenere la cittadinanza senza che il genitore debba soddisfare tale periodo di soggiorno in Canada."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato da queste eccezioni?",
+       "paragraphs": [],
+       "bullets": [
+        "Il bambino il cui altro genitore (padre o madre) è nato in Canada.",
+        "Il genitore canadese che ha ottenuto la cittadinanza per naturalizzazione (naturalization) e non per discendenza, e il cui figlio è nato all'estero.",
+        "Il genitore che ha ottenuto la cittadinanza tramite concessione discrezionale (discretionary grant) del ministro prima della nascita del bambino.",
+        "Le famiglie in cui un genitore o un nonno lavorava all'estero per le Forze Armate Canadesi o per la pubblica amministrazione federale o provinciale.",
+        "I genitori emigrati che hanno ottenuto la cittadinanza canadese prima del 1977 a determinate condizioni."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna sapere?",
+       "paragraphs": [],
+       "bullets": [
+        "Questi requisiti ed eccezioni si basano sullo status giuridico dei genitori e sul modo in cui hanno ottenuto la cittadinanza, non sul bambino.",
+        "I giorni conteggiati (1.095 giorni) non devono necessariamente essere consecutivi e comprendono qualsiasi periodo di soggiorno legale trascorso in Canada prima della nascita del figlio.",
+        "Se entrambi i genitori hanno ottenuto la cittadinanza per discendenza (by descent), almeno uno di loro deve aver accumulato autonomamente 1.095 giorni in Canada."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "15 dicembre 2025: ai bambini nati all'estero a partire da questa data si applicherà il requisito della presenza fisica di 3 anni, a meno che non rientrino in queste eccezioni."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Uitzonderingen op de verblijfseis van 3 jaar voor het doorgeven van het staatsburgerschap aan in het buitenland geboren kinderen",
+     "summary": "Juridische toelichting over de gevallen waarin Canadese ouders zijn vrijgesteld van de eis om 1.095 dagen in Canada te verblijven om het staatsburgerschap door te geven aan hun in het buitenland geboren kinderen vanaf 15 december 2025. De vrijstelling geldt met name voor genaturaliseerden en voor diegenen van wie de partner in Canada is geboren.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens gepubliceerde juridische gegevens zijn er uitzonderingen op de algemene regel van de burgerschapswet (Bill C-3). Deze wet verplicht Canadese ouders die buiten Canada zijn geboren om vóór de geboorte van hun kind 1.095 dagen (3 jaar) in het land door te brengen om het Canadese staatsburgerschap via afstamming (citizenship by descent) te kunnen doorgeven. Dankzij deze uitzonderingen kan het kind het staatsburgerschap verkrijgen zonder dat de ouder deze periode in Canada hoeft te hebben doorgebracht."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie valt onder deze uitzonderingen?",
+       "paragraphs": [],
+       "bullets": [
+        "Het kind van wie de andere ouder (vader of moeder) in Canada is geboren.",
+        "De Canadese ouder die het staatsburgerschap heeft verkregen via naturalisatie (naturalization) en niet via overerving van de ouders, en wiens kind in het buitenland is geboren.",
+        "De ouder die vóór de geboorte van het kind het staatsburgerschap heeft gekregen via een discretionaire toekenning (discretionary grant) van de minister.",
+        "Gezinnen waarin de ouder of grootouder in het buitenland werkte voor de Canadese strijdkrachten of de federale of provinciale overheidsdienst.",
+        "Ouders die zijn geëmigreerd en onder bepaalde voorwaarden vóór 1977 het Canadese staatsburgerschap hebben verkregen."
+       ]
+      },
+      {
+       "heading": "Wat moet u weten?",
+       "paragraphs": [],
+       "bullets": [
+        "Deze voorwaarden en uitzonderingen richten zich op de juridische status van de ouders en hoe zij het staatsburgerschap hebben verkregen, niet op het kind.",
+        "De meegetelde dagen (1.095 dagen) hoeven niet aaneengesloten te zijn en omvatten elke legale verblijfsstatus die vóór de geboorte van het kind in Canada is doorgebracht.",
+        "Als beide ouders het staatsburgerschap via afstamming (by descent) hebben verkregen, moet ten minste één van hen zelfstandig 1.095 dagen in Canada hebben doorgebracht."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "15 december 2025: kinderen die vanaf deze datum in het buitenland worden geboren, vallen onder de eis van 3 jaar fysieke aanwezigheid, tenzij zij zijn vrijgesteld via deze uitzonderingen."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Ausnahmen von der 3-jährigen Wohnsitzpflicht für die Weitergabe der Staatsbürgerschaft an im Ausland geborene Kinder",
+     "summary": "Rechtliche Klarstellungen zu den Fällen, in denen kanadische Eltern von der Pflicht befreit sind, 1.095 Tage in Kanada zu verbringen, um ab dem 15. Dezember 2025 die Staatsbürgerschaft an ihre im Ausland geborenen Kinder weiterzugeben. Die Ausnahme gilt insbesondere für Einbürgerte und Personen, deren Partner in Kanada geboren wurde.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Nach veröffentlichten rechtlichen Angaben gibt es Ausnahmen von der allgemeinen Regelung des Staatsangehörigkeitsgesetzes (Bill C-3). Dieses schreibt kanadischen Eltern, die außerhalb Kanadas geboren wurden, vor, vor der Geburt ihres Kindes 1.095 Tage (3 Jahre) im Land zu verbringen, um die kanadische Staatsbürgerschaft durch Abstammung (citizenship by descent) weiterzugeben. Diese Ausnahmefälle ermöglichen es dem Kind, die Staatsbürgerschaft zu erhalten, ohne dass der Elternteil diesen Zeitraum in Kanada nachweisen muss."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist von diesen Ausnahmen betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Das Kind, dessen anderer Elternteil (Vater oder Mutter) in Kanada geboren wurde.",
+        "Der kanadische Elternteil, der die Staatsbürgerschaft durch Einbürgerung (naturalization) und nicht durch Abstammung von den Eltern erworben hat, und dessen Kind im Ausland geboren wurde.",
+        "Der Elternteil, der die Staatsbürgerschaft vor der Geburt des Kindes durch eine Ermessensentscheidung (discretionary grant) des Ministers erhalten hat.",
+        "Familien, in denen ein Elternteil oder Großelternteil im Ausland für die kanadischen Streitkräfte oder den öffentlichen Dienst des Bundes oder einer Provinz tätig war.",
+        "Eltern, die eingewandert sind und unter bestimmten Voraussetzungen vor 1977 die kanadische Staatsbürgerschaft erworben haben."
+       ]
+      },
+      {
+       "heading": "Was Sie wissen müssen",
+       "paragraphs": [],
+       "bullets": [
+        "Diese Bedingungen und Ausnahmen beziehen sich auf den rechtlichen Status der Eltern und die Art und Weise, wie sie die Staatsbürgerschaft erworben haben, nicht auf das Kind.",
+        "Die angerechneten Tage (1.095 Tage) müssen nicht zusammenhängend sein und umfassen jeden rechtmäßigen Aufenthaltsstatus in Kanada vor der Geburt des Kindes.",
+        "Haben beide Elternteile die Staatsbürgerschaft durch Abstammung (by descent) erworben, muss mindestens einer von ihnen eigenständig 1.095 Tage in Kanada verbracht haben."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "15. Dezember 2025: Für Kinder, die ab diesem Datum im Ausland geboren werden, gilt die Anforderung einer 3-jährigen tatsächlichen Anwesenheit, es sei denn, sie sind durch diese Ausnahmen befreit."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: Exceptions to the 3-Year Residency Rule for Passing Citizenship to Children Born Abroad",
+     "summary": "Legal clarifications regarding cases that exempt Canadian parents from the requirement to spend 1,095 days in Canada to pass citizenship to their children born abroad starting December 15, 2025. The exemption particularly covers naturalized citizens and those whose partner was born in Canada.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to published legal information, there are exceptions to the general rule under the citizenship law (Bill C-3), which requires Canadian parents born outside Canada to spend 1,095 days (3 years) in the country prior to their child's birth in order to pass on Canadian citizenship by descent. These exempt cases allow the child to obtain citizenship without the parent needing to fulfill this period in Canada."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is covered by these exceptions?",
+       "paragraphs": [],
+       "bullets": [
+        "A child whose other parent (father or mother) was born in Canada.",
+        "A Canadian parent who obtained citizenship through naturalization rather than inheriting it from their parents, and whose child was born abroad.",
+        "A parent who was granted citizenship through an exceptional discretionary grant by the Minister prior to the child's birth.",
+        "Families where a parent or grandparent was employed abroad with the Canadian Armed Forces or the federal or provincial public service.",
+        "Parents who immigrated and obtained Canadian citizenship before 1977 under specific conditions."
+       ]
+      },
+      {
+       "heading": "What you need to know",
+       "paragraphs": [],
+       "bullets": [
+        "These conditions and exceptions focus on the parents' legal status and how they acquired citizenship, rather than on the child.",
+        "The counted days (1,095 days) do not need to be consecutive and include any lawful residency status spent in Canada before the child was born.",
+        "If both parents acquired citizenship by descent, at least one of them must have independently accumulated 1,095 days in Canada."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 15, 2025: Children born outside Canada on or after this date will be subject to the 3-year physical presence requirement, unless they qualify for these exemptions."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "nationality",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-16T17:36:39.084Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "3707416b865b",
+   "title": "إيطاليا: تعديلات جديدة فقانون المالية كتهم مراكز الترحيل، التقاعد ودعم المسنين",
+   "summary": "قدمات الحكومة الإيطالية تعديلات على مشروع قانون المالية كتشمل تخصيص ميزانية لتعزيز مراكز الترحيل (CPR) وتغييرات فنظام التقاعد. هاد الإجراءات مازال مجرد مقترحات قيد المناقشة فالبرلمان وماشي قوانين نافذة حتى يصادق عليها.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، حطات الحكومة الإيطالية حزمة من التعديلات على مشروع قانون المالية (legge di Bilancio) قدام لجنة الميزانية فالبرلمان، وباقي ماتأكداتش هاد الإجراءات بصفة رسمية ونهائية حتى تكمل مسطرة المصادقة.",
+      "فملف الهجرة، كيقترح التعديل رصد 69.4 مليون يورو لتقوية وتجهيز مراكز الاحتجاز والترحيل (CPR)، منها 41.4 مليون يورو لمركز كاستيل فولتورنو (Castel Volturno) و28 مليون يورو لمركز بولونيا (Bologna)، بالإضافة لـ 20 مليون يورو لدعم التعاون الأمني مع بلدان خارج الاتحاد الأوروبي بخصوص مسالك الهجرة.",
+      "وفمجال الشغل والحماية الاجتماعية، كيتضمن المقترح اعتماد نظام تقاعد جديد كيتسمى (Quota 64)، وتقديم منحة 300 يورو لمرة واحدة للمتقاعدين اللي فايتين 75 عام باش يغطيو المصاريف الصحية، مع دراسة إعفاءات ضريبية (Irpef) للشباب اللي قل من 30 عام فاش كيحصلو على أول عقد عمل دائم (tempo indeterminato)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني بهاد التعديلات؟",
+     "paragraphs": [],
+     "bullets": [
+      "المهاجرون الصادرة فحقهم قرارات الترحيل والمعنيون بالإيداع فمراكز الاحتجاز (CPR).",
+      "العمال اللي باغيين يخرجو للتقاعد فسن 64 عام (Quota 64) إلا كملو 39 عام ديال المساهمات للرجال أو 38 عام للعيالات.",
+      "المتقاعدون اللي العمر ديالهم فوق 75 عام (للاستفادة من مساعدة 300 يورو للمصاريف الصحية بعد تقديم طلب).",
+      "الشباب اللي قل من 30 عام فإيطاليا، فحال تمت المصادقة على الإعفاء الضريبي على أول عقد عمل دائم."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة مقترحة",
+     "paragraphs": [],
+     "bullets": [
+      "31 دجنبر 2026: التاريخ المحدد لاستيفاء سنوات المساهمة المطلوبة فـ (Quota 64).",
+      "أبريل 2027: الموعد المقترح لتقديم طلبات التقاعد بنظام (Quota 64).",
+      "ماي 2027: بداية صرف المعاشات الأولى للتقاعد المقترح.",
+      "31 دجنبر 2027: آخر أجل لاستعمال منحة 300 يورو الصحية، والمبالغ اللي ماتستعملاتش غادي يتم استرجاعها."
+     ]
+    }
+   ],
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/migra.jpg",
+   "translations": {
+    "fr": {
+     "title": "Italie : Nouveaux amendements au projet de loi de finances concernant les centres de rétention, les retraites et le soutien aux personnes âgées",
+     "summary": "Le gouvernement italien a présenté des amendements au projet de loi de finances prévoyant un budget pour renforcer les centres de rétention (CPR) et des modifications du système de retraite. Ces mesures ne sont encore que des propositions en cours de discussion au Parlement et n'ont pas force de loi tant qu'elles ne sont pas adoptées.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, le gouvernement italien a déposé un ensemble d'amendements au projet de loi de finances (legge di Bilancio) devant la commission du budget du Parlement. Ces mesures n'ont pas encore été confirmées de manière officielle et définitive, en attendant l'aboutissement de la procédure d'adoption.",
+        "Concernant l'immigration, l'amendement propose d'allouer 69,4 millions d'euros pour renforcer et équiper les centres de rétention et d'expulsion (CPR), dont 41,4 millions d'euros pour le centre de Castel Volturno et 28 millions d'euros pour celui de Bologne (Bologna), en plus de 20 millions d'euros pour soutenir la coopération sécuritaire avec des pays hors Union européenne le long des routes migratoires.",
+        "Dans le domaine de l'emploi et de la protection sociale, la proposition prévoit la mise en place d'un nouveau régime de retraite baptisé « Quota 64 », ainsi qu'une prime unique de 300 euros pour les retraités de plus de 75 ans afin de couvrir des frais de santé. Des exonérations fiscales (Irpef) sont également à l'étude pour les jeunes de moins de 30 ans obtenant leur premier contrat à durée indéterminée (tempo indeterminato)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné par ces amendements ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes migrantes faisant l'objet de décisions d'expulsion et concernées par un placement en centres de rétention (CPR).",
+        "Les travailleurs souhaitant partir à la retraite à 64 ans (Quota 64) s'ils justifient de 39 ans de cotisation pour les hommes ou de 38 ans pour les femmes.",
+        "Les retraités âgés de plus de 75 ans (pour bénéficier d'une aide de 300 euros pour frais de santé, sur demande).",
+        "Les jeunes de moins de 30 ans en Italie, si l'exonération fiscale sur le premier contrat à durée indéterminée (tempo indeterminato) est approuvée."
+       ]
+      },
+      {
+       "heading": "Dates clés proposées",
+       "paragraphs": [],
+       "bullets": [
+        "31 décembre 2026 : date limite pour réunir les années de cotisation requises pour la « Quota 64 ».",
+        "Avril 2027 : date proposée pour le dépôt des demandes de retraite sous le régime « Quota 64 ».",
+        "Mai 2027 : début du versement des premières pensions pour ce régime de retraite proposé.",
+        "31 décembre 2027 : date limite pour utiliser la prime de santé de 300 euros ; les montants non utilisés seront récupérés."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Italia: Nuevas enmiendas a la ley de presupuestos relativas a los centros de expulsión, las pensiones y las ayudas a los mayores",
+     "summary": "El gobierno italiano ha presentado una serie de enmiendas al proyecto de ley de presupuestos que contemplan fondos para reforzar los centros de internamiento y expulsión (CPR) y cambios en el sistema de pensiones. Estas medidas son por ahora meras propuestas en fase de debate en el Parlamento y no entrarán en vigor hasta su aprobación definitiva.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de los medios, el gobierno italiano ha remitido un paquete de enmiendas al proyecto de ley de presupuestos (legge di Bilancio) ante la comisión de presupuestos del Parlamento. Estas medidas no han sido ratificadas de forma oficial y definitiva a la espera de que concluya el trámite parlamentario.",
+        "En materia de migración, la enmienda propone destinar 69,4 millones de euros a reforzar y acondicionar los centros de internamiento y expulsión (CPR): 41,4 millones de euros para el centro de Castel Volturno y 28 millones de euros para el de Bolonia (Bologna), además de 20 millones de euros para apoyar la cooperación en seguridad con países de fuera de la Unión Europea en las rutas migratorias.",
+        "En el ámbito laboral y de protección social, la propuesta incluye la adopción de un nuevo sistema de jubilación denominado «Quota 64» y una ayuda extraordinaria de 300 euros en un pago único para pensionistas mayores de 75 años destinada a gastos sanitarios, además de estudiar exenciones fiscales (Irpef) para jóvenes menores de 30 años en su primer contrato indefinido (tempo indeterminato)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes se ven afectados por estas enmiendas?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas migrantes con órdenes de expulsión que vayan a ser ingresadas en centros de internamiento (CPR).",
+        "Los trabajadores que deseen jubilarse a los 64 años (Quota 64) si han completado 39 años de cotización en el caso de los hombres o 38 años en el de las mujeres.",
+        "Los pensionistas mayores de 75 años (para beneficiarse de la ayuda de 300 euros para gastos sanitarios, previa solicitud).",
+        "Los jóvenes menores de 30 años en Italia, en caso de que se apruebe la exención fiscal para su primer contrato indefinido (tempo indeterminato)."
+       ]
+      },
+      {
+       "heading": "Fechas clave propuestas",
+       "paragraphs": [],
+       "bullets": [
+        "31 de diciembre de 2026: fecha límite fijada para cumplir los años de cotización exigidos para la «Quota 64».",
+        "Abril de 2027: fecha propuesta para la presentación de solicitudes de jubilación bajo la modalidad «Quota 64».",
+        "Mayo de 2027: inicio del abono de las primeras pensiones del régimen propuesto.",
+        "31 de diciembre de 2027: fecha límite para hacer uso de la ayuda sanitaria de 300 euros; las cantidades no utilizadas serán reembolsadas."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Italia: Nuovi emendamenti alla legge di Bilancio su CPR, pensioni e sostegno agli anziani",
+     "summary": "Il governo italiano ha presentato emendamenti al disegno di legge di Bilancio che prevedono lo stanziamento di fondi per potenziare i centri di permanenza per il rimpatrio (CPR) e modifiche al sistema pensionistico. Tali misure sono al momento solo proposte al vaglio del Parlamento e non saranno leggi vigenti fino alla loro approvazione finale.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, il governo italiano ha depositato un pacchetto di emendamenti al disegno di legge di Bilancio davanti alla commissione Bilancio del Parlamento. Tali misure non sono ancora confermate in via ufficiale e definitiva, in attesa del completamento dell'iter di approvazione.",
+        "Sul fronte dell'immigrazione, l'emendamento propone di stanziare 69,4 milioni di euro per rafforzare e attrezzare i centri di permanenza per i rimpatri (CPR), di cui 41,4 milioni di euro per la struttura di Castel Volturno e 28 milioni di euro per quella di Bologna, oltre a 20 milioni di euro a sostegno della cooperazione di sicurezza con paesi extra-UE lungo le rotte migratorie.",
+        "In materia di lavoro e previdenza sociale, la proposta include l'introduzione di un nuovo regime pensionistico denominato «Quota 64» e l'erogazione di un bonus una tantum di 300 euro per i pensionati con più di 75 anni a copertura delle spese sanitarie, insieme allo studio di sgravi fiscali (Irpef) per gli under 30 al loro primo contratto a tempo indeterminato."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato da questi emendamenti?",
+       "paragraphs": [],
+       "bullets": [
+        "I migranti destinatari di provvedimenti di espulsione e soggetti a trattenimento presso i centri di permanenza per il rimpatrio (CPR).",
+        "I lavoratori che desiderano andare in pensione a 64 anni (Quota 64) avendo maturato 39 anni di contributi per gli uomini o 38 anni per le donne.",
+        "I pensionati di età superiore a 75 anni (per usufruire del contributo di 300 euro per spese sanitarie, previa domanda).",
+        "I giovani con meno di 30 anni in Italia, qualora venga approvato lo sgravio fiscale sul primo contratto a tempo indeterminato."
+       ]
+      },
+      {
+       "heading": "Date importanti proposte",
+       "paragraphs": [],
+       "bullets": [
+        "31 dicembre 2026: termine ultimo per maturare gli anni di contribuzione richiesti per «Quota 64».",
+        "Aprile 2027: finestra proposta per la presentazione delle domande di pensionamento con «Quota 64».",
+        "Maggio 2027: decorrenza e avvio del pagamento dei primi trattamenti pensionistici previsti.",
+        "31 dicembre 2027: termine per l'utilizzo del bonus sanitario da 300 euro; le somme non spese saranno recuperate."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Italië: Nieuwe amendementen op de begrotingswet over uitzetcentra, pensioenen en steun voor ouderen",
+     "summary": "De Italiaanse regering heeft amendementen ingediend op de ontwerpbegrotingswet, waaronder budget voor het versterken van uitzetcentra (CPR) en wijzigingen in het pensioenstelsel. Deze maatregelen zijn vooralsnog voorstellen die in het parlement worden besproken en zijn pas van kracht na definitieve goedkeuring.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft de Italiaanse regering een reeks amendementen op de ontwerpbegrotingswet (legge di Bilancio) ingediend bij de begrotingscommissie van het parlement. Deze maatregelen zijn nog niet definitief of officieel bevestigd zolang de goedkeuringsprocedure niet is afgerond.",
+        "Op het gebied van migratie stelt het amendement voor om 69,4 miljoen euro uit te trekken voor het versterken en inrichten van detentie- en uitzetcentra (CPR), waarvan 41,4 miljoen euro voor het centrum in Castel Volturno en 28 miljoen euro voor het centrum in Bologna. Daarnaast is er 20 miljoen euro voorzien ter ondersteuning van de veiligheidssamenwerking met niet-EU-landen langs de migratieroutes.",
+        "Op het vlak van werk en sociale zekerheid bevat het voorstel de invoering van een nieuwe pensioenregeling genaamd «Quota 64», een eenmalige uitkering van 300 euro voor gepensioneerden boven de 75 jaar om medische kosten te dekken, en een onderzoek naar belastingvrijstellingen (Irpef) voor jongeren onder de 30 bij hun eerste contract van onbepaalde duur (tempo indeterminato)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie heeft te maken met deze amendementen?",
+       "paragraphs": [],
+       "bullets": [
+        "Migranten tegen wie een uitzettingsbesluit is uitgevaardigd en die in aanmerking komen voor plaatsing in een uitzetcentrum (CPR).",
+        "Werknemers die op 64-jarige leeftijd met pensioen willen gaan (Quota 64) en beschikken over 39 jaar aan opgebouwde premiejaren voor mannen of 38 jaar voor vrouwen.",
+        "Gepensioneerden ouder dan 75 jaar (om op aanvraag aanspraak te maken op de vergoeding van 300 euro voor zorgkosten).",
+        "Jongeren onder de 30 jaar in Italië, mits de belastingvrijstelling op hun eerste contract voor onbepaalde tijd (tempo indeterminato) wordt goedgekeurd."
+       ]
+      },
+      {
+       "heading": "Belangrijke voorgestelde data",
+       "paragraphs": [],
+       "bullets": [
+        "31 december 2026: uiterste datum om het vereiste aantal premiejaren voor «Quota 64» te hebben bereikt.",
+        "April 2027: voorgestelde startdatum voor het indienen van pensioenaanvragen onder de «Quota 64»-regeling.",
+        "Mei 2027: geplande start van de uitbetaling van de eerste pensioenen volgens de nieuwe regeling.",
+        "31 december 2027: uiterste termijn om de zorgpremie van 300 euro te besteden; niet-gebruikte bedragen worden teruggevorderd."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Italien: Neue Haushaltsänderungen betreffen Abschiebezentren, Renten und Unterstützung für Senioren",
+     "summary": "Die italienische Regierung hat Änderungsanträge zum Haushaltsgesetzentwurf vorgelegt, die Mittel zum Ausbau von Abschiebezentren (CPR) sowie Reformen im Rentensystem vorsehen. Diese Maßnahmen sind derzeit noch Vorschläge in parlamentarischer Beratung und treten erst nach endgültiger Verabschiedung in Kraft.",
+     "sections": [
+      {
+       "heading": "Was ist geschehen?",
+       "paragraphs": [
+        "Medienberichten zufolge hat die italienische Regierung dem Haushaltsausschuss des Parlaments ein Paket von Änderungsanträgen zum Haushaltsgesetzentwurf (legge di Bilancio) vorgelegt. Bis zum Abschluss des parlamentarischen Gesetzgebungsverfahrens sind diese Maßnahmen weder offiziell noch endgültig bestätigt.",
+        "Im Bereich Migration sieht der Änderungsantrag 69,4 Millionen Euro für den Ausbau und die Ausstattung von Abschiebe- und Abschiebungshafteinrichtungen (CPR) vor, davon 41,4 Millionen Euro für das Zentrum Castel Volturno und 28 Millionen Euro für das Zentrum in Bologna. Hinzu kommen 20 Millionen Euro zur Unterstützung der Sicherheitskooperation mit Drittstaaten entlang der Migrationsrouten.",
+        "Im Bereich Arbeit und Soziales umfasst der Vorschlag die Einführung eines neuen Rentenmodells namens „Quota 64“, einen einmaligen Zuschuss von 300 Euro für Rentner über 75 Jahre zur Deckung von Gesundheitskosten sowie geplante Steuererleichterungen (Irpef) für unter 30-Jährige bei ihrem ersten unbefristeten Arbeitsvertrag (tempo indeterminato)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist von diesen Änderungen betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Migrantinnen und Migranten mit Ausweisungsbeschluss, die für eine Unterbringung in Abschiebezentren (CPR) vorgesehen sind.",
+        "Arbeitnehmer, die mit 64 Jahren in Rente gehen möchten (Quota 64), sofern Männer 39 Beitragsjahre und Frauen 38 Beitragsjahre vorweisen können.",
+        "Rentnerinnen und Rentner über 75 Jahre (zur Beantragung der 300-Euro-Beihilfe für Gesundheitsausgaben).",
+        "Unter 30-Jährige in Italien, falls die Steuerbefreiung für den ersten unbefristeten Arbeitsvertrag (tempo indeterminato) verabschiedet wird."
+       ]
+      },
+      {
+       "heading": "Wichtige vorgeschlagene Fristen und Daten",
+       "paragraphs": [],
+       "bullets": [
+        "31. Dezember 2026: Stichtag für die Erfüllung der erforderlichen Beitragsjahre für „Quota 64“.",
+        "April 2027: Vorgeschlagener Beginn für die Einreichung von Rentenanträgen nach dem Modell „Quota 64“.",
+        "Mai 2027: Vorgesehener Beginn der Auszahlung der ersten Renten nach dem neuen System.",
+        "31. Dezember 2027: Frist zur Verwendung des 300-Euro-Gesundheitszuschusses; nicht genutzte Beträge werden zurückgefordert."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Italy: New Budget Amendments Address Repatriation Centres, Pensions, and Support for Seniors",
+     "summary": "The Italian government has submitted amendments to the draft budget law, including allocations to upgrade repatriation detention centres (CPR) and changes to the pension system. These measures are currently proposals under parliamentary debate and will not take effect until formally passed.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the Italian government has submitted a package of amendments to the draft budget law (legge di Bilancio) before the parliamentary budget committee. These measures remain unconfirmed until the formal legislative process is completed.",
+        "On immigration, the amendment proposes allocating 69.4 million euros to strengthen and equip detention and repatriation centres (CPR), including 41.4 million euros for the Castel Volturno centre and 28 million euros for the Bologna centre, alongside 20 million euros to support security cooperation on migration routes with non-EU countries.",
+        "In the areas of employment and social protection, the proposal introduces a new pension scheme called 'Quota 64' and a one-off 300-euro allowance for pensioners over 75 to help cover healthcare expenses, as well as studying tax relief (Irpef) for young people under 30 upon securing their first permanent employment contract (tempo indeterminato)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected by these amendments?",
+       "paragraphs": [],
+       "bullets": [
+        "Migrants subject to deportation orders and eligible for placement in detention and repatriation centres (CPR).",
+        "Workers seeking to retire at age 64 (Quota 64), provided they have accumulated 39 years of contributions for men or 38 years for women.",
+        "Pensioners over 75 years of age (eligible to apply for the 300-euro allowance for medical expenses).",
+        "Young people under 30 in Italy, should the proposed tax exemption on their first permanent contract (tempo indeterminato) be approved."
+       ]
+      },
+      {
+       "heading": "Key proposed dates",
+       "paragraphs": [],
+       "bullets": [
+        "31 December 2026: Deadline for fulfilling the required contribution years under 'Quota 64'.",
+        "April 2027: Proposed starting date for submitting pension applications under the 'Quota 64' scheme.",
+        "May 2027: Scheduled start of disbursements for the first pensions under the proposed scheme.",
+        "31 December 2027: Deadline to spend the 300-euro health allowance; unused amounts will be recovered."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "borders",
+   "countries": [
+    "IT"
+   ],
+   "status": "proposal",
+   "priority": 2,
+   "date": "2026-12-16T17:38:10.242Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "3d94044da188",
    "title": "تقارير إعلامية: تغييرات فـ أوقات معالجة تصاريح العمل (LMIA) فـ كندا",
