@@ -1,7 +1,251 @@
 {
- "updatedAt": "2026-12-15T12:32:21.379Z",
- "count": 20,
+ "updatedAt": "2026-12-16T06:05:11.250Z",
+ "count": 21,
  "items": [
+  {
+   "id": "3d94044da188",
+   "title": "تقارير إعلامية: تغييرات فـ أوقات معالجة تصاريح العمل (LMIA) فـ كندا",
+   "summary": "كشفات تقارير إعلامية على معطيات جديدة بتأخيرات فـ معالجة طلبات تقييم تأثير سوق العمل (LMIA) فـ كندا لشهر نونبر، فين تضاعفات المدة فـ مسار الإقامة الدائمة وتراجعات فـ مسارات أخرى.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، نشرات وزارة التنمية الاجتماعية والعمل فـ كندا (ESDC) أرقام شهر نونبر الخاصة بمتوسط أوقات معالجة طلبات تقييم تأثير سوق العمل (LMIA). المعطيات بينات بلي مدة المعالجة فـ مسار الإقامة الدائمة تضاعفات مقارنة بشهر أكتوبر، بينما تزادت بشكل خفيف فـ مسار الأجور العالية، وتراجعات فـ مسار الأجور المنخفضة والقطاع الفلاحي."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "تفاصيل أوقات الانتظار حسب المسارات",
+     "paragraphs": [],
+     "bullets": [
+      "مسار الإقامة الدائمة (Permanent Resident Stream): ارتفعات المدة لـ 188 يوم عمل (كانت 94 يوم فـ أكتوبر).",
+      "مسار الأجور العالية (High-wage Stream): زادت بـ 6 أيام ووصلات لـ 108 يوم عمل.",
+      "مسار الأجور المنخفضة (Low-wage Stream): تراجعات بـ 6 أيام ووصلات لـ 80 يوم عمل.",
+      "مسار القطاع الفلاحي (Agricultural Stream): انخفضات لـ 19 يوم عمل.",
+      "برنامج العمال الفلاحيين الموسميين (Seasonal Agricultural Worker Program): ارتفعات لـ 13 يوم عمل.",
+      "مسار المواهب العالمية (Global Talent Stream): بقات مستقرة فـ 9 أيام عمل."
+     ]
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "أرباب العمل فـ كندا اللي كيقدموا طلبات استقدام عمال أجانب مؤقتين (TFWP).",
+      "العمال الأجانب اللي كينتظروا موافقة (LMIA) باش يقدروا يرفقوها مع طلب الحصول على تصريح العمل (work permit)."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/LMIA-WAIT-TIMES-NOVEMBER.jpg",
+   "translations": {
+    "fr": {
+     "title": "Rapports médias : Changements dans les délais de traitement des LMIA au Canada",
+     "summary": "Des rapports médias ont révélé de nouvelles données sur les retards de traitement des évaluations d'impact sur le marché du travail (LMIA) au Canada pour le mois de novembre, où le délai a doublé pour le volet Résidence permanente et a diminué pour d'autres volets.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médias, le ministère d'Emploi et Développement social Canada (ESDC) a publié les chiffres du mois de novembre concernant les délais moyens de traitement des demandes d'évaluation d'impact sur le marché du travail (LMIA). Les données montrent que le délai de traitement pour le volet Résidence permanente a doublé par rapport au mois d'octobre, tandis qu'il a légèrement augmenté pour le volet Hauts salaires et a diminué pour le volet Bas salaires et le secteur agricole."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Détails des délais d'attente par volet",
+       "paragraphs": [],
+       "bullets": [
+        "Volet Résidence permanente (Permanent Resident Stream) : le délai est passé à 188 jours ouvrables (contre 94 jours en octobre).",
+        "Volet Hauts salaires (High-wage Stream) : augmentation de 6 jours pour atteindre 108 jours ouvrables.",
+        "Volet Bas salaires (Low-wage Stream) : baisse de 6 jours pour atteindre 80 jours ouvrables.",
+        "Volet Agricole (Agricultural Stream) : baisse à 19 jours ouvrables.",
+        "Programme des travailleurs agricoles saisonniers (Seasonal Agricultural Worker Program) : hausse à 13 jours ouvrables.",
+        "Volet Talents mondiaux (Global Talent Stream) : est resté stable à 9 jours ouvrables."
+       ]
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les employeurs au Canada qui soumettent des demandes pour recruter des travailleurs étrangers temporaires (TFWP).",
+        "Les travailleurs étrangers en attente de l'approbation de l'LMIA afin de pouvoir la joindre à leur demande de تصريح العمل (work permit)."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Informes de prensa: Cambios en los tiempos de procesamiento de las LMIA en Canadá",
+     "summary": "Informes de prensa revelaron nuevos datos sobre retrasos en el procesamiento de las evaluaciones de impacto en el mercado laboral (LMIA) en Canadá para el mes de noviembre, donde el tiempo se duplicó en la vía de residencia permanente y disminuyó en otras vías.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informes de prensa, el Ministerio de Empleo y Desarrollo Social de Canadá (ESDC) publicó las cifras de noviembre sobre el promedio de tiempo de procesamiento de las solicitudes de evaluación de impacto en el mercado laboral (LMIA). Los datos muestran que el tiempo de procesamiento en la vía de residencia permanente se duplicó en comparación con octubre, mientras que aumentó ligeramente en la vía de altos salarios y disminuyó en la de bajos salarios y en el sector agrícola."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Detalles de los tiempos de espera según la vía",
+       "paragraphs": [],
+       "bullets": [
+        "Vía de Residencia Permanente (Permanent Resident Stream): el tiempo aumentó a 188 días hábiles (frente a 94 días en octubre).",
+        "Vía de Altos Salarios (High-wage Stream): aumentó 6 días, alcanzando 108 días hábiles.",
+        "Vía de Bajos Salarios (Low-wage Stream): disminuyó 6 días, alcanzando 80 días hábiles.",
+        "Vía del Sector Agrícola (Agricultural Stream): disminuyó a 19 días hábiles.",
+        "Programa de Trabajadores Agrícolas de Temporada (Seasonal Agricultural Worker Program): aumentó a 13 días hábiles.",
+        "Vía de Talento Global (Global Talent Stream): se mantuvo estable en 9 días hábiles."
+       ]
+      },
+      {
+       "heading": "¿A quién concierne?",
+       "paragraphs": [],
+       "bullets": [
+        "A los empleadores en Canadá que presentan solicitudes para contratar trabajadores extranjeros temporales (TFWP).",
+        "A los trabajadores extranjeros que esperan la aprobación de la LMIA para adjuntarla a su solicitud de permiso de trabajo (work permit)."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Rapporti dei media: Modifiche ai tempi di elaborazione dei LMIA in Canada",
+     "summary": "Rapporti dei media hanno rivelato nuovi dati sui ritardi nell'elaborazione delle valutazioni dell'impatto sul mercato del lavoro (LMIA) in Canada per il mese di novembre, con tempi raddoppiati per il percorso di residenza permanente e in calo per altri percorsi.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo i rapporti dei media, il Ministero dello Sviluppo Sociale e del Lavoro del Canada (ESDC) ha pubblicato i dati di novembre relativi ai tempi medi di elaborazione delle domande di valutazione dell'impatto sul mercato del lavoro (LMIA). I dati mostrano che i tempi di elaborazione per il percorso della residenza permanente sono raddoppiati rispetto a ottobre, mentre sono leggermente aumentati per il percorso ad alti salari e diminuiti per i bassi salari e il settore agricolo."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Dettagli dei tempi di attesa per percorso",
+       "paragraphs": [],
+       "bullets": [
+        "Percorso Residenza Permanente (Permanent Resident Stream): il tempo è salito a 188 giorni lavorativi (rispetto ai 94 giorni di ottobre).",
+        "Percorso Alti Salari (High-wage Stream): aumentato di 6 giorni, raggiungendo 108 giorni lavorativi.",
+        "Percorso Bassi Salari (Low-wage Stream): diminuito di 6 giorni, raggiungendo 80 giorni lavorativi.",
+        "Percorso Settore Agricolo (Agricultural Stream): sceso a 19 giorni lavorativi.",
+        "Programma per Lavoratori Agricoli Stagionali (Seasonal Agricultural Worker Program): salito a 13 giorni lavorativi.",
+        "Percorso Talent Globale (Global Talent Stream): rimasto stabile a 9 giorni lavorativi."
+       ]
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I datori di lavoro in Canada che presentano domande per l'assunzione di lavoratori stranieri temporanei (TFWP).",
+        "I lavoratori stranieri in attesa dell'approvazione del LMIA per poterla allegare alla domanda di permesso di lavoro (work permit)."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Mediarapporten: Veranderingen in verwerkingstijden voor LMIA's in Canada",
+     "summary": "Mediarapporten hebben nieuwe gegevens onthuld over vertragingen bij de verwerking van arbeidsmarkteffectbeoordelingen (LMIA) in Canada voor de maand november, waarbij de verwerkingstijd voor de permanente verblijfsroute is verdubbeld en in andere routes is gedaald.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediarapporten heeft het Canadese Ministerie van Sociale Ontwikkeling en Werkgelegenheid (ESDC) de novembercijfers gepubliceerd over de gemiddelde verwerkingstijden van LMIA-aanvragen. Uit de gegevens blijkt dat de verwerkingstijd voor de permanente verblijfsroute is verdubbeld ten opzichte van oktober, terwijl deze licht is gestegen voor de hoge-lonenroute en is gedaald voor de lage-lonenroute en de landbouwsector."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details over wachttijden per route",
+       "paragraphs": [],
+       "bullets": [
+        "Route Permanente Residentie (Permanent Resident Stream): de tijd steeg naar 188 werkdagen (vergeleken met 94 dagen in oktober).",
+        "Hoge-lonenroute (High-wage Stream): steeg met 6 dagen naar 108 werkdagen.",
+        "Lage-lonenroute (Low-wage Stream): daling met 6 dagen naar 80 werkdagen.",
+        "Landbouwroute (Agricultural Stream): gedaald naar 19 werkdagen.",
+        "Programma voor Seizoensgebonden Landbouwarbeiders (Seasonal Agricultural Worker Program): gestegen naar 13 werkdagen.",
+        "Wereldwijd Talenten-programma (Global Talent Stream): bleef stabiel op 9 werkdagen."
+       ]
+      },
+      {
+       "heading": "Voor wie is dit van belang?",
+       "paragraphs": [],
+       "bullets": [
+        "Werkgevers in Canada die aanvragen indienen om tijdelijke buitenlandse werknemers (TFWP) aan te werven.",
+        "Buitenlandse werknemers die wachten op LMIA-goedkeuring om deze toe te voegen aan hun werkvergunningsaanvraag (work permit)."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Medienberichte: Änderungen bei den Bearbeitungszeiten für LMIA in Kanada",
+     "summary": "Medienberichte haben neue Daten zu Verzögerungen bei der Bearbeitung von Arbeitsmarktauswirkungsprüfungen (LMIA) in Kanada für den Monat November enthüllt, wobei sich die Bearbeitungszeit für den Weg zur Daueraufenthaltserlaubnis verdoppelt hat und in anderen Bereichen zurückgegangen ist.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Laut Medienberichten hat das kanadische Ministerium für soziale Entwicklung und Arbeit (ESDC) die November-Zahlen zu den durchschnittlichen Bearbeitungszeiten für LMIA-Anträge veröffentlicht. Die Daten zeigen, dass sich die Bearbeitungszeit im Bereich der Daueraufenthaltserlaubnis im Vergleich zum Oktober verdoppelt hat, während sie im Hochlohn-Sektor leicht anstieg und im Niedriglohn- sowie im Agrarsektor zurückging."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details zu den Wartezeiten nach Kategorien",
+       "paragraphs": [],
+       "bullets": [
+        "Kategorie Daueraufenthalt (Permanent Resident Stream): Die Dauer stieg auf 188 Arbeitstage (gegenüber 94 Tagen im Oktober).",
+        "Hochlohn-Kategorie (High-wage Stream): Anstieg um 6 Tage auf 108 Arbeitstage.",
+        "Niedriglohn-Kategorie (Low-wage Stream): Rückgang um 6 Tage auf 80 Arbeitstage.",
+        "Agrarsektor-Kategorie (Agricultural Stream): Rückgang auf 19 Arbeitstage.",
+        "Saisonarbeiterprogramm für die Landwirtschaft (Seasonal Agricultural Worker Program): Anstieg auf 13 Arbeitstage.",
+        "Kategorie für globale Talente (Global Talent Stream): Blieb stabil bei 9 Arbeitstagen."
+       ]
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Arbeitgeber in Kanada, die Anträge zur Einstellung temporärer ausländischer Arbeitskräfte (TFWP) einreichen.",
+        "Ausländische Arbeitskräfte, die auf die LMIA-Genehmigung warten, um diese ihrem Antrag auf eine Arbeitserlaubnis (work permit) beizufügen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Media Reports: Changes in LMIA Processing Times in Canada",
+     "summary": "Media reports revealed new data showing delays in processing Labour Market Impact Assessments (LMIA) in Canada for November, with processing times doubling in the permanent residency stream and decreasing in other streams.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, Employment and Social Development Canada (ESDC) published November figures regarding average processing times for Labour Market Impact Assessment (LMIA) applications. The data shows that the processing time for the Permanent Resident Stream doubled compared to October, while it slightly increased for the High-wage Stream and decreased for the Low-wage Stream and the agricultural sector."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details of waiting times by stream",
+       "paragraphs": [],
+       "bullets": [
+        "Permanent Resident Stream: increased to 188 business days (up from 94 days in October).",
+        "High-wage Stream: increased by 6 days, reaching 108 business days.",
+        "Low-wage Stream: decreased by 6 days, reaching 80 business days.",
+        "Agricultural Stream: decreased to 19 business days.",
+        "Seasonal Agricultural Worker Program: increased to 13 business days.",
+        "Global Talent Stream: remained stable at 9 business days."
+       ]
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Employers in Canada submitting applications to hire Temporary Foreign Workers (TFWP).",
+        "Foreign workers awaiting LMIA approval so they can attach it to their work permit application."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-16T06:05:11.249Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "4d26fdb1488f",
    "title": "قنصلية متنقلة فـ سيوداد ريال لتسهيل الوثائق الإدارية للمغاربة فـ إسبانيا",
