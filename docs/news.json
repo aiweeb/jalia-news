@@ -1,7 +1,509 @@
 {
- "updatedAt": "2026-12-17T13:18:57.366Z",
- "count": 28,
+ "updatedAt": "2026-12-17T19:56:57.758Z",
+ "count": 30,
  "items": [
+  {
+   "id": "36cf6cec49ee",
+   "title": "كندا: سحب جديد فـ Express Entry كيستهدف 500 باحث للإقامة الدائمة",
+   "summary": "وجهات مصلحة الهجرة الكندية (IRCC) أول سحب خاص بفئة الباحثين اللي عندهم تجربة عمل فـ كندا باش يقدمو على الإقامة الدائمة. السحب شمل 500 مرشح اللي حصلو على معدل نقاط كيبلغ 518 على الأقل.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "نظمات دائرة الهجرة واللاجئين والمواطنة الكندية (IRCC) أول سحب من نوعه فـ نظام الدخول السريع (Express Entry) موجه لفئة الباحثين اللي عندهم خبرة عمل كندية (Researchers with Canadian Work Experience)، وتوجهات فيه الدعوة لـ 500 مرشح باش يدفعو لطلب الإقامة الدائمة (Permanent Residence)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المرشحين ضمن فئة الباحثين أصحاب الخبرة العملية فـ كندا.",
+      "اللي وصل معدل النقط ديالهم فـ نظام الترتيب الشامل (CRS) لـ 518 نقطة كحد أدنى.",
+      "اللي سجلو الحساب ديالهم فـ نظام (Express Entry) قبل 6 أكتوبر 2026 مع الساعة 4:31:49 زوالاً بالتوقيت العالمي (UTC)."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "المرشحين الأجانب اللي كاينين فـ كندا وقدمو طلب الإقامة الدائمة يقدرو يكونو مؤهلين للحصول على تصريح عمل مفتوح مؤقت (Bridging Open Work Permit - BOWP).",
+      "يلا دفعتي لتصريح العمل الجديد قبل ما يسالي تصريحك الحالي وبقيتي فـ كندا، غادي تستافد من الوضع المحفوظ (maintained status) اللي كيسمح ليك تكمل الخدمة بنفس الشروط حتى يخرج القرار."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "17 دجنبر 2026: تاريخ إجراء هاد السحب الخاص بالباحثين.",
+      "6 أكتوبر 2026: التاريخ المرجعي اللي تسجلات فيه ملفات المرشحين المؤهلين فهاد السحب."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Express-Entry-Next.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : Nouveau tirage Express Entry ciblant 500 chercheurs pour la résidence permanente",
+     "summary": "Immigration, Réfugiés et Citoyenneté Canada (IRCC) a organisé son premier tirage spécifique destiné aux chercheurs ayant une expérience de travail au Canada pour demander la résidence permanente. Le tirage a concerné 500 candidats ayant obtenu un score d'au moins 518 points.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Immigration, Réfugiés et Citoyenneté Canada (IRCC) a organisé le tout premier tirage du genre dans le système Express Entry ciblant la catégorie des chercheurs ayant une expérience de travail canadienne (Researchers with Canadian Work Experience), invitant 500 candidats à déposer une demande de résidence permanente (Permanent Residence)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats relevant de la catégorie des chercheurs ayant une expérience de travail au Canada.",
+        "Ceux dont la note au Système de classement global (CRS) a atteint au minimum 518 points.",
+        "Ceux qui ont enregistré leur profil dans le système Express Entry avant le 6 octobre 2026 à 16:31:49 UTC."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats étrangers se trouvant au Canada et ayant déposé une demande de résidence permanente peuvent être admissibles à un permis de travail ouvert transitoire (Bridging Open Work Permit - BOWP).",
+        "Si vous déposez une demande pour un nouveau permis de travail avant l'expiration de votre permis actuel et demeurez au Canada, vous bénéficierez du statut conservé (maintained status), ce qui vous permet de continuer à travailler selon les mêmes conditions jusqu'à ce qu'une décision soit prise."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "17 décembre 2026 : Date de déroulement de ce tirage dédié aux chercheurs.",
+        "6 octobre 2026 : Date de référence à laquelle les profils des candidats admissibles ont été enregistrés."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Nuevo sorteo de Express Entry dirigido a 500 investigadores para la residencia permanente",
+     "summary": "El departamento de inmigración canadiense (IRCC) realizó el primer sorteo dirigido específicamente a investigadores con experiencia laboral en Canadá para solicitar la residencia permanente. El sorteo incluyó a 500 candidatos que obtuvieron una puntuación mínima de 518 puntos.",
+     "sections": [
+      {
+       "heading": "¿Qué ocurrió?",
+       "paragraphs": [
+        "El departamento de Inmigración, Refugiados y Ciudadanía de Canadá (IRCC) organizó el primer sorteo de este tipo en el sistema Express Entry dirigido a la categoría de investigadores con experiencia laboral canadiense (Researchers with Canadian Work Experience), invitando a 500 candidatos a solicitar la residencia permanente (Permanent Residence)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién va dirigido?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidatos de la categoría de investigadores con experiencia laboral en Canadá.",
+        "Quienes alcanzaron una puntuación mínima de 518 puntos en el Sistema de Clasificación Integral (CRS).",
+        "Quienes registraron su perfil en el sistema Express Entry antes del 6 de octubre de 2026 a las 16:31:49 UTC."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Los candidatos extranjeros que se encuentran en Canadá y hayan solicitado la residencia permanente pueden ser elegibles para un permiso de trabajo abierto transitorio (Bridging Open Work Permit - BOWP).",
+        "Si solicitas un nuevo permiso de trabajo antes de que caduque el actual y permaneces en Canadá, te beneficiarás del estatus mantenido (maintained status), lo que te permite seguir trabajando bajo las mismas condiciones hasta que se tome una decisión."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "17 de diciembre de 2026: Fecha de realización de este sorteo para investigadores.",
+        "6 de octubre de 2026: Fecha de corte en la que se registraron los perfiles de los candidatos elegibles."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: Nuova estrazione Express Entry mirata a 500 ricercatori per la residenza permanente",
+     "summary": "L'immigrazione canadese (IRCC) ha effettuato la prima estrazione specifica per la categoria dei ricercatori con esperienza lavorativa in Canada per richiedere la residenza permanente. L'estrazione ha incluso 500 candidati con un punteggio minimo di 518 punti.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "L'Immigration, Refugees and Citizenship Canada (IRCC) ha organizzato la prima estrazione di questo tipo nel sistema Express Entry rivolta alla categoria dei ricercatori con esperienza lavorativa canadese (Researchers with Canadian Work Experience), invitando 500 candidati a richiedere la residenza permanente (Permanent Residence)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati inseriti nella categoria dei ricercatori con esperienza lavorativa in Canada.",
+        "Coloro che hanno raggiunto un punteggio minimo di 518 punti nel Comprehensive Ranking System (CRS).",
+        "Coloro che hanno registrato il proprio profilo nel sistema Express Entry prima del 6 ottobre 2026 alle 16:31:49 UTC."
+       ]
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati stranieri attualmente in Canada che hanno richiesto la residenza permanente possono essere idonei a ottenere un permesso di lavoro aperto transitorio (Bridging Open Work Permit - BOWP).",
+        "Se richiedi un nuovo permesso di lavoro prima della scadenza di quello attuale e rimani in Canada, beneficerai dello status mantenuto (maintained status), che ti permette di continuare a lavorare alle stesse condizioni fino alla decisione finale."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "17 dicembre 2026: Data di svolgimento di questa estrazione riservata ai ricercatori.",
+        "6 ottobre 2026: Data di riferimento in cui sono stati registrati i profili dei candidati idonei."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Nieuwe Express Entry-trekking richt zich op 500 onderzoekers voor permanent verblijf",
+     "summary": "De Canadese immigratiedienst (IRCC) heeft een eerste specifieke trekking gehouden voor onderzoekers met Canadese werkervaring om permanent verblijf aan te vragen. De trekking betrof 500 kandidaten die een score van minimaal 518 punten behaalden.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Immigration, Refugees and Citizenship Canada (IRCC) heeft de allereerste trekking in zijn soort binnen het Express Entry-systeem georganiseerd voor onderzoekers met Canadese werkervaring (Researchers with Canadian Work Experience), waarbij 500 kandidaten zijn uitgenodigd om een aanvraag in te dienen voor Permanent Residence."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt in aanmerking?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten binnen de categorie onderzoekers met werkervaring in Canada.",
+        "Degenen die minimaal 518 punten hebben behaald in het Comprehensive Ranking System (CRS).",
+        "Degenen die hun Express Entry-profiel hebben aangemaakt vóór 6 oktober 2026 om 16:31:49 UTC."
+       ]
+      },
+      {
+       "heading": "Wat moet je doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Buitenlandse kandidaten die al in Canada zijn en een aanvraag voor permanent verblijf hebben ingediend, komen mogelijk in aanmerking voor een overbruggende open werkvergunning (Bridging Open Work Permit - BOWP).",
+        "Als je de nieuwe werkvergunning aanvraagt voordat je huidige vergunning verloopt en in Canada blijft, behoud je je status (maintained status), waardoor je onder dezelfde voorwaarden kunt blijven werken totdat er een beslissing is genomen."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "17 december 2026: Datum waarop deze trekking voor onderzoekers heeft plaatsgevonden.",
+        "6 oktober 2026: Peildatum waarop de profielen van in aanmerking komende kandidaten zijn geregistreerd."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Neue Express Entry-Runde zielt auf 500 Forscher für dauerhaften Aufenthalt ab",
+     "summary": "Die kanadische Einwanderungsbehörde (IRCC) hat eine erste spezielle Ziehung für Forscher mit Arbeitserfahrung in Kanada durchgeführt, um eine Daueraufenthaltsgenehmigung zu beantragen. Die Ziehung umfasste 500 Kandidaten mit einer Mindestpunktzahl von 518 Punkten.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Immigration, Refugees and Citizenship Canada (IRCC) hat die erste Ziehung dieser Art im Express Entry-System durchgeführt, die sich an die Kategorie der Forscher mit kanadischer Arbeitserfahrung (Researchers with Canadian Work Experience) richtet, und 500 Kandidaten aufgefordert, einen Antrag auf dauerhaften Aufenthalt (Permanent Residence) zu stellen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten aus der Kategorie der Forscher mit Berufserfahrung in Kanada.",
+        "Diejenigen, die mindestens 518 Punkte im Comprehensive Ranking System (CRS) erreicht haben.",
+        "Diejenigen, die ihr Profil im Express Entry-System vor dem 6. Oktober 2026 um 16:31:49 Uhr UTC registriert haben."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Ausländische Kandidaten, die sich in Kanada aufhalten und einen Antrag auf Daueraufenthalt gestellt haben, haben möglicherweise Anspruch auf eine überbrückende offene Arbeitserlaubnis (Bridging Open Work Permit - BOWP).",
+        "Wenn Sie die neue Arbeitserlaubnis vor Ablauf Ihrer aktuellen Erlaubnis beantragen und in Kanada bleiben, profitieren Sie vom beibehaltenen Status (maintained status), der es Ihnen erlaubt, unter denselben Bedingungen weiterzuarbeiten, bis eine Entscheidung getroffen wird."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "17. Dezember 2026: Datum der Durchführung dieser Ziehung für Forscher.",
+        "6. Oktober 2026: Stichtag, an dem die Profile der qualifizierten Kandidaten registriert wurden."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: New Express Entry Draw Targets 500 Researchers for Permanent Residence",
+     "summary": "Immigration, Refugees and Citizenship Canada (IRCC) held its first category-based draw targeting researchers with Canadian work experience to apply for permanent residence. The draw invited 500 candidates who scored at least 518 points.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Immigration, Refugees and Citizenship Canada (IRCC) held the first Express Entry draw of its kind targeting researchers with Canadian work experience (Researchers with Canadian Work Experience), inviting 500 candidates to apply for Permanent Residence."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidates under the category of researchers with work experience in Canada.",
+        "Those who scored a minimum of 518 points in the Comprehensive Ranking System (CRS).",
+        "Those who registered their Express Entry profile before October 6, 2026, at 4:31:49 PM UTC."
+       ]
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [],
+       "bullets": [
+        "Foreign candidates currently in Canada who have submitted an application for permanent residence may be eligible for a Bridging Open Work Permit (BOWP).",
+        "If you apply for the new work permit before your current permit expires and remain in Canada, you will benefit from maintained status, allowing you to continue working under the same conditions until a decision is made."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 17, 2026: Date of this specific draw for researchers.",
+        "October 6, 2026: Tie-breaking cut-off date when profiles of eligible candidates were submitted."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 3,
+   "date": "2026-12-17T19:52:43.046Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "2ac8f6595349",
+   "title": "بلجيكا: تمديد تعويضات البطالة للأشخاص اللي كيعتنيو بأقاربهم وتأجيل إجراءات الـ (CPAS)",
+   "summary": "وافق البرلمان البلجيكي على تمديد الاستفادة من تعويضات البطالة للمعتنين بأقاربهم (aidants proches) حتى لـ 48 شهر. كما تقرر تأجيل آلية الدعم المالي لمراكز المساعدة الاجتماعية (CPAS) بستة أشهر.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، صادق مجلس النواب البلجيكي على مقترح قانون كيمدد النظام الاستثنائي الخاص بالمعتنين بأقاربهم (aidants proches) اللي كيتوصلو بتعويضات البطالة، وهاد الإجراء غادي يستمر حتى لنهاية سنة 2029.",
+      "المدة القصوى للاستفادة من هاد التمديد طلعات من 12 شهر إلى 48 شهر كحد أقصى، باش تحمي مدخول الناس اللي كيتكلفو برعاية شخص من عائلتهم ومحتاج للمساعدة.",
+      "فجهة أخرى، وافق البرلمان على تأجيل آلية تخفيض المساعدة المالية (mécanisme dégressif) الموجهة لمراكز (CPAS) بستة أشهر، وهادشي جا بعدما ألغات المحكمة الدستورية النظام الانتقالي اللي كانت حدداتو الحكومة قبل توقيف تعويضات البطالة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الأشخاص اللي كيتوصلو بتعويضات البطالة (allocations de chômage) وكيتكلفو برعاية قريب مريض، مسن، أو من ذوي الاحتياجات الخاصة (aidants proches).",
+      "المستفيدون من مدخول الإدماج الاجتماعي (RIS) والمسجلين لدى مراكز المساعدة الاجتماعية (CPAS) بعد فقدان حقهم فتعويضات البطالة."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "إلا كنتي مستافد من الإعفاء كمعتني بقريب (aidant proche) وهاد الإعفاء قريب يسالي، خاصك تبدا الإجراءات الإدارية من دابا باش تطلب التمديد وتحافظ على تعويضات البطالة ديالك."
+     ]
+    }
+   ],
+   "image": "https://www.lalibre.be/resizer/v2/TIVOCJPSEBD3ZORMRFTOVAZQEY.jpg?auth=d7387802ba00dacbf82406f15e4ed2668e0fd78244f26aec8924ed5e7b9193fa&width=1200&height=630&quality=85&focal=2087%2C1390",
+   "translations": {
+    "fr": {
+     "title": "Belgique : prolongation des allocations de chômage pour les aidants proches et report des mesures relatives aux CPAS",
+     "summary": "Le Parlement belge a approuvé la prolongation du bénéfice des allocations de chômage pour les aidants proches jusqu'à 48 mois. Il a également été décidé de reporter de six mois le mécanisme de soutien financier destiné aux CPAS.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, la Chambre des représentants belge a adopté une proposition de loi prolongeant le régime dérogatoire destiné aux aidants proches percevant des allocations de chômage, une mesure qui restera en vigueur jusqu'à la fin de l'année 2029.",
+        "La durée maximale pour bénéficier de cette prolongation est passée de 12 à 48 mois au maximum, afin de protéger les revenus des personnes qui s'occupent d'un proche ayant besoin d'aide.",
+        "Par ailleurs, le Parlement a approuvé le report de six mois du mécanisme dégressif de l'aide financière accordée aux CPAS, une décision prise après l'annulation par la Cour constitutionnelle du régime transitoire instauré par le gouvernement avant la fin des allocations de chômage."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes qui perçoivent des allocations de chômage et qui prennent en charge un proche malade, âgé ou en situation de handicap (aidants proches).",
+        "Les bénéficiaires du revenu d'intégration sociale (RIS) inscrits auprès des CPAS après avoir perdu leur droit aux allocations de chômage."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Si vous bénéficiez d'une dispense en tant qu'aidant proche et que celle-ci arrive bientôt à échéance, vous devez entamer les démarches administratives dès maintenant pour demander la prolongation et préserver vos allocations de chômage."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Bélgica: prórroga de los subsidios de desempleo para cuidadores de familiares y aplazamiento de las medidas del CPAS",
+     "summary": "El Parlamento belga ha aprobado la ampliación del subsidio de desempleo para los cuidadores de familiares (aidants proches) hasta un máximo de 48 meses. También se ha decidido posponer seis meses el mecanismo de apoyo financiero a los centros de ayuda social (CPAS).",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de los medios, la Cámara de Representantes belga ha aprobado una proposición de ley que prorroga el régimen excepcional para los cuidadores de familiares (aidants proches) que perciben subsidios de desempleo, una medida que continuará hasta finales de 2029.",
+        "El periodo máximo para beneficiarse de esta prórroga se ha incrementado de 12 a un máximo de 48 meses, con el fin de proteger los ingresos de las personas que cuidan de un familiar dependiente.",
+        "Por otro lado, el Parlamento acordó posponer seis meses el mécanisme dégressif de ayuda financiera destinada a los CPAS, tras la anulación por parte del Tribunal Constitucional del régimen transitorio establecido por el gobierno antes del cese de los subsidios de desempleo."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes son los afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas que perciben subsidios de desempleo (allocations de chômage) y se encargan del cuidado de un familiar enfermo, de edad avanzada o con discapacidad (aidants proches).",
+        "Los beneficiarios del ingreso de integración social (RIS) inscritos en los CPAS tras perder su derecho a las allocations de chômage."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Si disfrutas de una exención como cuidador de un familiar (aidant proche) y está a punto de vencer, debes iniciar los trámites administrativos desde ahora para solicitar la prórroga y conservar tus subsidios de desempleo."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Belgio: proroga delle indennità di disoccupazione per chi assiste familiari e rinvio delle misure per i CPAS",
+     "summary": "Il Parlamento belga ha approvato la proroga dell'indennità di disoccupazione per i caregiver familiari (aidants proches) fino a 48 mesi. È stato inoltre deciso di rinviare di sei mesi il meccanismo di sostegno finanziario per i centri di assistenza sociale (CPAS).",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, la Camera dei rappresentanti belga ha approvato una proposta di legge che proroga il regime eccezionale riservato agli aidants proches che percepiscono indennità di disoccupazione, misura che resterà in vigore fino alla fine del 2029.",
+        "Il periodo massimo per usufruire di questa proroga è stato portato da 12 a un massimo di 48 mesi, al fine di tutelare il reddito di chi si occupa dell'assistenza di un familiare bisognoso.",
+        "D'altra parte, il Parlamento ha approvato il rinvio di sei mesi del mécanisme dégressif di sostegno finanziario destinato ai CPAS, a seguito dell'annullamento da parte della Corte Costituzionale del regime transitorio stabilito dal governo prima della sospensione delle indennità di disoccupazione."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Le persone che percepiscono indennità di disoccupazione (allocations de chômage) e si prendono cura di un familiare malato, anziano o con disabilità (aidants proches).",
+        "I beneficiari del reddito di integrazione sociale (RIS) iscritti presso i CPAS dopo aver perso il diritto alle indennità di disoccupazione."
+       ]
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Se benefici di una deroga come aidant proche e questa è in scadenza, devi avviare subito le pratiche amministrative per richiedere la proroga e mantenere la tua indennità di disoccupazione."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "België: verlenging werkloosheidsuitkeringen voor mantelzorgers en uitstel van CPAS-maatregelen",
+     "summary": "Het Belgische parlement heeft ingestemd met de verlenging van de werkloosheidsuitkering voor mantelzorgers (aidants proches) tot maximaal 48 maanden. Ook is besloten het financiële steunmechanisme voor de OCMW's/CPAS met zes maanden uit te stellen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft de Belgische Kamer van volksvertegenwoordigers een wetsvoorstel aangenomen dat de uitzonderingsregeling verlengt voor mantelzorgers (aidants proches) die een werkloosheidsuitkering ontvangen. Deze maatregel geldt tot eind 2029.",
+        "De maximale duur om van deze verlenging gebruik te maken is verhoogd van 12 naar maximaal 48 maanden, om het inkomen te beschermen van wie voor een zorgbehoevend familielid zorgt.",
+        "Aan de andere kant heeft het parlement ingestemd met een uitstel van zes maanden voor het degressieve steunmechanisme (mécanisme dégressif) voor de CPAS. Dit gebeurde nadat het Grondwettelijk Hof de overgangsregeling vernietigde die de regering had vastgelegd voor het stopzetten van de werkloosheidsuitkeringen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen die werkloosheidsuitkeringen (allocations de chômage) ontvangen en zorgen voor een ziek, bejaard of gehandicapt familielid (aidants proches).",
+        "Begunstigden van het leefloon / revenu d'intégration sociale (RIS) die zijn ingeschreven bij het OCMW/CPAS nadat ze hun recht op een werkloosheidsuitkering hebben verloren."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Geniet u een vrijstelling als mantelzorger (aidant proche) en loopt deze binnenkort af? Start dan nu al de administratieve stappen om de verlenging aan te vragen en uw werkloosheidsuitkering te behouden."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Belgien: Verlängerung des Arbeitslosengeldes für pflegende Angehörige und Aufschub von CPAS-Maßnahmen",
+     "summary": "Das belgische Parlament hat der Verlängerung des Bezugs von Arbeitslosengeld für pflegende Angehörige (aidants proches) auf bis zu 48 Monate zugestimmt. Zudem wurde beschlossen, den finanziellen Unterstützungsmechanismus für die Sozialhilfezentren (CPAS) um sechs Monate zu verschieben.",
+     "sections": [
+      {
+       "heading": "Was ist geschehen?",
+       "paragraphs": [
+        "Medienberichten zufolge hat die belgische Abgeordnetenkammer einen Gesetzesentwurf verabschiedet, der die Ausnahmeregelung für pflegende Angehörige (aidants proches), die Arbeitslosengeld beziehen, bis Ende 2029 verlängert.",
+        "Die maximale Bezugsdauer dieser Verlängerung wurde von 12 auf höchstens 48 Monate angehoben, um das Einkommen von Personen zu sichern, die sich um ein hilfsbedürftiges Familienmitglied kümmern.",
+        "Andererseits stimmte das Parlament einer sechsmonatigen Verschiebung des degressiven Mechanismus (mécanisme dégressif) der Finanzhilfe für die CPAS zu. Dies erfolgte, nachdem der Verfassungsgerichtshof die von der Regierung vor der Einstellung des Arbeitslosengeldes festgelegte Übergangsregelung für nichtig erklärt hatte."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen, die Arbeitslosengeld (allocations de chômage) beziehen und sich um einen kranken, älteren oder behinderten Angehörigen kümmern (aidants proches).",
+        "Empfänger des Eingliederungseinkommens (RIS), die bei den Sozialhilfezentren (CPAS) gemeldet sind, nachdem sie ihren Anspruch auf Arbeitslosengeld verloren haben."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Wenn Sie als pflegender Angehöriger (aidant proche) von einer Freistellung profitieren und diese bald ausläuft, sollten Sie die behördlichen Schritte umgehend einleiten, um die Verlängerung zu beantragen und Ihr Arbeitslosengeld weiter zu erhalten."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Belgium: Extension of Unemployment Benefits for Family Caregivers and Postponement of CPAS Measures",
+     "summary": "The Belgian Parliament has approved the extension of unemployment benefits for family caregivers (aidants proches) up to 48 months. It was also decided to postpone the financial support mechanism for social welfare centres (CPAS) by six months.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the Belgian Chamber of Representatives passed a bill extending the special scheme for informal caregivers (aidants proches) receiving unemployment benefits, a measure that will continue until the end of 2029.",
+        "The maximum period to benefit from this extension has increased from 12 to a maximum of 48 months, in order to protect the income of individuals caring for a family member in need of assistance.",
+        "On the other hand, Parliament agreed to postpone the degressive mechanism (mécanisme dégressif) of financial support for CPAS centres by six months, following the Constitutional Court's annulment of the transitional regime established by the government before ending unemployment benefits."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "People receiving unemployment benefits (allocations de chômage) who care for an ill, elderly, or disabled relative (aidants proches).",
+        "Beneficiaries of the social integration income (RIS) registered with CPAS centres after losing their entitlement to unemployment benefits."
+       ]
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [],
+       "bullets": [
+        "If you currently have an exemption as a caregiver (aidant proche) and it is about to expire, you should start the administrative procedures now to request an extension and preserve your unemployment benefits."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "BE"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-17T19:55:22.807Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "0909a6288108",
    "title": "إيطاليا: تقدر تخدم قانونياً وخا كترجى أوراق الإقامة ولا تجديدها وحتى إلا سالات مدة التوصيل",
