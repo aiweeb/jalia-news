@@ -1,7 +1,718 @@
 {
- "updatedAt": "2026-12-18T22:03:26.713Z",
- "count": 32,
+ "updatedAt": "2026-12-19T05:25:47.252Z",
+ "count": 35,
  "items": [
+  {
+   "id": "99a65fc9395f",
+   "title": "كندا تمدد تجميد طلبات الكفالة الجماعية للاجئين حتى لنهاية 2027",
+   "summary": "قررت كندا تمديد تعليق استقبال طلبات برنامج الكفالة الخاصة للاجئين عن طريق المجموعات حتى لنهاية سنة 2027. هذا التجميد كيهم مجموعات الأفراد والمنظمات، ولكن ما كيشملش المنظمات الحاملة لاتفاقيات الكفالة المعتمدة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية نقلاً عن تعليمات وزارية نُشرت في الجريدة الرسمية لكندا، قررت وزارة الهجرة واللاجئين والمواطنة (IRCC) تمديد تجميد قبول طلبات برنامج الكفالة الخاصة للاجئين (Private Sponsorship of Refugees - PSR) المقدمة من طرف المجموعات طيلة سنة 2027.",
+      "هادي هي السنة الثالثة على التوالي اللي كيتم فيها وقف استقبال هاد الطلبات، والوزارة وضحت أيضاً أنها ما غاديش تعالج أي طلبات لأسباب إنسانية (humanitarian and compassionate) مقدمة من خارج كندا ومرفوقة بهاد الكفالات الموقوفة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني بالقرار؟",
+     "paragraphs": [],
+     "bullets": [
+      "المعنيون بالتجميد: مجموعات من خمسة مواطنين كنديين أو مقيمين دائمين (Group of Five)، وكذلك كفلاء المجتمع (community sponsors) بحال الجمعيات والمؤسسات.",
+      "الفئات المستثناة من التجميد: المنظمات الحاملة لاتفاقيات الكفالة الرسمية (Sponsorship Agreement Holders - SAH)، والطلبات المقدمة تحت السياسات العامة المؤقتة الخاصة."
+     ]
+    },
+    {
+     "heading": "تواريخ وأرقام مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "فترة تعليق استقبال الطلبات: من 1 يناير 2027 حتى 31 دجنبر 2027.",
+      "كندا كتخطط باش تستقبل 17,550 لاجئ عبر الكفالة الخاصة كمقيمين دائمين جدد خلال سنة 2027 من خلال معالجة الطلبات اللي كاينين ديجا في الانتظار."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/pause-extended-private-sponsorship.jpg",
+   "translations": {
+    "fr": {
+     "title": "Le Canada prolonge le gel des demandes de parrainage collectif de réfugiés jusqu'à la fin 2027",
+     "summary": "Le Canada a décidé de prolonger la suspension de la réception des demandes du Programme de parrainage privé de réfugiés par des groupes jusqu'à la fin de l'année 2027. Ce gel concerne les groupes d'individus et les organisations communautaires, mais n'inclut pas les organisations signataires d'ententes de parrainage.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques citant des instructions ministérielles publiées dans la Gazette du Canada, Immigration, Réfugiés et Citoyenneté Canada (IRCC) a décidé de prolonger le gel de la réception des demandes du Programme de parrainage privé de réfugiés (Private Sponsorship of Refugees - PSR) présentées par des groupes tout au long de l'année 2027.",
+        "Il s'agit de la troisième année consécutive où la réception de ces demandes est suspendue. Le ministère a également précisé qu'il ne traitera aucune demande pour considérations d'ordre humanitaire (humanitarian and compassionate) soumise depuis l'extérieur du Canada et accompagnée de ces parrainages suspendus."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné par la décision ?",
+       "paragraphs": [],
+       "bullets": [
+        "Personnes concernées par le gel : les groupes de cinq citoyens canadiens ou résidents permanents (Group of Five), ainsi que les répondants communautaires (community sponsors) tels que les associations et fondations.",
+        "Catégories exemptées du gel : les organismes titulaires d'une entente de parrainage (Sponsorship Agreement Holders - SAH) et les demandes présentées en vertu de politiques d'intérêt public temporaires spécifiques."
+       ]
+      },
+      {
+       "heading": "Dates et chiffres clés",
+       "paragraphs": [],
+       "bullets": [
+        "Période de suspension de la réception des demandes : du 1er janvier 2027 au 31 décembre 2027.",
+        "Le Canada prévoit d'accueillir 17 550 réfugiés parrainés par le secteur privé en tant que nouveaux résidents permanents au cours de l'année 2027, en traitant les demandes déjà en attente."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá prorroga la suspensión de solicitudes de patrocinio colectivo de refugiados hasta finales de 2027",
+     "summary": "Canadá ha decidido prorrogar la suspensión de la recepción de solicitudes del Programa de Patrocinio Privado de Refugiados a través de grupos hasta finales de 2027. Esta congelación afecta a grupos de particulares y organizaciones comunitarias, pero no incluye a las organizaciones titulares de acuerdos de patrocinio.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de medios que citan instrucciones ministeriales publicadas en el boletín oficial de Canadá (Canada Gazette), el Ministerio de Inmigración, Refugiados y Ciudadanía de Canadá (IRCC) ha decidido prolongar la congelación de la admisión de solicitudes del Programa de Patrocinio Privado de Refugiados (Private Sponsorship of Refugees - PSR) presentadas por grupos a lo largo de todo el año 2027.",
+        "Este es el tercer año consecutivo en el que se suspende la recepción de estas solicitudes. El ministerio también ha aclarado que no tramitará ninguna solicitud por razones humanitarias y de compasión (humanitarian and compassionate) presentada desde fuera de Canadá que vaya acompañada de estos patrocinios suspendidos."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién afecta esta decisión?",
+       "paragraphs": [],
+       "bullets": [
+        "Afectados por la suspensión: grupos de cinco ciudadanos canadienses o residentes permanentes (Group of Five), así como patrocinadores comunitarios (community sponsors) como asociaciones y entidades.",
+        "Categorías exentas de la suspensión: organizaciones titulares de acuerdos de patrocinio (Sponsorship Agreement Holders - SAH) y solicitudes presentadas bajo políticas públicas temporales específicas."
+       ]
+      },
+      {
+       "heading": "Fechas y cifras importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Periodo de suspensión de recepción de solicitudes: del 1 de enero de 2027 al 31 de diciembre de 2027.",
+        "Canadá tiene previsto acoger a 17.550 refugiados a través de patrocinio privado como nuevos residentes permanentes durante el año 2027, mediante la tramitación de las solicitudes que ya están pendientes."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Il Canada proroga il blocco delle domande di sponsorizzazione collettiva dei rifugiati fino alla fine del 2027",
+     "summary": "Il Canada ha deciso di prorogare la sospensione dell'accettazione delle domande del programma di sponsorizzazione privata dei rifugiati da parte di gruppi fino alla fine del 2027. Il blocco riguarda gruppi di individui e organizzazioni comunitarie, ma non si applica agli enti titolari di accordi di sponsorizzazione approvati.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media sulla base di istruzioni ministeriali pubblicate sulla Gazzetta ufficiale del Canada (Canada Gazette), il Dipartimento per l'Immigrazione, i Rifugiati e la Cittadinanza (IRCC) ha deciso di prorogare il blocco dell'accettazione delle domande del Programma di sponsorizzazione privata dei rifugiati (Private Sponsorship of Refugees - PSR) presentate da gruppi per tutto il 2027.",
+        "È il terzo anno consecutivo in cui viene sospesa l'accettazione di queste domande. Il ministero ha inoltre chiarito che non elaborerà alcuna richiesta per motivi umanitari e compassionevoli (humanitarian and compassionate) presentata dall'estero e associata a tali sponsorizzazioni sospese."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato dal provvedimento?",
+       "paragraphs": [],
+       "bullets": [
+        "Coinvolti dal blocco: gruppi formati da cinque cittadini canadesi o residenti permanenti (Group of Five), nonché sponsor comunitari (community sponsors) come associazioni e fondazioni.",
+        "Categorie esentate dal blocco: organizzazioni titolari di accordi di sponsorizzazione ufficiali (Sponsorship Agreement Holders - SAH) e domande presentate nell'ambito di specifiche politiche pubbliche temporanee."
+       ]
+      },
+      {
+       "heading": "Date e cifre importanti",
+       "paragraphs": [],
+       "bullets": [
+        "Periodo di sospensione della ricezione delle domande: dal 1° gennaio 2027 al 31 dicembre 2027.",
+        "Il Canada prevede di accogliere 17.550 rifugiati tramite sponsorizzazione privata come nuovi residenti permanenti durante il 2027, trattando le domande già in lista d'attesa."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada verlengt stop op groepssponsoring voor vluchtelingen tot eind 2027",
+     "summary": "Canada heeft besloten de stop op het aannemen van aanvragen voor het particuliere sponsorprogramma voor vluchtelingen via groepen te verlengen tot eind 2027. Deze maatregel geldt voor groepen burgers en organisaties, maar is niet van toepassing op organisaties met een officiële sponsorovereenkomst.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten op basis van ministeriële richtlijnen in de officiële publicatie van Canada (Canada Gazette), heeft het ministerie van Immigratie, Vluchtelingen en Burgerschap (IRCC) besloten de stop op aanvragen voor het Private Sponsorship of Refugees-programma (PSR) ingediend door groepen te verlengen voor heel 2027.",
+        "Dit is het derde opeenvolgende jaar dat de inname van deze aanvragen is stilgelegd. Het ministerie benadrukte tevens dat er geen aanvragen op humanitaire gronden (humanitarian and compassionate) in behandeling worden genomen die vanuit het buitenland zijn ingediend en gekoppeld zijn aan deze opgeschorte sponsoringen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie wordt door dit besluit geraakt?",
+       "paragraphs": [],
+       "bullets": [
+        "Getroffen door de stop: groepen van vijf Canadese burgers of permanente inwoners (Group of Five), evenals maatschappelijke sponsors (community sponsors) zoals verenigingen en stichtingen.",
+        "Vrijgesteld van de stop: houders van een officiële sponsorovereenkomst (Sponsorship Agreement Holders - SAH) en aanvragen die zijn ingediend onder specifiek tijdelijk overheidsbeleid."
+       ]
+      },
+      {
+       "heading": "Belangrijke data en cijfers",
+       "paragraphs": [],
+       "bullets": [
+        "Periode van opschorting van aanvragen: van 1 januari 2027 tot en met 31 december 2027.",
+        "Canada is van plan om in de loop van 2027 via particuliere sponsoring 17.550 vluchtelingen toe te laten als nieuwe permanente inwoners, door reeds ingediende aanvragen te verwerken."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada verlängert Annahmestopp für Gruppen-Flüchtlingspatenschaften bis Ende 2027",
+     "summary": "Kanada hat beschlossen, die Aussetzung der Antragsannahme für das private Flüchtlingspatenschaftsprogramm durch Gruppen bis Ende 2027 zu verlängern. Der Stopp betrifft Personengruppen und Gemeinschaftsorganisationen, gilt jedoch nicht für Inhaber offizieller Patenschaftsabkommen.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge, die sich auf im kanadischen Amtsblatt (Canada Gazette) veröffentlichte ministerielle Anweisungen berufen, hat das Ministerium für Einwanderung, Flüchtlinge und Staatsbürgerschaft (IRCC) beschlossen, die Aussetzung der Antragsannahme für das Programm zur privaten Flüchtlingspatenschaft (Private Sponsorship of Refugees - PSR) durch Gruppen für das gesamte Jahr 2027 zu verlängern.",
+        "Dies ist das dritte Jahr in Folge, in dem die Annahme dieser Anträge gestoppt wird. Das Ministerium stellte außerdem klar, dass keine Anträge aus humanitären Gründen (humanitarian and compassionate) bearbeitet werden, die von außerhalb Kanadas eingereicht wurden und an diese ausgesetzten Patenschaften gekoppelt sind."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist von der Entscheidung betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Vom Stopp betroffen: Gruppen von fünf kanadischen Staatsbürgern oder ständigen Einwohnern (Group of Five) sowie Gemeinschaftssponsoren (community sponsors) wie Vereine und Stiftungen.",
+        "Vom Stopp ausgenommen: Inhaber offizieller Patenschaftsabkommen (Sponsorship Agreement Holders - SAH) und Anträge, die im Rahmen spezieller befristeter Richtlinien des öffentlichen Interesses eingereicht wurden."
+       ]
+      },
+      {
+       "heading": "Wichtige Daten und Zahlen",
+       "paragraphs": [],
+       "bullets": [
+        "Zeitraum der Aussetzung der Antragsannahme: 1. Januar 2027 bis 31. Dezember 2027.",
+        "Kanada plant, im Laufe des Jahres 2027 insgesamt 17.550 privat gesponserte Flüchtlinge als neue ständige Einwohner aufzunehmen, indem bereits vorliegende Anträge abgearbeitet werden."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada Extends Freeze on Group Refugee Sponsorship Applications Until End of 2027",
+     "summary": "Canada has decided to extend the suspension of application intake for the Private Sponsorship of Refugees program by groups until the end of 2027. This freeze applies to groups of individuals and community organizations, but does not include Sponsorship Agreement Holders.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports citing ministerial instructions published in the Canada Gazette, Immigration, Refugees and Citizenship Canada (IRCC) has decided to extend the intake freeze for the Private Sponsorship of Refugees (PSR) program applications submitted by groups throughout 2027.",
+        "This marks the third consecutive year that the intake of these applications has been suspended. The department also stated that it will not process any humanitarian and compassionate requests submitted from outside Canada that are linked to these paused sponsorships."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected by the decision?",
+       "paragraphs": [],
+       "bullets": [
+        "Subject to the freeze: Groups of five Canadian citizens or permanent residents (Group of Five), as well as community sponsors such as associations and organizations.",
+        "Exempt from the freeze: Sponsorship Agreement Holders (SAH) and applications submitted under specific temporary public policies."
+       ]
+      },
+      {
+       "heading": "Key dates and numbers",
+       "paragraphs": [],
+       "bullets": [
+        "Application intake suspension period: From January 1, 2027, to December 31, 2027.",
+        "Canada plans to admit 17,550 privately sponsored refugees as new permanent residents during 2027 by processing applications already in the backlog."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-19T05:21:50.377Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "0a10e73474f1",
+   "title": "مقاطعة مانيتوبا الكندية كتوجه 424 دعوة جديدة للهجرة والإقامة الدائمة",
+   "summary": "وجهات مقاطعة مانيتوبا الكندية 424 دعوة للترشيح الإقليمي لفائدة عمال أجانب، أغلبيتهم كيحملو تصاريح عمل مفتوحة. هاد الخطوة كتعطيهم فرصة للتقديم على الإقامة الدائمة فكندا.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، دار برنامج ترشيح مقاطعة مانيتوبا (MPNP) سحب جديد نهار 17 دجنبر، وصدر فيه 424 رسالة نصح للتقديم (Letter of Advice to Apply - LAA).",
+      "هاد السحب ركز بزاف على أصحاب تصاريح العمل المفتوحة الصادرة بموجب السياسة العامة المؤقتة (TPP)، بحيث تم اختيار 358 عامل من هاد الفئة، بالإضافة لـ 66 مرشح من مبادرات توظيف استراتيجية أخرى."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "358 حامل لتصريح عمل مفتوح بموجب السياسة المؤقتة (TPP).",
+      "40 مرشح عبر خدمات المشغلين (Employer Services).",
+      "17 مرشح من المبادرة الخاصة بالمجتمع الفرنكوفوني (Francophone Community).",
+      "5 مرشحين من الجاليات الثقافية الإثنية، و4 مرشحين من المجتمعات الإقليمية.",
+      "من بين مجموع المرشحين، كاينين 131 واحد عندهم ملف صالح فـ (Express Entry)."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "المرشحين اللي توصلو بهاد الدعوة (LAA) عندهم أجل ديال 60 يوم باش يوجدو ويدفعو طلب الترشيح الإقليمي لمقاطعة مانيتوبا.",
+      "إلا تقبل طلب الترشيح ديالهم، غادي يقدرو من بعد يقدمو طلب رسمي للحكومة الفيدرالية باش يحصلو على الإقامة الدائمة (Permanent Residence - PR).",
+      "ملي كيدفع المرشح طلب الإقامة الدائمة وهو داخل كندا، كيكون عندو الحق يطلب تصريح عمل مؤقت كيسد الفجوة (Bridging open work permit)."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Manitoba-Dec.17-draw.jpg",
+   "translations": {
+    "fr": {
+     "title": "La province canadienne du Manitoba envoie 424 nouvelles invitations pour l'immigration et la résidence permanente",
+     "summary": "La province canadienne du Manitoba a adressé 424 invitations à la désignation provinciale à des travailleurs étrangers, dont la majorité détient un permis de travail ouvert. Cette étape leur ouvre la voie vers la résidence permanente au Canada.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, le Programme des candidats du Manitoba (MPNP) a procédé à un nouveau tirage au sort le 17 décembre, délivrant 424 lettres d'avis de candidature (Letter of Advice to Apply - LAA).",
+        "Ce tirage a particulièrement ciblé les titulaires d'un permis de travail ouvert délivré au titre de la politique publique temporaire (TPP) : 358 travailleurs de cette catégorie ont été retenus, aux côtés de 66 candidats issus d'autres initiatives stratégiques de recrutement."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "358 titulaires d'un permis de travail ouvert au titre de la politique publique temporaire (TPP).",
+        "40 candidats via les services aux employeurs (Employer Services).",
+        "17 candidats issus de l'initiative pour la communauté francophone (Francophone Community).",
+        "5 candidats des communautés ethnoculturelles et 4 candidats des communautés régionales.",
+        "Parmi l'ensemble des candidats sélectionnés, 131 disposent d'un profil valide dans Entrée express (Express Entry)."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats ayant reçu cette invitation (LAA) disposent d'un délai de 60 jours pour préparer et soumettre leur dossier de candidature provinciale au Manitoba.",
+        "Si leur demande de désignation est acceptée, ils pourront ensuite présenter une demande officielle de résidence permanente (Permanent Residence - PR) auprès du gouvernement fédéral.",
+        "Lorsqu'un candidat soumet sa demande de résidence permanente depuis le Canada, il a la possibilité de solliciter un permis de travail ouvert transitoire (Bridging open work permit)."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "La provincia canadiense de Manitoba envía 424 nuevas invitaciones para inmigración y residencia permanente",
+     "summary": "La provincia canadiense de Manitoba ha emitido 424 invitaciones para nominación provincial dirigidas a trabajadores extranjeros, en su mayoría titulares de permisos de trabajo abiertos. Esta medida les brinda la oportunidad de solicitar la residencia permanente en Canadá.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según fuentes informativas, el Programa de Nominación Provincial de Manitoba (MPNP) realizó un nuevo sorteo el 17 de diciembre, emitiendo 424 cartas de notificación para postularse (Letter of Advice to Apply - LAA).",
+        "Esta ronda se centró especialmente en los titulares de permisos de trabajo abiertos expedidos al amparo de la política pública temporal (TPP), seleccionando a 358 trabajadores de esta categoría, junto a 66 candidatos de otras iniciativas estratégicas de contratación."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes son los beneficiados?",
+       "paragraphs": [],
+       "bullets": [
+        "358 titulares de un permiso de trabajo abierto bajo la política pública temporal (TPP).",
+        "40 candidatos a través de servicios para empleadores (Employer Services).",
+        "17 candidatos de la iniciativa para la comunidad francófona (Francophone Community).",
+        "5 candidatos de comunidades etnoculturales y 4 de comunidades regionales.",
+        "Del total de seleccionados, 131 cuentan con un perfil activo en el sistema Express Entry."
+       ]
+      },
+      {
+       "heading": "¿Qué pasos hay que seguir?",
+       "paragraphs": [],
+       "bullets": [
+        "Los candidatos que hayan recibido esta invitación (LAA) disponen de un plazo de 60 días para preparar y enviar su solicitud de nominación provincial a Manitoba.",
+        "Si la nominación resulta aprobada, podrán presentar formalmente la solicitud de residencia permanente (Permanent Residence - PR) ante el gobierno federal.",
+        "Al tramitar la solicitud de residencia permanente desde Canadá, el candidato tiene derecho a solicitar un permiso de trabajo abierto puente (Bridging open work permit)."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "La provincia canadese del Manitoba invia 424 nuovi inviti per l'immigrazione e la residenza permanente",
+     "summary": "La provincia canadese del Manitoba ha inoltrato 424 inviti per la nomina provinciale a lavoratori stranieri, la maggior parte dei quali è in possesso di un permesso di lavoro aperto. Questa iniziativa offre loro l'opportunità di richiedere la residenza permanente in Canada.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, il Programma di nomina provinciale del Manitoba (MPNP) ha effettuato una nuova estrazione il 17 dicembre, rilasciando 424 lettere di invito a candidarsi (Letter of Advice to Apply - LAA).",
+        "L'estrazione ha dato particolare priorità ai titolari di permessi di lavoro aperti concessi in base alla politica pubblica temporanea (TPP), selezionando 358 lavoratori di questo gruppo, oltre a 66 candidati provenienti da altre iniziative strategiche di reclutamento."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "358 titolari di permesso di lavoro aperto ai sensi della politica temporanea (TPP).",
+        "40 candidati tramite i servizi per i datori di lavoro (Employer Services).",
+        "17 candidati dall'iniziativa dedicata alla comunità francofona (Francophone Community).",
+        "5 candidati provenienti da comunità etnoculturali e 4 da comunità regionali.",
+        "Fra tutti i candidati, 131 possiedono un profilo valido nel sistema Express Entry."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati che hanno ricevuto l'invito (LAA) hanno a disposizione 60 giorni per preparare e inviare la richiesta di nomina provinciale al Manitoba.",
+        "Se la richiesta di nomina viene accolta, potranno successivamente presentare formale domanda di residenza permanente (Permanent Residence - PR) al governo federale.",
+        "Dopo aver inoltrato la domanda di residenza permanente dall'interno del Canada, il candidato ha diritto di richiedere un permesso di lavoro aperto transitorio (Bridging open work permit)."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canadese provincie Manitoba verstuurt 424 nieuwe uitnodigingen voor immigratie en permanent verblijf",
+     "summary": "De Canadese provincie Manitoba heeft 424 uitnodigingen voor een provinciale nominatie uitgereikt aan buitenlandse werknemers, waarvan het merendeel beschikt over een open werkvergunning. Deze stap biedt hen de kans om een permanente verblijfsvergunning in Canada aan te vragen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft het Manitoba Provincial Nominee Program (MPNP) op 17 december een nieuwe selectieronde gehouden, waarbij 424 adviesbrieven om te solliciteren (Letter of Advice to Apply - LAA) zijn uitgereikt.",
+        "Deze ronde richtte zich nadrukkelijk op houders van een open werkvergunning die is verleend onder het tijdelijke overheidsbeleid (TPP); 358 werknemers uit deze categorie werden geselecteerd, samen met 66 kandidaten uit andere strategische wervingsinitiatieven."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "358 houders van een open werkvergunning onder het tijdelijke beleid (TPP).",
+        "40 kandidaten via werkgeversdiensten (Employer Services).",
+        "17 kandidaten via het initiatief voor de Franstalige gemeenschap (Francophone Community).",
+        "5 kandidaten uit etnoculturele gemeenschappen en 4 uit regionale gemeenschappen.",
+        "Van het totale aantal kandidaten hebben er 131 een geldig profiel in Express Entry."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten die deze uitnodiging (LAA) hebben ontvangen, hebben 60 dagen de tijd om hun provinciale nominatieaanvraag voor Manitoba voor te bereiden en in te dienen.",
+        "Als hun nominatieaanvraag wordt goedgekeurd, kunnen zij vervolgens een officiële aanvraag indienen bij de federale overheid voor een permanente verblijfsvergunning (Permanent Residence - PR).",
+        "Wanneer een kandidaat de aanvraag voor permanent verblijf vanuit Canada indient, heeft deze het recht om een overbruggingsvergunning aan te vragen (Bridging open work permit)."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanadische Provinz Manitoba verschickt 424 neue Einladungen für Einwanderung und Daueraufenthalt",
+     "summary": "Die kanadische Provinz Manitoba hat 424 Einladungen zur provinziellen Nominierung an ausländische Arbeitskräfte ausgesprochen, von denen die Mehrheit eine offene Arbeitserlaubnis besitzt. Dieser Schritt gibt ihnen die Möglichkeit, einen dauerhaften Wohnsitz in Kanada zu beantragen.",
+     "sections": [
+      {
+       "heading": "Was ist geschehen?",
+       "paragraphs": [
+        "Laut Medienberichten hat das Manitoba Provincial Nominee Program (MPNP) am 17. Dezember eine neue Ziehung durchgeführt und dabei 424 Bewerbungsaufforderungen (Letter of Advice to Apply - LAA) erteilt.",
+        "Diese Ziehung konzentrierte sich stark auf Inhaber einer offenen Arbeitserlaubnis im Rahmen der vorübergehenden öffentlichen Richtlinie (TPP): 358 Arbeitskräfte aus dieser Gruppe wurden ausgewählt, hinzu kamen 66 Kandidaten aus weiteren strategischen Rekrutierungsinitiativen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "358 Inhaber einer offenen Arbeitserlaubnis gemäß der temporären Richtlinie (TPP).",
+        "40 Kandidaten über Arbeitgeberdienste (Employer Services).",
+        "17 Kandidaten aus der Initiative für die frankophone Gemeinschaft (Francophone Community).",
+        "5 Kandidaten aus ethnokulturellen Gemeinschaften und 4 aus regionalen Gemeinschaften.",
+        "Von der Gesamtzahl der Kandidaten verfügen 131 über ein gültiges Profil bei Express Entry."
+       ]
+      },
+      {
+       "heading": "Was ist jetzt zu tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten, die eine solche Einladung (LAA) erhalten haben, haben eine Frist von 60 Tagen, um ihren Nominierungsantrag für die Provinz Manitoba vorzubereiten und einzureichen.",
+        "Wird die Nominierung bewilligt, können sie anschließend bei der Bundesregierung einen offiziellen Antrag auf Daueraufenthalt (Permanent Residence - PR) stellen.",
+        "Reicht der Kandidat den Antrag auf Daueraufenthalt aus Kanada heraus ein, hat er das Recht, eine überbrückende offene Arbeitserlaubnis (Bridging open work permit) zu beantragen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canadian Province of Manitoba Issues 424 New Invitations for Immigration and Permanent Residency",
+     "summary": "The Canadian province of Manitoba has issued 424 provincial nomination invitations to foreign workers, the majority of whom hold open work permits. This step gives them an opportunity to apply for Canadian permanent residency.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the Manitoba Provincial Nominee Program (MPNP) held a new draw on December 17, issuing 424 Letters of Advice to Apply (LAA).",
+        "This draw focused primarily on holders of open work permits issued under the Temporary Public Policy (TPP), selecting 358 workers from this category, in addition to 66 candidates from other strategic recruitment initiatives."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible?",
+       "paragraphs": [],
+       "bullets": [
+        "358 holders of an open work permit under the Temporary Public Policy (TPP).",
+        "40 candidates through Employer Services.",
+        "17 candidates from the Francophone Community initiative.",
+        "5 candidates from ethnocultural communities and 4 from regional communities.",
+        "Out of all selected candidates, 131 have an active Express Entry profile."
+       ]
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidates who received this invitation (LAA) have a 60-day deadline to prepare and submit their provincial nomination application to Manitoba.",
+        "If their nomination application is approved, they can subsequently submit a formal application for Permanent Residence (PR) to the federal government.",
+        "Upon submitting a permanent residency application from within Canada, candidates are eligible to apply for a Bridging Open Work Permit."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 1,
+   "date": "2026-12-19T05:24:39.494Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "cbe6afaa2307",
+   "title": "كندا: نوفا سكوشا تختار 628 عاملاً للهجرة والإقامة الدائمة",
+   "summary": "اختارت مقاطعة نوفا سكوشا الكندية 628 مترشحاً من بنك إبداء الاهتمام لمعالجة ملفاتهم للهجرة ونيل الإقامة الدائمة. هاد الخطوة كتمكن العمال المختارين من الحصول على ترشيح المقاطعة والتقديم على تصاريح عمل.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "أعلنت مقاطعة نوفا سكوشا (Nova Scotia) الكندية عن اختيار 628 عاملاً من بنك إبداء الاهتمام (Expression of Interest - EOI) خلال شهر نونبر لمعالجة ملفاتهم، حسب بيانات نشرتها المقاطعة.",
+      "المترشحين اللي تم اختيارهم غادي يخضعو للتقييم للحصول على ترشيح إقليمي عبر برنامج المقاطعة (NSNP) أو مصادقة برنامج الهجرة الأطلسي (AIP)، وهادشي كيعطيهم الحق يدفعو مباشرة للحصول على الإقامة الدائمة (Permanent Residence) على المستوى الفيدرالي، مع إمكانية الاستفادة من تصاريح عمل (work permits) لتسهيل استقرارهم."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المسجلون فـ نظام (EOI) الخاص ببرنامج مرشحي نوفا سكوشا (NSNP) وبرنامج الهجرة الأطلسي (AIP).",
+      "التركيز فهاد الاختيارات موجه بالأساس للعاملين فـ قطاع الرعاية الصحية (healthcare)، والمهن والحرف المؤهلة (skilled trades)، إضافة لمهن أخرى ذات أولوية فـ سوق الشغل بالمقاطعة.",
+      "المترشحون اللي كيتوفرو على معايير كتوافق احتياجات سوق العمل، نية الاستقرار فـ المقاطعة، والوضع القانوني للهجرة داخل كندا."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "إلا تم اختيار الملف ديالك فـ برنامج (NSNP)، خاصك تدفع رسوم الطلب المحددة فـ 1,000 دولار كندي (غير مستردة) وتقدم جميع الوثائق المطلوبة فـ أجل أقصاه 7 أيام، وإلا غادي يتلغى الملف.",
+      "المترشحون عبر برنامج الهجرة الأطلسي (AIP) معفيين من هاد الرسوم الإقليمية.",
+      "التأكد من مدة صلاحية ملفك فـ بنك (EOI)، حيت ولات الصلاحية محددة فـ 12 شهراً للطلبات المقدمة ابتداءً من ماي 2026."
+     ]
+    }
+   ],
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/iStock-1715262513-modified-a4cdfa96-97a3-4854-bfc7-68115d70b13d1.jpg",
+   "translations": {
+    "fr": {
+     "title": "Canada : La Nouvelle-Écosse sélectionne 628 travailleurs pour l'immigration et la résidence permanente",
+     "summary": "La province canadienne de la Nouvelle-Écosse a sélectionné 628 candidats dans son bassin de déclaration d'intérêt pour traiter leurs dossiers d'immigration et leur permettre d'obtenir la résidence permanente. Cette étape permet aux travailleurs retenus d'obtenir une nomination provinciale et de postuler à des permis de travail.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "La province canadienne de la Nouvelle-Écosse (Nova Scotia) a annoncé la sélection de 628 travailleurs dans le bassin de déclaration d'intérêt (Expression of Interest - EOI) au cours du mois de novembre afin de traiter leurs demandes, selon des données officielles publiées par la province.",
+        "Les candidats retenus seront évalués en vue d'obtenir une désignation provinciale via le Programme des candidats de la Nouvelle-Écosse (NSNP) ou une approbation dans le cadre du Programme d'immigration au Canada atlantique (AIP). Cela leur donne le droit de déposer directement une demande de résidence permanente (Permanent Residence) au niveau fédéral, tout en ayant la possibilité de bénéficier de permis de travail (work permits) pour faciliter leur établissement."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes inscrites dans le système EOI pour le Programme des candidats de la Nouvelle-Écosse (NSNP) et le Programme d'immigration au Canada atlantique (AIP).",
+        "La sélection cible principalement les professionnels du secteur de la santé (healthcare), les métiers spécialisés (skilled trades), ainsi que d'autres professions prioritaires sur le marché du travail provincial.",
+        "Les candidats répondant aux critères liés aux besoins du marché du travail, à l'intention de s'établir dans la province, et disposant d'un statut d'immigration légal au Canada."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Si votre dossier est retenu dans le cadre du NSNP, vous devez régler les frais de traitement de 1 000 dollars canadiens (non remboursables) et soumettre tous les documents exigés dans un délai maximal de 7 jours, faute de quoi la demande sera annulée.",
+        "Les candidats passant par le Programme d'immigration au Canada atlantique (AIP) sont exemptés de ces frais provinciaux.",
+        "Vérifier la période de validité de votre profil dans le bassin EOI, celle-ci étant désormais fixée à 12 mois pour les demandes déposées à partir de mai 2026."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Nueva Escocia selecciona a 628 trabajadores para inmigración y residencia permanente",
+     "summary": "La provincia canadiense de Nueva Escocia ha seleccionado a 628 candidatos de su banco de expresión de interés para tramitar sus solicitudes de inmigración y obtener la residencia permanente. Este paso permite a los trabajadores elegidos conseguir la nominación provincial y solicitar permisos de trabajo.",
+     "sections": [
+      {
+       "heading": "¿Qué ocurrió?",
+       "paragraphs": [
+        "La provincia canadiense de Nueva Escocia (Nova Scotia) anunció la selección de 628 trabajadores del banco de expresión de interés (Expression of Interest - EOI) durante el mes de noviembre para tramitar sus expedientes, según datos oficiales publicados por la provincia.",
+        "Los candidatos elegidos serán evaluados para recibir una nominación provincial a través del Programa de Nominados de Nueva Escocia (NSNP) o el endoso del Programa de Inmigración del Atlántico (AIP). Esto les otorga el derecho de solicitar directamente la residencia permanente (Permanent Residence) a nivel federal, con la posibilidad de acceder a permisos de trabajo (work permits) para facilitar su establecimiento."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quién está involucrado?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas registradas en el sistema EOI del Programa de Nominados de Nueva Escocia (NSNP) y del Programa de Inmigración del Atlántico (AIP).",
+        "La selección se centra principalmente en trabajadores del sector sanitario (healthcare), oficios cualificados (skilled trades) y otras profesiones prioritarias en el mercado laboral provincial.",
+        "Los candidatos que cumplan con los criterios vinculados a las necesidades del mercado laboral, la intención de establecerse en la provincia y un estatus migratorio legal en Canadá."
+       ]
+      },
+      {
+       "heading": "¿Qué debe hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Si su expediente es seleccionado a través del NSNP, debe pagar una tasa de solicitud de 1.000 dólares canadienses (no reembolsable) y presentar todos los documentos requeridos en un plazo máximo de 7 días, o de lo contrario el expediente será cancelado.",
+        "Los candidatos a través del Programa de Inmigración del Atlántico (AIP) están exentos de esta tasa provincial.",
+        "Comprobar la validez de su perfil en el banco EOI, ya que la vigencia queda fijada en 12 meses para las solicitudes presentadas a partir de mayo de 2026."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: la Nuova Scozia seleziona 628 lavoratori per l'immigrazione e la residenza permanente",
+     "summary": "La provincia canadese della Nuova Scozia ha selezionato 628 candidati dal proprio bacino di manifestazione di interesse per esaminare le loro domande di immigrazione e ottenere la residenza permanente. Questo passaggio consente ai lavoratori selezionati di ricevere la nomina provinciale e richiedere permessi di lavoro.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "La provincia canadese della Nuova Scozia (Nova Scotia) ha annunciato la selezione di 628 lavoratori dal bacino di manifestazione di interesse (Expression of Interest - EOI) durante il mese di novembre per elaborare i loro fascicoli, secondo i dati ufficiali pubblicati dalla provincia.",
+        "I candidati selezionati saranno valutati per ottenere una nomina provinciale tramite il Programma di Nomina della Nuova Scozia (NSNP) o l'approvazione del Programma di Immigrazione Atlantica (AIP). Questo conferisce loro il diritto di richiedere direttamente la residenza permanente (Permanent Residence) a livello federale, con la possibilità di ottenere permessi di lavoro (work permits) per agevolare il loro insediamento."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Gli iscritti al sistema EOI per il Programma di Nomina della Nuova Scozia (NSNP) e il Programma di Immigrazione Atlantica (AIP).",
+        "La selezione si rivolge principalmente ai lavoratori del settore sanitario (healthcare), ai mestieri qualificati (skilled trades) e ad altre professioni prioritarie per il mercato del lavoro provinciale.",
+        "I candidati che soddisfano i criteri relativi alle esigenze del mercato del lavoro, alla reale intenzione di stabilirsi nella provincia e a uno status di soggiorno regolare in Canada."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Se la candidatura viene selezionata nell'ambito del NSNP, è necessario pagare una tassa di elaborazione di 1.000 dollari canadesi (non rimborsabile) e inviare tutti i documenti richiesti entro e non oltre 7 giorni, altrimenti la pratica verrà annullata.",
+        "I candidati che partecipano tramite il Programma di Immigrazione Atlantica (AIP) sono esenti da questa tassa provinciale.",
+        "Verificare la durata di validità del proprio profilo nel bacino EOI, stabilita in 12 mesi per le candidature presentate a partire da maggio 2026."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Nova Scotia selecteert 628 werknemers voor immigratie en permanent verblijf",
+     "summary": "De Canadese provincie Nova Scotia heeft 628 kandidaten geselecteerd uit de Expression of Interest-pool om hun immigratiedossiers te verwerken voor een permanent verblijf. Hierdoor kunnen geselecteerde werknemers een provinciale nominatie ontvangen en een werkvergunning aanvragen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Canadese provincie Nova Scotia heeft volgens officiële cijfers bekendgemaakt dat er in november 628 werknemers zijn geselecteerd uit de Expression of Interest-pool (EOI) voor de verdere verwerking van hun dossiers.",
+        "De geselecteerde kandidaten worden beoordeeld voor een provinciale nominatie via het Nova Scotia Nominee Program (NSNP) of een goedkeuring via het Atlantic Immigration Program (AIP). Dit geeft hen het recht om op federaal niveau rechtstreeks permanent verblijf (Permanent Residence) aan te vragen, met de mogelijkheid van werkvergunningen (work permits) om hun vestiging te vergemakkelijken."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Degenen die zijn geregistreerd in het EOI-systeem voor het Nova Scotia Nominee Program (NSNP) en het Atlantic Immigration Program (AIP).",
+        "De selectie richt zich vooral op personeel in de gezondheidszorg (healthcare), geschoolde vakmensen (skilled trades) en andere prioritaire beroepen op de provinciale arbeidsmarkt.",
+        "Kandidaten die voldoen aan de behoeften van de arbeidsmarkt, het voornemen hebben om zich in de provincie te vestigen en een legale immigratiestatus in Canada hebben."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Als uw dossier is geselecteerd via het NSNP, moet u een niet-restitueerbare aanvraagvergoeding van 1.000 Canadese dollar betalen en alle vereiste documenten binnen maximaal 7 dagen indienen; anders wordt de aanvraag geannuleerd.",
+        "Kandidaten via het Atlantic Immigration Program (AIP) zijn vrijgesteld van deze provinciale vergoeding.",
+        "Controleer de geldigheidsduur van uw profiel in de EOI-pool; deze is vastgesteld op 12 maanden voor aanvragen ingediend vanaf mei 2026."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Nova Scotia wählt 628 Arbeitskräfte für Einwanderung und dauerhaften Aufenthalt aus",
+     "summary": "Die kanadische Provinz Nova Scotia hat 628 Kandidaten aus ihrem Interessenbekundungs-Pool ausgewählt, um deren Einwanderungsanträge für einen dauerhaften Aufenthalt zu bearbeiten. Dieser Schritt ermöglicht den ausgewählten Arbeitskräften eine provinzielle Nominierung und die Beantragung von Arbeitserlaubnissen.",
+     "sections": [
+      {
+       "heading": "Was ist geschehen?",
+       "paragraphs": [
+        "Die kanadische Provinz Nova Scotia hat nach offiziellen Angaben bekannt gegeben, im November 628 Arbeitskräfte aus dem Pool der Interessenbekundungen (Expression of Interest - EOI) ausgewählt zu haben, um deren Unterlagen zu bearbeiten.",
+        "Die ausgewählten Kandidaten werden geprüft, um eine provinzielle Nominierung über das Nova Scotia Nominee Program (NSNP) oder eine Bestätigung im Rahmen des Atlantic Immigration Program (AIP) zu erhalten. Dies berechtigt sie, auf Bundesebene direkt einen Antrag auf Daueraufenthalt (Permanent Residence) zu stellen, mit der Option auf Arbeitserlaubnisse (work permits), um das Einleben zu erleichtern."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen, die im EOI-System für das Nova Scotia Nominee Program (NSNP) und das Atlantic Immigration Program (AIP) registriert sind.",
+        "Der Schwerpunkt dieser Auswahl liegt vor allem auf Fachkräften im Gesundheitswesen (healthcare), qualifizierten Handwerks- und Fachberufen (skilled trades) sowie weiteren prioritären Berufen des provinziellen Arbeitsmarkts.",
+        "Kandidaten, die die arbeitsmarktspezifischen Kriterien erfüllen, die Absicht haben, sich in der Provinz niederzulassen, und über einen legalen Einwanderungsstatus in Kanada verfügen."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Wurde Ihre Akte im NSNP-Programm ausgewählt, müssen Sie eine nicht erstattungsfähige Antragsgebühr von 1.000 kanadischen Dollar zahlen und alle erforderlichen Dokumente innerhalb von maximal 7 Tagen einreichen, andernfalls wird die Akte storniert.",
+        "Bewerber über das Atlantic Immigration Program (AIP) sind von dieser provinziellen Gebühr befreit.",
+        "Überprüfen Sie die Gültigkeitsdauer Ihres EOI-Profils; diese beträgt für Anträge ab Mai 2026 nunmehr 12 Monate."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: Nova Scotia Selects 628 Workers for Immigration and Permanent Residence",
+     "summary": "The Canadian province of Nova Scotia has selected 628 candidates from the Expression of Interest pool to process their files for immigration and permanent residence. This step allows selected workers to obtain provincial nomination and apply for work permits.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Canadian province of Nova Scotia announced the selection of 628 workers from the Expression of Interest (EOI) pool during November to process their applications, according to data released by the province.",
+        "Selected candidates will be assessed for provincial nomination through the Nova Scotia Nominee Program (NSNP) or endorsement under the Atlantic Immigration Program (AIP). This gives them the right to apply directly for Permanent Residence at the federal level, alongside the possibility of obtaining work permits to ease their settlement."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Those registered in the EOI system for the Nova Scotia Nominee Program (NSNP) and the Atlantic Immigration Program (AIP).",
+        "The selection primarily targets workers in healthcare, skilled trades, and other priority occupations in the provincial labor market.",
+        "Candidates who meet labor market needs, demonstrate the intention to settle in the province, and hold legal immigration status in Canada."
+       ]
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [],
+       "bullets": [
+        "If your file is selected under the NSNP, you must pay the non-refundable application fee of CAD 1,000 and submit all required documents within a maximum of 7 days, otherwise the application will be cancelled.",
+        "Candidates applying through the Atlantic Immigration Program (AIP) are exempt from this provincial fee.",
+        "Check the validity period of your profile in the EOI pool, which is set at 12 months for submissions starting from May 2026."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "priority": 1,
+   "date": "2026-12-19T05:25:47.251Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "4fe83c3ac40b",
    "title": "كندا: مقاطعة نيوفوندلاند ولابرادور كترسل 51 دعوة جديدة للهجرة والإقامة",
