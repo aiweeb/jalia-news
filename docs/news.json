@@ -1,7 +1,272 @@
 {
- "updatedAt": "2026-12-19T12:16:29.131Z",
- "count": 35,
+ "updatedAt": "2026-12-19T19:13:37.543Z",
+ "count": 36,
  "items": [
+  {
+   "id": "dba885a59e33",
+   "title": "إيطاليا: تحديث منصة تفاعلية لمعرفة المهن وفرص العمل الأكثر طلباً للأجانب",
+   "summary": "طلقات وزارة العمل الإيطالية بتعاون مع اتحاد غرف التجارة نسخة جديدة ومحدثة من منصة تفاعلية كتبين المهن الأكثر طلباً وفرص التوظيف الموجهة للعمال الأجانب. هاد الأداة كتمكن من الاطلاع على القطاعات اللي محتاجة اليد العاملة وتوقعات التوظيف فمختلف المناطق الإيطالية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، تم تحديث منصة تفاعلية تابعة لمنظومة (Sistema Excelsior)، بمبادرة من وزارة العمل والسياسات الاجتماعية (Ministero del Lavoro e delle Politiche Sociali) واتحاد غرف التجارة (Unioncamere). هاد المنصة كتهدف لتوضيح خريطة التوظيف وفرص العمل المتاحة للأجانب عند المقاولات والشركات الإيطالية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو كتوفر هاد المنصة؟",
+     "paragraphs": [],
+     "bullets": [
+      "قسم كيعرض الوضعية الحالية للتشغيل ديال الأجانب لسنة 2025، ومعلومات على الشركات اللي خدامين فيها، الحجم ديالها، والتوزيع الجغرافي.",
+      "قسم خاص بتوقعات التوظيف لسنة 2026، كيوضح المهن الأكثر طلباً، القطاعات المعنية، المناطق اللي فيها الخصاص، ومستوى الخبرة المطلوب من عند الشركات."
+     ]
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المواطنون الأجانب اللي كيقلبو على خدمة فإيطاليا وباغيين يعرفو القطاعات والمناطق اللي فيها فرص أكثر.",
+      "المختصون والفاعلون فمجال التوجيه المهني وإدماج المهاجرين."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "16 دجنبر: تاريخ إتاحة وتوفير النسخة المحدثة من المنصة الرقمية للعموم عبر الأنترنت."
+     ]
+    }
+   ],
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/lavoratori.jpg",
+   "translations": {
+    "fr": {
+     "title": "Italie : Mise à jour d'une plateforme interactive pour connaître les métiers et opportunités d'emploi les plus demandés pour les étrangers",
+     "summary": "Le ministère italien du Travail, en collaboration avec l'Union des chambres de commerce, a lancé une nouvelle version actualisée d'une plateforme interactive présentant les métiers les plus recherchés et les opportunités d'embauche pour les travailleurs étrangers. Cet outil permet de consulter les secteurs qui manquent de main-d'œuvre ainsi que les prévisions de recrutement dans les différentes régions italiennes.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des informations relayées par les médias, une plateforme interactive du système Excelsior (Sistema Excelsior) a été mise à jour à l'initiative du ministère du Travail et des Politiques sociales (Ministero del Lavoro e delle Politiche Sociali) et de l'Union des chambres de commerce (Unioncamere). Cette plateforme vise à clarifier la cartographie de l'emploi et les opportunités de travail ouvertes aux étrangers au sein des entreprises italiennes."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Que propose cette plateforme ?",
+       "paragraphs": [],
+       "bullets": [
+        "Une section présentant la situation actuelle de l'emploi des étrangers pour l'année 2025, avec des informations sur les entreprises qui les emploient, leur taille et leur répartition géographique.",
+        "Une section dédiée aux prévisions de recrutement pour l'année 2026, détaillant les métiers les plus demandés, les secteurs concernés, les régions enregistrant des besoins et le niveau d'expérience requis par les entreprises."
+       ]
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les ressortissants étrangers à la recherche d'un emploi en Italie qui souhaitent identifier les secteurs et les régions offrant le plus d'opportunités.",
+        "Les professionnels et spécialistes de l'orientation professionnelle et de l'intégration des immigrés."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "16 décembre : Date de mise à disposition de la version actualisée de la plateforme numérique au grand public en ligne."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Italia: Actualización de una plataforma interactiva para conocer las profesiones y oportunidades de empleo más demandadas para extranjeros",
+     "summary": "El Ministerio de Trabajo italiano, en colaboración con la Unión de Cámaras de Comercio, ha lanzado una nueva versión actualizada de una plataforma interactiva que muestra las profesiones más demandadas y las oportunidades de contratación para trabajadores extranjeros. Esta herramienta permite consultar los sectores que necesitan mano de obra y las previsiones de contratación en las diferentes regiones italianas.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de prensa, se ha actualizado una plataforma interactiva perteneciente al sistema Excelsior (Sistema Excelsior), por iniciativa del Ministerio de Trabajo y Políticas Sociales (Ministero del Lavoro e delle Politiche Sociali) y de la Unión de Cámaras de Comercio (Unioncamere). Esta plataforma busca detallar el mapa laboral y las oportunidades de empleo disponibles para personas extranjeras en empresas italianas."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué ofrece esta plataforma?",
+       "paragraphs": [],
+       "bullets": [
+        "Una sección que muestra la situación actual del empleo de personas extranjeras para el año 2025, con información sobre las empresas que las emplean, su tamaño y su distribución geográfica.",
+        "Una sección dedicada a las previsiones de contratación para el año 2026, detallando las profesiones más solicitadas, los sectores implicados, las regiones con vacantes y el nivel de experiencia requerido por las empresas."
+       ]
+      },
+      {
+       "heading": "¿A quién va dirigida?",
+       "paragraphs": [],
+       "bullets": [
+        "Ciudadanos extranjeros que buscan trabajo en Italia y desean saber qué sectores y regiones ofrecen más oportunidades.",
+        "Profesionales y agentes del ámbito de la orientación laboral y la integración de inmigrantes."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "16 de diciembre: Fecha en la que la versión actualizada de la plataforma digital se puso a disposición del público en internet."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Italia: Aggiornata la piattaforma interattiva per conoscere le professioni e le opportunità di lavoro più richieste per gli stranieri",
+     "summary": "Il Ministero del Lavoro italiano, in collaborazione con Unioncamere, ha lanciato una nuova versione aggiornata di una piattaforma interattiva che mostra le professioni più richieste e le opportunità di assunzione per i lavoratori stranieri. Questo strumento permette di consultare i settori che necessitano di manodopera e le previsioni occupazionali nelle diverse regioni italiane.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, è stata aggiornata una piattaforma interattiva del Sistema Excelsior, su iniziativa del Ministero del Lavoro e delle Politiche Sociali e di Unioncamere. Questa piattaforma punta a illustrare la mappa delle assunzioni e le opportunità di lavoro disponibili per gli stranieri presso le imprese italiane."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa offre questa piattaforma?",
+       "paragraphs": [],
+       "bullets": [
+        "Una sezione che illustra l'attuale situazione occupazionale dei lavoratori stranieri per l'anno 2025, con informazioni sulle aziende che li impiegano, le loro dimensioni e la distribuzione geografica.",
+        "Una sezione dedicata alle previsioni di assunzione per il 2026, evidenziando le professioni più richieste, i settori interessati, le aree con carenza di personale e il livello di esperienza richiesto dalle imprese."
+       ]
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I cittadini stranieri in cerca di lavoro in Italia che desiderano conoscere i settori e i territori con maggiori opportunità.",
+        "I professionisti e gli operatori dell'orientamento professionale e dell'integrazione dei migranti."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "16 dicembre: Data di pubblicazione online e apertura al pubblico della versione aggiornata della piattaforma digitale."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Italië: Interactief platform bijgewerkt voor meest gevraagde beroepen en banen voor buitenlanders",
+     "summary": "Het Italiaanse ministerie van Arbeid heeft in samenwerking met de unie van kamers van koophandel een nieuwe, bijgewerkte versie gelanceerd van een interactief platform dat de meest gevraagde beroepen en wervingskansen voor buitenlandse werknemers toont. Met dit hulpmiddel kunnen gebruikers zien welke sectoren personeel zoeken en wat de wervingsvooruitzichten zijn in verschillende Italiaanse regio's.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten is een interactief platform binnen het Sistema Excelsior bijgewerkt, op initiatief van het ministerie van Arbeid en Sociaal Beleid (Ministero del Lavoro e delle Politiche Sociali) en de unie van kamers van koophandel (Unioncamere). Het doel van het platform is om inzicht te geven in de arbeidsmarkt en de beschikbare baankansen voor buitenlanders bij Italiaanse bedrijven."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat biedt dit platform?",
+       "paragraphs": [],
+       "bullets": [
+        "Een onderdeel dat de huidige werkgelegenheidssituatie van buitenlanders voor 2025 toont, inclusief informatie over werkgevers, bedrijfsgrootte en geografische spreiding.",
+        "Een specifiek onderdeel met wervingsprognoses voor 2026, met details over de meest gevraagde beroepen, betrokken sectoren, regio's met tekorten en het door bedrijven gevraagde ervaringsniveau."
+       ]
+      },
+      {
+       "heading": "Voor wie is dit bedoeld?",
+       "paragraphs": [],
+       "bullets": [
+        "Buitenlandse burgers die op zoek zijn naar werk in Italië en willen ontdekken in welke sectoren en regio's de meeste kansen liggen.",
+        "Deskundigen en professionals op het gebied van loopbaanbegeleiding en integratie van migranten."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "16 december: Datum waarop de vernieuwde versie van het digitale platform online beschikbaar werd gesteld voor het publiek."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Italien: Interaktive Plattform zu den gefragtesten Berufen und Jobchancen für Ausländer aktualisiert",
+     "summary": "Das italienische Arbeitsministerium hat in Zusammenarbeit mit dem Dachverband der Handelskammern eine aktualisierte Version einer interaktiven Plattform online gestellt, die die gefragtesten Berufe und Beschäftigungschancen für ausländische Arbeitskräfte aufzeigt. Dieses Tool bietet Einblick in Branchen mit Personalbedarf sowie in die Einstellungsprognosen der verschiedenen italienischen Regionen.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge wurde auf Initiative des Ministeriums für Arbeit und Sozialpolitik (Ministero del Lavoro e delle Politiche Sociali) und des Verbands der Handelskammern (Unioncamere) eine interaktive Plattform des Sistema Excelsior aktualisiert. Ziel der Plattform ist es, die Beschäftigungslage und Jobmöglichkeiten für Ausländer in italienischen Unternehmen transparent darzustellen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was bietet diese Plattform?",
+       "paragraphs": [],
+       "bullets": [
+        "Einen Bereich zur aktuellen Beschäftigungssituation ausländischer Arbeitskräfte für das Jahr 2025 mit Angaben zu den einstellenden Betrieben, deren Unternehmensgröße und geografischer Verteilung.",
+        "Einen Bereich für die Einstellungsprognosen für das Jahr 2026 mit den meistgesuchten Berufen, betroffenen Branchen, Regionen mit Fachkräftemangel sowie dem von Unternehmen gewünschten Erfahrungsniveau."
+       ]
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Ausländische Staatsangehörige, die in Italien Arbeit suchen und wissen möchten, welche Regionen und Sektoren die meisten Einstiegschancen bieten.",
+        "Fachkräfte und Berater aus den Bereichen Berufsberatung und Arbeitsmarktintegration von Zuwanderern."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "16. Dezember: Datum, an dem die aktualisierte Version der Online-Plattform für die Öffentlichkeit freigeschaltet wurde."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Italy: Interactive Platform Updated to Show Most In-Demand Jobs and Opportunities for Foreigners",
+     "summary": "The Italian Ministry of Labour, in collaboration with the Union of Chambers of Commerce, has launched a newly updated interactive platform highlighting the most in-demand professions and hiring opportunities for foreign workers. The tool provides insights into labor shortages by sector and recruitment forecasts across various Italian regions.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, an interactive platform under the Excelsior Information System (Sistema Excelsior) has been updated through an initiative of the Ministry of Labour and Social Policies (Ministero del Lavoro e delle Politiche Sociali) and the Union of Chambers of Commerce (Unioncamere). The platform aims to map employment trends and job opportunities available to foreign nationals within Italian businesses."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What does this platform offer?",
+       "paragraphs": [],
+       "bullets": [
+        "A section displaying the current employment status of foreigners for the year 2025, including details on hiring companies, business size, and geographic distribution.",
+        "A section dedicated to 2026 hiring forecasts, detailing the most requested professions, relevant sectors, regions with labor shortages, and the level of experience required by employers."
+       ]
+      },
+      {
+       "heading": "Who is this for?",
+       "paragraphs": [],
+       "bullets": [
+        "Foreign citizens seeking employment in Italy who want to identify the sectors and regions with the greatest number of opportunities.",
+        "Professionals and practitioners working in career guidance and migrant integration."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 16: Date the updated version of the digital platform was made available to the public online."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-19T19:13:37.543Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "99a65fc9395f",
    "title": "كندا تمدد تجميد طلبات الكفالة الجماعية للاجئين حتى لنهاية 2027",
