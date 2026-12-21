@@ -1,7 +1,294 @@
 {
- "updatedAt": "2026-12-21T10:44:30.562Z",
- "count": 37,
+ "updatedAt": "2026-12-21T21:15:26.358Z",
+ "count": 38,
  "items": [
+  {
+   "id": "f00b923c2495",
+   "title": "مستجدات ملف القاصرين والمهاجرين فـ سبتة: نقاشات ومساطر بين المغرب وإسبانيا",
+   "summary": "كتواصل الحكومتين الإسبانية والمغربية تدبير ملف الهجرة فـ سبتة، وسط نقاش قانوني حول إرجاع القاصرين غير المصحوبين والتأكد من هوياتهم وحماية حقوقهم. حسب تقارير إعلامية، كاين استعداد من الطرفين لدراسة الملفات ولكن الإجراءات ما زال كتعرف تعقيدات إدارية وقضائية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تصريحات لمسؤولين فالحكومة الإسبانية، كاين نقاش مفتوح مع المغرب بخصوص ملف القاصرين الأجانب غير المصحوبين (MENA) اللي وصلو لمدينة سبتة. وزيرة شؤون الطفولة الإسبانية صرحات بأن المغرب مستعد يدرس ملفات هاد الأطفال ويستقبلهم حسب كل حالة، فبينما كاين تضارب إعلامي حول عدد القاصرين اللي رجعو فعليا.",
+      "فالوقت نفسه، أعلنت وزارة السياسة الترابية الإسبانية أن أزمة تدفق المهاجرين فسبتة تقاربات من نهايتها بعد إعادة أزيد من 20 ألف مهاجر راشد، ولكن ملف القاصرين كيبقى معقد قانونيا وما يمكنش ترحيلهم بدون احترام المساطر الدولية والمصلحة الفضلى للطفل."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "القاصرين المغاربة غير المصحوبين اللي كيتواجدو فـ سبتة أو اللي تم توزيعهم على جهات أخرى فإسبانيا.",
+      "المهاجرين غير النظاميين اللي وصلو لسبتة عبر الهجرة الاستثنائية الأخيرة.",
+      "العائلات اللي كتسنى مساطر لمّ الشمل أو استرجاع الأبناء ديالها."
+     ]
+    },
+    {
+     "heading": "شنو هو الموقف الإداري والقانوني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المغرب أكد من جهته الاستعداد لاستقبال القاصرين، ولكن شدد على ضرورة احترام المساطر القانونية وتحديد الهويات بدقة وحماية حقوق الطفل.",
+      "إسبانيا كتعاني من تعقيدات داخلية ونزاعات قضائية بين الحكومة المركزية والحكومات المحلية للجهات اللي كترفض أحيانا استقبال وتوزيع القاصرين.",
+      "حسب القانون الدولي، ترحيل القاصرين كيتطلب شروط صارمة كتضمن سلامتهم ومصلحتهم، وماشي بحال مساطر إرجاع البالغين."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "31 دجنبر: التاريخ المحدد من طرف الحكومة الإسبانية لنهاية تفعيل مرسوم حالة الاهتمام بالأمن القومي فسبتة."
+     ]
+    }
+   ],
+   "image": "https://f2.hespress.com/wp-content/overlay/2026/10/sebta-migrants-retour.jpg?v2",
+   "translations": {
+    "fr": {
+     "title": "Dernières nouvelles sur les mineurs et les migrants à Ceuta : discussions et procédures entre le Maroc et l'Espagne",
+     "summary": "Les gouvernements espagnol et marocain poursuivent la gestion du dossier migratoire à Ceuta, sur fond de débat juridique autour du retour des mineurs non accompagnés, de la vérification de leur identité et de la protection de leurs droits. Selon les médias, les deux parties sont prêtes à examiner les dossiers, mais les démarches font face à des complexités administratives et judiciaires.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des déclarations de responsables du gouvernement espagnol, des discussions sont en cours avec le Maroc au sujet des mineurs étrangers non accompagnés (MENA) arrivés à Ceuta. La ministre espagnole de la Jeunesse et de l'Enfance a affirmé que le Maroc était disposé à étudier les dossiers de ces enfants et à les accueillir au cas par cas, alors que les chiffres réels des retours effectifs divergent dans les médias.",
+        "Dans le même temps, le ministère espagnol de la Politique territoriale a annoncé que la crise liée aux arrivées massives de migrants à Ceuta touchait à sa fin après le renvoi de plus de 20 000 migrants adultes. Cependant, le dossier des mineurs reste complexe sur le plan juridique : aucune expulsion ne peut avoir lieu sans le respect des procédures internationales et de l'intérêt supérieur de l'enfant."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les mineurs marocains non accompagnés présents à Ceuta ou répartis dans d'autres régions d'Espagne.",
+        "Les migrants en situation irrégulière arrivés à Ceuta lors des récents afflux exceptionnels.",
+        "Les familles en attente de procédures de regroupement familial ou du retour de leurs enfants."
+       ]
+      },
+      {
+       "heading": "Quelle est la situation administrative et juridique ?",
+       "paragraphs": [],
+       "bullets": [
+        "Le Maroc a réaffirmé sa volonté d'accueillir les mineurs, tout en insistant sur le strict respect des procédures légales, l'identification précise et la protection des droits de l'enfant.",
+        "L'Espagne fait face à des blocages internes et à des litiges judiciaires entre le gouvernement central et certaines communautés autonomes qui refusent parfois d'accueillir et de prendre en charge ces mineurs.",
+        "Conformément au droit international, le retour des mineurs exige des conditions strictes garantissant leur sécurité et leur bien-être, à la différence des procédures d'expulsion des adultes."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 décembre : date fixée par le gouvernement espagnol marquant la fin de l'application du décret de situation d'intérêt pour la sécurité nationale à Ceuta."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Novedades sobre los menores y migrantes en Ceuta: negociaciones y trámites entre Marruecos y España",
+     "summary": "Los gobiernos de España y Marruecos continúan gestionando la cuestión migratoria en Ceuta, en medio del debate jurídico sobre el retorno de menores no acompañados, la comprobación de sus identidades y la protección de sus derechos. Según los medios de comunicación, existe disposición de ambas partes para tramitar los expedientes, aunque el proceso sigue encontrando trabas administrativas y judiciales.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según declaraciones de responsables del Gobierno de España, existe un diálogo abierto con Marruecos respecto a los menores extranjeros no acompañados (MENA) que llegaron a Ceuta. La ministra de Juventud e Infancia declaró que Marruecos está dispuesto a estudiar los casos de estos menores y recibirlos de forma individualizada, mientras los medios ofrecen cifras contradictorias sobre el número de retornos llevados a cabo.",
+        "Al mismo tiempo, el Ministerio de Política Territorial anunció que la crisis de llegadas a Ceuta está cerca de resolverse tras la devolución de más de 20.000 adultos. No obstante, el caso de los menores sigue siendo complejo a nivel legal y no se puede realizar ninguna repatriación sin cumplir los procedimientos internacionales y el interés superior del menor."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién afecta?",
+       "paragraphs": [],
+       "bullets": [
+        "A los menores marroquíes no acompañados que están en Ceuta o que han sido trasladados a otras comunidades autónomas de España.",
+        "A los migrantes en situación irregular que entraron a Ceuta durante la reciente oleada excepcional.",
+        "A las familias que esperan procesos de reagrupación familiar o la recuperación de sus hijos."
+       ]
+      },
+      {
+       "heading": "¿Cuál es la situación administrativa y legal?",
+       "paragraphs": [],
+       "bullets": [
+        "Marruecos ha confirmado su disposición a recibir a los menores, pero recalca la necesidad de respetar la legalidad, identificar debidamente a cada persona y salvaguardar los derechos de la infancia.",
+        "España afronta discrepancias internas y recursos judiciales entre el Gobierno central y las comunidades autónomas que a veces rechazan la acogida y distribución de los menores.",
+        "El derecho internacional impone requisitos rigurosos para el retorno de menores con el fin de garantizar su seguridad y bienestar, a diferencia de los trámites aplicados a los adultos."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "31 de diciembre: fecha límite establecida por el Gobierno español para la vigencia del decreto de situación de interés para la seguridad nacional en Ceuta."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Aggiornamenti sulla questione minori e migranti a Ceuta: confronti e procedure tra Marocco e Spagna",
+     "summary": "I governi spagnolo e marocchino continuano a gestire la questione migratoria a Ceuta, tra discussioni legali sul rimpatrio dei minori non accompagnati, la verifica dell'identità e la tutela dei loro diritti. Secondo la stampa, c'è la disponibilità di entrambe le parti a valutare i dossier, ma l'iter resta frenato da complessità burocratiche e giudiziarie.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto dichiarato da membri del governo spagnolo, è in corso un dialogo aperto con il Marocco sui minori stranieri non accompagnati (MENA) giunti a Ceuta. La ministra spagnola dell'Infanzia ha riferito che il Marocco è pronto a esaminare i fascicoli dei minori e ad accoglierli caso per caso, mentre le fonti di stampa riportano dati discordanti sul numero di effettivi rimpatri.",
+        "Contemporaneamente, il ministero spagnolo della Politica Territoriale ha reso noto che la crisi degli arrivi a Ceuta è vicina alla conclusione, dopo l'allontanamento di oltre 20.000 migranti maggiorenni. Il dossier dei minori rimane invece giuridicamente intricato: non è consentito alcun rimpatrio senza il pieno rispetto delle convenzioni internazionali e del superiore interesse del minore."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I minori non accompagnati marocchini presenti a Ceuta o trasferiti in altre comunità autonome della Spagna.",
+        "I migranti irregolari giunti a Ceuta nel corso delle recenti ondate straordinarie.",
+        "Le famiglie in attesa delle procedure di ricongiungimento familiare o del rientro dei propri figli."
+       ]
+      },
+      {
+       "heading": "Qual è il quadro amministrativo e legale?",
+       "paragraphs": [],
+       "bullets": [
+        "Il Marocco ha ribadito la propria disponibilità a riaccogliere i minori, pretendendo però il rispetto delle vie legali, l'identificazione certa e la salvaguardia dei diritti dell'infanzia.",
+        "La Spagna si trova a gestire dissidi interni e vertenze giudiziarie tra il governo centrale e le comunità autonome che a volte rifiutano l'accoglienza e la ridistribuzione dei minori.",
+        "Secondo le norme internazionali, il rimpatrio di un minore presuppone requisiti stringenti a tutela della sua incolumità e del suo benessere, differenti dalle regole previste per gli adulti."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "31 dicembre: termine fissato dal governo spagnolo per la conclusione degli effetti del decreto sullo stato di interesse per la sicurezza nazionale a Ceuta."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Nieuwste stand van zaken rond minderjarigen en migranten in Ceuta: overleg en procedures tussen Marokko en Spanje",
+     "summary": "De Spaanse en Marokkaanse regering blijven samenwerken rond het migratievraagstuk in Ceuta, te midden van juridisch overleg over de terugkeer van niet-begeleide minderjarigen, identiteitscontroles en de bescherming van kinderrechten. Volgens mediaberichten willen beide landen de dossiers bekijken, maar stuiten de procedures nog op administratieve en juridische hobbels.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens verklaringen van Spaanse overheidsfunctionarissen vindt er doorlopend overleg plaats met Marokko over niet-begeleide minderjarige vreemdelingen (MENA) die in Ceuta zijn aangekomen. De Spaanse minister van Jeugd en Kinderen gaf aan dat Marokko bereid is de dossiers van deze kinderen per individueel geval te beoordelen en hen op te vangen. Wel spreken mediaberichten elkaar tegen over hoeveel minderjarigen er daadwerkelijk al zijn teruggekeerd.",
+        "Tegelijkertijd meldde het Spaanse ministerie van Territoriaal Beleid dat de crisis rond de instroom in Ceuta ten einde loopt na de terugkeer van meer dan 20.000 volwassen migranten. Het dossier van minderjarigen blijft echter juridisch ingewikkeld: zij mogen niet worden uitgezet zonder naleving van internationale procedures en het belang van het kind."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Niet-begeleide Marokkaanse minderjarigen die in Ceuta verblijven of naar andere Spaanse regio's zijn overgebracht.",
+        "Ongedocumenteerde migranten die Ceuta via de recente buitengewone instroom hebben bereikt.",
+        "Gezinnen die wachten op procedures voor gezinshereniging of de terugkeer van hun kinderen."
+       ]
+      },
+      {
+       "heading": "Wat is het administratieve en juridische standpunt?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokko heeft herhaald bereid te zijn de minderjarigen op te nemen, maar eist strikte naleving van wettelijke regels, accurate identificatie en bescherming van kinderrechten.",
+        "Spanje heeft te maken met interne spanningen en rechtszaken tussen de centrale overheid en regionale besturen die soms weigeren mee te werken aan de opvang en verdeling van minderjarigen.",
+        "Onder het internationaal recht gelden voor de terugkeer van minderjarigen zeer strenge eisen gericht op hun veiligheid en welzijn, anders dan bij procedures voor volwassenen."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "31 december: datum die door de Spaanse regering is vastgesteld voor de beëindiging van het decreet over de nationale veiligheidsstatus in Ceuta."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Aktuelle Entwicklungen zu Minderjährigen und Migranten in Ceuta: Beratungen und Verfahren zwischen Marokko und Spanien",
+     "summary": "Die Regierungen Spaniens und Marokkos verhandeln weiterhin über die Migrationslage in Ceuta. Im Mittelpunkt stehen rechtliche Fragen zur Rückführung unbegleiteter Minderjähriger, Identitätsfeststellungen und der Schutz von Kinderrechten. Medienberichten zufolge sind beide Seiten bereit, Einzelfälle zu prüfen, doch administrative und juristische Hürden verzögern die Abläufe.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Vertretern der spanischen Regierung zufolge laufen Gespräche mit Marokko bezüglich der unbegleiteten ausländischen Minderjährigen (MENA), die nach Ceuta gelangt sind. Die spanische Jugendministerin erklärte, Marokko sei bereit, die Fälle dieser Kinder zu prüfen und sie fallweise aufzunehmen, während Medienberichte über die Zahl der tatsächlich bereits zurückgekehrten Minderjährigen voneinander abweichen.",
+        "Gleichzeitig teilte das spanische Ministerium für Territorialpolitik mit, dass die Krise der hohen Zuwanderung in Ceuta nach der Rückführung von mehr als 20.000 erwachsenen Migranten weitgehend bewältigt sei. Die Situation der Minderjährigen bleibt jedoch rechtlich heikel: Eine Rückführung ist nur unter Beachtung internationaler Vorgaben und des Kindeswohls zulässig."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Unbegleitete marokkanische Minderjährige, die sich in Ceuta aufhalten oder auf andere autonome Gemeinschaften Spaniens verteilt wurden.",
+        "Migranten ohne geregelten Aufenthaltstitel, die Ceuta im Zuge der jüngsten Ausnahmesituation erreicht haben.",
+        "Familien, die auf Familienzusammenführungen oder die Rückkehr ihrer Kinder warten."
+       ]
+      },
+      {
+       "heading": "Wie ist die administrative und rechtliche Lage?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokko bekräftigte seine Bereitschaft zur Übernahme der Minderjährigen, pocht jedoch auf die strikte Einhaltung aller Rechtsvorschriften, zweifelsfreie Identitätsfeststellungen und den Schutz der Kinderrechte.",
+        "Spanien sieht sich internen Spannungen und Rechtsstreitigkeiten zwischen der Zentralregierung und Regionen gegenüber, die sich teilweise weigern, Minderjährige aufzunehmen und unterzubringen.",
+        "Nach internationalem Recht gelten für die Rückführung von Minderjährigen strenge Schutzvorschriften zum Wohl des Kindes, die sich deutlich von Verfahren bei Erwachsenen unterscheiden."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "31. Dezember: Von der spanischen Regierung festgelegter Stichtag für das Auslaufen des Dekrets über die Lage von nationalem Sicherheitsinteresse in Ceuta."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Updates on Minors and Migrants in Ceuta: Talks and Procedures Between Morocco and Spain",
+     "summary": "The Spanish and Moroccan governments continue to manage the migration file in Ceuta amid legal debates on the repatriation of unaccompanied minors, identity verification, and rights protection. Media reports show both sides are open to assessing cases, but the process continues to encounter administrative and judicial hurdles.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to statements from Spanish government officials, open discussions are taking place with Morocco regarding unaccompanied foreign minors (MENA) who arrived in Ceuta. Spain's Minister for Youth and Children stated that Morocco is willing to examine the cases of these children and receive them on a case-by-case basis, while media reports show conflicting figures on how many minors have actually returned.",
+        "Meanwhile, Spain's Ministry of Territorial Policy announced that the influx crisis in Ceuta is nearing its conclusion after the return of more than 20,000 adult migrants. However, the minors' file remains legally complex and no deportations can take place without adhering to international procedures and prioritizing the best interests of the child."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Unaccompanied Moroccan minors currently in Ceuta or relocated across other autonomous communities in Spain.",
+        "Irregular migrants who reached Ceuta during the recent exceptional surge.",
+        "Families awaiting family reunification proceedings or the return of their children."
+       ]
+      },
+      {
+       "heading": "What is the legal and administrative stance?",
+       "paragraphs": [],
+       "bullets": [
+        "Morocco confirmed its readiness to receive the minors, while emphasizing the absolute need to respect legal procedures, accurately verify identities, and safeguard children's rights.",
+        "Spain faces internal domestic friction and legal challenges between the central government and regional authorities that sometimes decline to take in and accommodate these minors.",
+        "Under international law, repatriating minors entails rigorous requirements to ensure their safety and welfare, unlike standard return procedures applied to adults."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 31: The date set by the Spanish government for the expiration of the decree establishing a situation of national security interest in Ceuta."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "borders",
+   "countries": [
+    "ES",
+    "MA"
+   ],
+   "status": "media_only",
+   "priority": 2,
+   "date": "2026-12-21T21:15:26.357Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "c049ebbf90af",
    "title": "كندا: مقاطعة ألبرتا توجه دعوات جديدة لـ 678 عاملاً للحصول على الإقامة الدائمة",
