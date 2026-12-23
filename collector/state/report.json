@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23T19:01:49.890Z",
+ "date": "2026-12-23T20:11:55.005Z",
  "sources": {
   "boe": {
    "total": 11,
@@ -31,11 +31,11 @@
   },
   "eu-home": {
    "total": 30,
-   "kept": 1
+   "kept": 0
   },
   "ec-press": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "ec-news": {
    "total": 30,
@@ -55,7 +55,7 @@
   },
   "eu-rights-agency": {
    "total": 10,
-   "kept": 7
+   "kept": 0
   },
   "infomigrants-ar": {
    "error": "HTTP 403"
@@ -77,15 +77,15 @@
   },
   "lemonde-societe": {
    "total": 20,
-   "kept": 2
+   "kept": 0
   },
   "eldiario-sociedad": {
    "total": 20,
-   "kept": 3
+   "kept": 0
   },
   "lemonde-immigration": {
    "total": 20,
-   "kept": 1
+   "kept": 0
   },
   "france24-immigration": {
    "total": 24,
@@ -105,27 +105,27 @@
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 3
+   "kept": 0
   },
   "ansa": {
-   "total": 102,
-   "kept": 1
+   "total": 103,
+   "kept": 0
   },
   "rtbf": {
    "total": 20,
-   "kept": 2
+   "kept": 0
   },
   "7sur7": {
    "total": 30,
-   "kept": 3
+   "kept": 0
   },
   "lalibre": {
    "total": 100,
-   "kept": 1
+   "kept": 0
   },
   "vrt": {
    "total": 50,
-   "kept": 3
+   "kept": 0
   },
   "nos": {
    "total": 20,
@@ -136,11 +136,12 @@
    "kept": 0
   },
   "cicnews": {
-   "error": "The operation was aborted due to timeout"
+   "total": 10,
+   "kept": 3
   },
   "dw-ar": {
-   "total": 47,
-   "kept": 1
+   "total": 46,
+   "kept": 0
   },
   "france24-ar": {
    "total": 24,
@@ -148,7 +149,7 @@
   },
   "hespress-mre": {
    "total": 12,
-   "kept": 2
+   "kept": 0
   },
   "hespress": {
    "total": 12,
@@ -164,14 +165,16 @@
   },
   "hespress-fr": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "al3omk": {
    "total": 20,
-   "kept": 2
+   "kept": 0
   }
  },
- "candidates": 34,
- "published": [],
+ "candidates": 3,
+ "published": [
+  "801b67d56370"
+ ],
  "errors": []
 }
