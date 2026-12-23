@@ -3,14 +3,15 @@ import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import { Image } from 'expo-image';
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
-import { CATEGORIES, catColors } from '../lib/constants';
+import { catColors } from '../lib/constants';
+import { useNews } from '../lib/news';
 import { useAppTheme } from '../lib/theme';
 
 export default function Cover({ item, style, iconSize = 48, radius = 12 }) {
   const { dark } = useAppTheme();
   const [failed, setFailed] = useState(false);
-  const cat = CATEGORIES[item.category] || CATEGORIES.other;
-  const col = catColors(item.category, dark);
+  const cat = useNews().getCategory(item.category);
+  const col = catColors(cat, dark);
 
   if (item.image && !failed) {
     return (

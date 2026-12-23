@@ -15,6 +15,21 @@
     { "id": "federal-register", "type": "official", "country": "US", "lang": "en", "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=u-s-citizenship-and-immigration-services", "topical": true },
     { "id": "eu-home", "type": "official", "country": "EU", "lang": "en", "url": "https://home-affairs.ec.europa.eu/node/2/rss_en", "topical": false },
 
+    { "id": "ec-press", "type": "official", "country": "EU", "lang": "en", "keywordSet": "eu", "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en", "topical": false },
+    { "id": "ec-news", "type": "official", "country": "EU", "lang": "en", "keywordSet": "eu", "url": "https://commission.europa.eu/node/2/rss_en", "topical": false },
+    { "id": "europarl", "type": "official", "country": "EU", "lang": "en", "keywordSet": "eu", "url": "https://www.europarl.europa.eu/rss/doc/press-releases/en.xml", "topical": false },
+    { "id": "eurlex", "type": "official", "country": "EU", "lang": "en", "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=162", "topical": false },
+    { "id": "eu-court", "type": "official", "country": "EU", "lang": "en", "keywordSet": "eu", "url": "https://curia.europa.eu/site/rss.jsp?lang=en&secondLang=fr", "topical": false },
+    { "id": "eu-rights-agency", "type": "official", "country": "EU", "lang": "en", "keywordSet": "eu", "url": "https://fra.europa.eu/en/rss.xml", "topical": false },
+
+    { "id": "infomigrants-ar", "type": "media", "country": "EU", "lang": "ar", "url": "https://www.infomigrants.net/ar/rss/all.xml", "topical": true },
+    { "id": "infomigrants-fr", "type": "media", "country": "EU", "lang": "fr", "url": "https://www.infomigrants.net/fr/rss/all.xml", "topical": true },
+    { "id": "enar", "type": "media", "country": "EU", "lang": "en", "url": "https://www.enar-eu.org/feed/", "topical": true },
+    { "id": "picum", "type": "media", "country": "EU", "lang": "en", "url": "https://picum.org/feed/", "topical": true },
+    { "id": "ecre", "type": "media", "country": "EU", "lang": "en", "url": "https://ecre.org/feed/", "topical": true },
+    { "id": "lemonde-societe", "type": "media", "country": "FR", "lang": "fr", "keywordSet": "fr-social", "url": "https://www.lemonde.fr/societe/rss_full.xml", "topical": false },
+    { "id": "eldiario-sociedad", "type": "media", "country": "ES", "lang": "es", "keywordSet": "es-social", "url": "https://www.eldiario.es/rss/sociedad", "topical": false },
+
     { "id": "lemonde-immigration", "type": "media", "country": "FR", "lang": "fr", "url": "https://www.lemonde.fr/immigration-et-diversite/rss_full.xml", "topical": true },
     { "id": "france24-immigration", "type": "media", "country": "FR", "lang": "fr", "url": "https://www.france24.com/fr/tag/immigration/rss", "topical": true },
     { "id": "eldiario-desalambre", "type": "media", "country": "ES", "lang": "es", "url": "https://www.eldiario.es/rss/desalambre", "topical": true },
@@ -39,6 +54,9 @@
     { "id": "hespress-fr", "type": "media", "country": "MA", "lang": "fr", "keywordSet": "fr-ma", "url": "https://fr.hespress.com/feed", "topical": false },    { "id": "al3omk", "type": "media", "country": "MA", "lang": "ar", "url": "https://al3omk.com/feed", "topical": false }
   ],
   "keywords": {
+    "eu": ["migra", "asylum", "border", "visa", "Schengen", "ETIAS", "residence", "citizen", "worker", "work", "employment", "wage", "social security", "pension", "consumer", "passenger", "travel", "flight", "driving", "bank", "payment", "privacy", "data protection", "minors", "children", "housing", "discriminat", "racis", "equality", "fundamental rights", "health", "education", "family", "judgment"],
+    "fr-social": ["racis", "discriminat", "islam", "immigr", "étranger", "logement", "loyer", "école", "violences conjugales", "violences faites aux femmes", "santé mentale", "précarité", "pauvreté", "allocation", "quartiers", "travailleurs"],
+    "es-social": ["racis", "discrimina", "islam", "inmigra", "migrante", "extranjer", "vivienda", "alquiler", "escuela", "violencia machista", "violencia de género", "salud mental", "pobreza", "ayudas", "temporeros"],
     "ar": ["هجرة", "الهجرة", "مهاجر", "المهاجرين", "إقامة", "الإقامة", "تأشيرة", "التأشيرة", "الجنسية", "تسوية", "ترحيل", "الترحيل", "لجوء", "اللجوء", "لم الشمل", "لمّ الشمل", "الجالية", "مغاربة العالم", "مغاربة الخارج", "المقيمين بالخارج", "قنصلي", "القنصلية", "عملية مرحبا", "شنغن", "الحدود"],
     "fr": ["immigr", "étranger", "titre de séjour", "carte de séjour", "naturalisation", "nationalité française", "régularisation", "expulsion", "OQTF", "asile", "regroupement familial", "visa", "sans-papiers", "préfecture", "migrant", "Maroc", "marocain", "Schengen", "frontière"],
     "fr-ma": ["immigr", "émigr", "étranger", "titre de séjour", "carte de séjour", "naturalisation", "régularisation", "expulsion", "asile", "regroupement familial", "visa", "sans-papiers", "migrant", "MRE", "Marocains du monde", "Marocains résidant à l'étranger", "diaspora", "consulat", "consulaire", "Marhaba", "Schengen", "frontière"],

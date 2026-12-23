@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 import { FlatList, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { CompactCard } from '../../components/NewsCard';
 import { AppBar, Divider, EmptyState, SectionTitle, Txt } from '../../components/ui';
-import { CATEGORIES, COUNTRIES, catColors } from '../../lib/constants';
+import { COUNTRIES, catColors } from '../../lib/constants';
 import { row, rtlText } from '../../lib/dir';
 import { useNews } from '../../lib/news';
 import { fonts, useAppTheme } from '../../lib/theme';
@@ -13,7 +13,7 @@ const norm = (s) => s.toLowerCase().replace(/[ً-ْـ]/g, '').replace(/[أإآ]/
 
 export default function Explore() {
   const { c, dark } = useAppTheme();
-  const { items } = useNews();
+  const { items, categories } = useNews();
   const [q, setQ] = useState('');
 
   const results = useMemo(() => {
@@ -60,8 +60,9 @@ export default function Explore() {
         <ScrollView contentContainerStyle={{ paddingBottom: 24 }}>
           <SectionTitle>المواضيع</SectionTitle>
           <View style={styles.grid}>
-            {Object.entries(CATEGORIES).map(([key, cat]) => {
-              const col = catColors(key, dark);
+            {categories.map((cat) => {
+              const { key } = cat;
+              const col = catColors(cat, dark);
               const n = count((it) => it.category === key);
               return (
                 <Pressable

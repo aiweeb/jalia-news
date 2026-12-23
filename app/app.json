@@ -18,7 +18,9 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "blockedPermissions": ["android.permission.ACCESS_FINE_LOCATION"]
+      "blockedPermissions": [
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -29,9 +31,26 @@
       "expo-background-task",
       "expo-font",
       "expo-image",
-      ["expo-localization", { "supportsRTL": true, "forcesRTL": true }],
-      ["expo-notifications", { "color": "#0B57D0" }],
-      ["expo-location", { "locationWhenInUsePermission": "كنستعملو الموقع التقريبي غير باش نحسبو وقت غروب الشمس للوضع الليلي." }]
+      [
+        "expo-localization",
+        {
+          "supportsRTL": true,
+          "forcesRTL": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0B57D0"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "كنستعملو الموقع التقريبي غير باش نحسبو وقت غروب الشمس للوضع الليلي."
+        }
+      ],
+      "expo-status-bar"
     ]
   }
 }

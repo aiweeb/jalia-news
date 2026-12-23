@@ -7,7 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { WebView } from 'react-native-webview';
 import Cover from '../../components/Cover';
 import { EmptyState, IconButton, Txt } from '../../components/ui';
-import { CATEGORIES, COUNTRIES, FONT_STEPS, LANGS, STATUS, catColors } from '../../lib/constants';
+import { COUNTRIES, FONT_STEPS, LANGS, STATUS, catColors } from '../../lib/constants';
 import { row } from '../../lib/dir';
 import { readingMinutes, useNews } from '../../lib/news';
 import { useSettings } from '../../lib/settings';
@@ -46,7 +46,7 @@ export default function ArticleScreen() {
   const { id } = useLocalSearchParams();
   const { c, dark } = useAppTheme();
   const insets = useSafeAreaInsets();
-  const { getById, saved, toggleSaved } = useNews();
+  const { getById, getCategory, saved, toggleSaved } = useNews();
   const { settings, update } = useSettings();
   const item = getById(String(id));
   const [lang, setLang] = useState(null);       // null = العربية
@@ -68,8 +68,8 @@ export default function ArticleScreen() {
   const content = tr || item;
   const ltr = Boolean(tr);
   const available = Object.keys(item.translations || {}).filter((l) => LANGS[l]);
-  const cat = CATEGORIES[item.category] || CATEGORIES.other;
-  const col = catColors(item.category, dark);
+  const cat = getCategory(item.category);
+  const col = catColors(cat, dark);
   const status = STATUS[item.status];
   const isSaved = Boolean(saved[item.id]);
   const date = new Date(item.date).toLocaleDateString('ar-MA', { day: 'numeric', month: 'long', year: 'numeric' });

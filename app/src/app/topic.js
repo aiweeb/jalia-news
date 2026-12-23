@@ -2,16 +2,16 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { FlatList, View } from 'react-native';
 import { CompactCard, HeroCard } from '../components/NewsCard';
 import { AppBar, Divider, EmptyState } from '../components/ui';
-import { CATEGORIES, COUNTRIES } from '../lib/constants';
+import { COUNTRIES } from '../lib/constants';
 import { useNews } from '../lib/news';
 import { useAppTheme } from '../lib/theme';
 
 export default function Topic() {
   const { c } = useAppTheme();
-  const { items } = useNews();
+  const { items, getCategory } = useNews();
   const { category, country } = useLocalSearchParams();
   const list = items.filter((it) => (category ? it.category === category : it.countries.includes(country)));
-  const title = category ? CATEGORIES[category]?.name : `${COUNTRIES[country]?.flag} ${COUNTRIES[country]?.name}`;
+  const title = category ? getCategory(category).name : `${COUNTRIES[country]?.flag} ${COUNTRIES[country]?.name}`;
 
   return (
     <View style={{ flex: 1, backgroundColor: c.bg }}>

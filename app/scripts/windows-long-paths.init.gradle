@@ -1,0 +1,11 @@
+// Windows: node_modules paths are longer than the 260 characters old ninja versions accept.
+// Use a CMake whose ninja supports long paths, and keep temporary C++ files in a short folder (~/.jnx).
+allprojects { p ->
+  ['com.android.application', 'com.android.library'].each { id ->
+    p.plugins.withId(id) {
+      def cmake = p.extensions.getByName('android').externalNativeBuild.cmake
+      cmake.version = '4.1.2'
+      cmake.buildStagingDirectory = new File(System.getProperty('user.home'), ".jnx/${Integer.toHexString(p.path.hashCode())}")
+    }
+  }
+}

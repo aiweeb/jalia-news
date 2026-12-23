@@ -1,0 +1,40 @@
+# ملي كتبدل شي حاجة من لوحة التحكم: كيعاود يصاوب news.json، وكيترجم المقالات اللي كتبتي بيدك
+name: نشر التعديلات
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'config/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Publish
+        run: bash collector/publish.sh "نشر التعديلات" true
+
+      - name: Translate
+        id: translate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.FORM_GEMINI_MODELS || 'gemini-3.5-flash,gemini-3.8-flash,gemini-3.5-flash-lite' }}
+        run: node collector/translate.mjs prepare "$RUNNER_TEMP/out"
+
+      - name: Publish translations
+        if: steps.translate.outputs.count != '0'
+        run: bash collector/publish.sh "ترجمة" node collector/translate.mjs apply "$RUNNER_TEMP/out"

@@ -1,0 +1,67 @@
+name: كتابة مقال
+run-name: ${{ inputs.rid && format('كتابة مقال {0}', inputs.rid) || 'مقال من الاستمارة' }}
+
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+  workflow_dispatch:   # من لوحة التحكم
+    inputs:
+      rid:
+        description: رقم الطلب
+        required: true
+      request:
+        description: الطلب (JSON)
+        required: true
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  article:
+    # المستودع عمومي: غير مول المستودع اللي يقدر ينشر ولا يمسح
+    if: >-
+      github.actor == github.repository_owner && (github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.user.login == github.repository_owner && !github.event.issue.pull_request))
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency:
+      group: article-${{ inputs.rid || github.event.issue.number }}
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        working-directory: collector
+        run: npm ci
+
+      - name: Write
+        id: write
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_ROUNDS: '4'
+          GEMINI_MODELS: ${{ vars.FORM_GEMINI_MODELS || 'gemini-3.5-flash,gemini-3.8-flash,gemini-3.5-flash-lite' }}
+        run: node collector/manual.mjs prepare "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/out"
+
+      - name: Publish
+        if: steps.write.outputs.publish == 'true'
+        run: bash collector/publish.sh "مقال جديد" node collector/manual.mjs apply "$RUNNER_TEMP/out"
+
+      - name: Reply
+        if: steps.write.outputs.reply == 'true'
+        run: |
+          gh issue comment "$ISSUE" -R "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/out/reply.md"
+          gh issue close "$ISSUE" -R "$GITHUB_REPOSITORY"
+
+      - name: Reply on failure
+        if: failure() && github.event_name != 'workflow_dispatch'
+        run: gh issue comment "$ISSUE" -R "$GITHUB_REPOSITORY" --body "❌ وقع مشكل تقني (غالبا الذكاء الاصطناعي عامر). عاود من بعد شوية باستمارة جديدة."

@@ -1,8 +1,10 @@
+import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, createElement, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { NEWS_URL } from './config';
+import { DEFAULT_CATEGORIES } from './constants';
 
-const CACHE_KEY = 'news-cache-v1';
+const CACHE_KEY = 'news-cache-v2';
 const SAVED_KEY = 'saved-v1';
 
 const Ctx = createContext(null);
@@ -19,11 +21,30 @@ export async function fetchNews() {
     if (!res.ok) throw new Error(String(res.status));
     data = await res.json();
   }
-  return (data.items || []).filter((it) => Array.isArray(it.sections));
+  return {
+    items: (data.items || []).filter((it) => Array.isArray(it.sections)),
+    categories: readCategories(data.categories),
+    announcements: (data.announcements || []).filter((a) => a?.id && a.title),
+  };
 }
+
+// أي حاجة ناقصة ولا أيقونة ماكايناش فهاد النسخة ديال التطبيق ماخاصهاش توقفو
+function readCategories(list) {
+  const valid = (list || []).filter((c) => c?.key && c.name).map((c) => ({
+    key: c.key,
+    name: c.name,
+    icon: c.icon in MaterialIcons.glyphMap ? c.icon : 'article',
+    hue: c.hue?.length === 4 ? c.hue : DEFAULT_CATEGORIES.other.hue,
+  }));
+  return valid.length ? valid : null;
+}
+
+const DEFAULT_LIST = Object.entries(DEFAULT_CATEGORIES).map(([key, c]) => ({ key, ...c }));
 
 export function NewsProvider({ children }) {
   const [items, setItems] = useState([]);
+  const [announcements, setAnnouncements] = useState([]);
+  const [categories, setCategories] = useState(DEFAULT_LIST);
   const [saved, setSaved] = useState({}); // id -> المقال كامل (باش يبقى حتى إلا تحيد من الخادم)
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
@@ -33,7 +54,9 @@ export function NewsProvider({ children }) {
     if (isRefresh) setRefreshing(true);
     try {
       const fresh = await fetchNews();
-      setItems(fresh);
+      setItems(fresh.items);
+      setAnnouncements(fresh.announcements);
+      if (fresh.categories) setCategories(fresh.categories);
       setError(null);
       AsyncStorage.setItem(CACHE_KEY, JSON.stringify(fresh)).catch(() => {});
     } catch {
@@ -49,7 +72,12 @@ export function NewsProvider({ children }) {
       // كنبينو الأخبار المحفوظة فالذاكرة دغيا، ومن بعد كنجيبو الجديد
       try {
         const [cache, sv] = await Promise.all([AsyncStorage.getItem(CACHE_KEY), AsyncStorage.getItem(SAVED_KEY)]);
-        if (cache) { setItems(JSON.parse(cache)); setLoading(false); }
+        if (cache) {
+          const old = JSON.parse(cache);
+          setItems(old.items);
+          if (old.categories) setCategories(old.categories);
+          setLoading(false);
+        }
         if (sv) setSaved(JSON.parse(sv));
       } catch { /* */ }
       load(false);
@@ -74,12 +102,13 @@ export function NewsProvider({ children }) {
   }, [load]);
 
   const value = useMemo(() => ({
-    items, saved, loading, refreshing, error,
+    items, announcements, categories, saved, loading, refreshing, error,
+    getCategory: (key) => categories.find((c) => c.key === key) || categories.find((c) => c.key === 'other') || categories[0],
     refresh: () => load(true),
     toggleSaved,
     clearCache,
     getById: (id) => items.find((it) => it.id === id) || saved[id] || null,
-  }), [items, saved, loading, refreshing, error, load, toggleSaved, clearCache]);
+  }), [items, announcements, categories, saved, loading, refreshing, error, load, toggleSaved, clearCache]);
 
   return createElement(Ctx.Provider, { value }, children);
 }

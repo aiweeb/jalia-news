@@ -1,7 +1,7 @@
 // بطاقات الأخبار بستايل Google News: بطاقة كبيرة لأول خبر، وسطور صغيرة للباقي
 import { router } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
-import { CATEGORIES, COUNTRIES, STATUS, catColors } from '../lib/constants';
+import { COUNTRIES, STATUS, catColors } from '../lib/constants';
 import { row } from '../lib/dir';
 import { timeAgo, useNews } from '../lib/news';
 import { useAppTheme } from '../lib/theme';
@@ -25,8 +25,8 @@ function Meta({ item }) {
 
 function CategoryLabel({ item }) {
   const { dark } = useAppTheme();
-  const cat = CATEGORIES[item.category] || CATEGORIES.other;
-  return <Txt size={12} weight="bold" lh={1.3} color={dark ? catColors(item.category, true).fg : catColors(item.category, false).fg}>{cat.name}</Txt>;
+  const cat = useNews().getCategory(item.category);
+  return <Txt size={12} weight="bold" lh={1.3} color={catColors(cat, dark).fg}>{cat.name}</Txt>;
 }
 
 function SaveButton({ item }) {

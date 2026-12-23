@@ -1,5 +1,6 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import { Tabs } from 'expo-router';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { fonts, useAppTheme } from '../../lib/theme';
 
 const tab = (title, icon, iconActive) => ({
@@ -9,6 +10,7 @@ const tab = (title, icon, iconActive) => ({
 
 export default function TabLayout() {
   const { c } = useAppTheme();
+  const insets = useSafeAreaInsets();
   return (
     <Tabs
       screenOptions={{
@@ -16,7 +18,7 @@ export default function TabLayout() {
         tabBarActiveTintColor: c.onPrimaryContainer,
         tabBarInactiveTintColor: c.muted,
         tabBarActiveBackgroundColor: 'transparent',
-        tabBarStyle: { backgroundColor: c.surface, borderTopWidth: 0, elevation: 0, height: 72, paddingTop: 8 },
+        tabBarStyle: { backgroundColor: c.surface, borderTopWidth: 0, elevation: 0, height: 72 + insets.bottom, paddingTop: 8 },
         tabBarLabelStyle: { fontFamily: fonts.medium, fontSize: 12 },
         sceneStyle: { backgroundColor: c.bg },
       }}

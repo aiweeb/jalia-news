@@ -1,0 +1,16 @@
+{
+ "autoEnabled": true,
+ "everyHours": 3,
+ "maxArticles": 4,
+ "maxOutsideEurope": 1,
+ "imagesFromMedia": true,
+ "keepDays": 45,
+ "translate": [
+  "fr",
+  "es",
+  "it",
+  "nl",
+  "de",
+  "en"
+ ]
+}

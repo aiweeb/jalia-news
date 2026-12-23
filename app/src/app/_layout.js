@@ -12,24 +12,22 @@ import { notificationsSupported } from '../lib/notify'; // كيعرّف مهمة
 import { SettingsProvider, useSettings } from '../lib/settings';
 import { useAppTheme } from '../lib/theme';
 
-// ملي المستخدم كيضغط على إشعار، كنحلو الخبر
-function useNotificationRouting() {
+// ملي المستخدم كيضغط على إشعار، كنحلو الخبر.
+// كيترسم من بعد Stack، حيت طلب الصفحة قبل ما تكون الصفحات واجدة يقدر يضيع.
+function NotificationRouter() {
+  const response = Notifications.useLastNotificationResponse();
+  const id = response?.notification?.request?.content?.data?.id;
   useEffect(() => {
-    if (!notificationsSupported) return undefined;
-    const go = (response) => {
-      const id = response?.notification?.request?.content?.data?.id;
-      if (id) router.push({ pathname: '/article/[id]', params: { id: String(id) } });
-    };
-    Notifications.getLastNotificationResponseAsync().then(go).catch(() => {});
-    const sub = Notifications.addNotificationResponseReceivedListener(go);
-    return () => sub.remove();
-  }, []);
+    if (!id) return;
+    Notifications.clearLastNotificationResponse(); // باش مايتعاودش يتحل نفس الخبر
+    router.push({ pathname: '/article/[id]', params: { id: String(id) } });
+  }, [id]);
+  return null;
 }
 
 function Shell({ fontsReady }) {
   const { ready } = useSettings();
   const { c, dark } = useAppTheme();
-  useNotificationRouting();
 
   if (!fontsReady || !ready) return <View style={{ flex: 1, backgroundColor: c.bg }} />;
   return (
@@ -40,6 +38,7 @@ function Shell({ fontsReady }) {
         <Stack.Screen name="article/[id]" />
         <Stack.Screen name="topic" />
       </Stack>
+      {notificationsSupported && <NotificationRouter />}
     </View>
   );
 }

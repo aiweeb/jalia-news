@@ -8,19 +8,22 @@ import { fileURLToPath } from 'node:url';
 import { fetchSource, makeMatcher, hash } from './lib/sources.mjs';
 import { extractArticle } from './lib/extract.mjs';
 import { aiEnabled, generateJSON } from './lib/ai.mjs';
-import { TRIAGE_SYSTEM, WRITE_SYSTEM, COUNTRIES, CATEGORIES, LANG_NAMES, translateSystem } from './lib/prompts.mjs';
+import { pickStories } from './lib/pick.mjs';
+import { FOCUS, TRIAGE_SYSTEM } from './lib/prompts.mjs';
+import { settings } from './lib/config.mjs';
+import { writeArticle } from './lib/write.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const NEWS_FILE = path.join(here, '..', 'docs', 'news.json');
 const STATE_FILE = path.join(here, 'state', 'seen.json');
 const REFS_FILE = path.join(here, 'state', 'refs.json');
+const REPORT_FILE = path.join(here, 'state', 'report.json'); // كتقراه لوحة التحكم
 
 const MAX_AGE_HOURS = Number(process.env.MAX_AGE_HOURS || 96);    // العناوين الأقدم من هادشي كنتجاهلوها
 const MAX_TRIAGE = Number(process.env.MAX_TRIAGE || 120);         // شحال من عنوان كنعطيو للذكاء الاصطناعي فكل دورة
-const MAX_ARTICLES = Number(process.env.MAX_ARTICLES || 4);       // شحال من مقال كنكتبو فكل دورة
-const TRANSLATE_LANGS = (process.env.TRANSLATE_LANGS ?? 'fr,es,it,nl,de,en').split(',').map((s) => s.trim()).filter((l) => LANG_NAMES[l]);
-const IMAGES_FROM_MEDIA = process.env.IMAGES_FROM_MEDIA !== 'false'; // false = صور المصادر الرسمية فقط
-const KEEP_DAYS = 45;
+const MAX_ARTICLES = Number(process.env.MAX_ARTICLES || settings.maxArticles);       // شحال من مقال كنكتبو فكل دورة
+const IMAGES_FROM_MEDIA = settings.imagesFromMedia; // false = صور المصادر الرسمية فقط
+const KEEP_DAYS = settings.keepDays;
 const MAX_PUBLISHED = 200;
 
 const readJson = async (file, fallback) => {
@@ -30,13 +33,22 @@ const writeJson = async (file, data) => {
   await mkdir(path.dirname(file), { recursive: true });
   await writeFile(file, JSON.stringify(data, null, 1));
 };
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const cleanSections = (sections = []) => sections
-  .filter((s) => s && (s.paragraphs?.length || s.bullets?.length))
-  .map((s) => ({ heading: String(s.heading || ''), paragraphs: (s.paragraphs || []).map(String), bullets: (s.bullets || []).map(String) }));
 
 const config = JSON.parse(await readFile(path.join(here, 'sources.json'), 'utf8'));
 const matchers = Object.fromEntries(Object.entries(config.keywords).map(([lang, words]) => [lang, makeMatcher(words)]));
+const sources = config.sources.filter((s) => !s.off);
+
+// الدورة الأوتوماتيكية كتحترم الإعدادات ديال لوحة التحكم. الزر اليدوي كيخدم ديما.
+if (process.env.GITHUB_EVENT_NAME === 'schedule') {
+  const last = Date.parse((await readJson(REPORT_FILE, {})).date) || 0;
+  const hours = (Date.now() - last) / 3600000;
+  if (!settings.autoEnabled || hours < settings.everyHours - 0.5) {
+    console.log(settings.autoEnabled ? `آخر دورة كانت قبل ${hours.toFixed(1)} ساعة، نتسناو` : 'البحث الأوتوماتيكي واقف');
+    process.exit(0);
+  }
+}
+
+const report = { date: new Date().toISOString(), sources: {}, candidates: 0, published: [], errors: [] };
 const seen = await readJson(STATE_FILE, {});
 const refs = await readJson(REFS_FILE, {});
 const news = await readJson(NEWS_FILE, { items: [] });
@@ -44,12 +56,13 @@ const published = (news.items || []).filter((it) => it.sections); // كنحيد�
 
 // ---------- 1) الجمع ----------
 const now = Date.now();
-const results = await Promise.allSettled(config.sources.map(fetchSource));
+const results = await Promise.allSettled(sources.map(fetchSource));
 let candidates = [];
 results.forEach((r, i) => {
-  const src = config.sources[i];
+  const src = sources[i];
   if (r.status !== 'fulfilled') {
     console.warn(`✗ ${src.id}: ${r.reason?.message}`);
+    report.sources[src.id] = { error: String(r.reason?.message || 'error').slice(0, 120) };
     return;
   }
   const match = matchers[src.keywordSet || src.lang] || (() => true);
@@ -59,6 +72,7 @@ results.forEach((r, i) => {
     return src.topical || match(`${it.title} ${it.snippet}`);
   });
   console.log(`✓ ${src.id}: ${r.value.length} عنوان، ${kept.length} مرشح`);
+  report.sources[src.id] = { total: r.value.length, kept: kept.length };
   candidates.push(...kept);
 });
 
@@ -66,6 +80,7 @@ const byKey = new Map(candidates.map((c) => [c.key, c]));
 candidates = [...byKey.values()]
   .sort((a, b) => (b.date || '9').localeCompare(a.date || '9'))
   .slice(0, MAX_TRIAGE);
+report.candidates = candidates.length;
 console.log(`\nالمرشحين الجداد: ${candidates.length}`);
 
 if (!aiEnabled()) {
@@ -76,6 +91,7 @@ if (!aiEnabled()) {
 
 // ---------- 2) الاختيار ----------
 const newArticles = [];
+const retry = new Set(); // أخبار ماتكتبوش حيت الذكاء الاصطناعي كان عامر: كنعاودوهم فالدورة الجاية
 if (candidates.length) {
   const list = candidates.map((c) => ({
     id: c.key, type: c.type, country: c.country, lang: c.lang, date: c.date?.slice(0, 10) || null,
@@ -87,11 +103,9 @@ if (candidates.length) {
     prompt: `منشور سابقا:\n${JSON.stringify(recent)}\n\nالأخبار الجديدة:\n${JSON.stringify(list)}`,
     temperature: 0.1,
   });
-  const stories = (triage.stories || [])
+  const stories = pickStories((triage.stories || [])
     .map((s) => ({ ...s, items: (s.ids || []).map((id) => byKey.get(id)).filter(Boolean) }))
-    .filter((s) => s.items.length)
-    .sort((a, b) => (b.priority || 0) - (a.priority || 0))
-    .slice(0, MAX_ARTICLES);
+    .filter((s) => s.items.length), MAX_ARTICLES, { focus: FOCUS, maxOutside: settings.maxOutsideEurope });
   console.log(`الذكاء الاصطناعي ختار ${triage.stories?.length || 0} خبر، غادي نكتبو ${stories.length}`);
 
   // ---------- 3) الكتابة ----------
@@ -118,42 +132,18 @@ if (candidates.length) {
       continue;
     }
     try {
-      await sleep(4000);
-      const a = await generateJSON({ system: WRITE_SYSTEM, prompt: JSON.stringify(texts) });
-      if (a.skip || !a.title || !Array.isArray(a.sections) || !a.sections.length) {
-        console.log(`  - الذكاء الاصطناعي رفض: ${items[0].title.slice(0, 70)}`);
+      const a = await writeArticle(texts);
+      if (a.skip) {
+        console.log(`  - الذكاء الاصطناعي رفض (${a.skip}): ${items[0].title.slice(0, 70)}`);
         continue;
       }
       const official = items.find((i) => i.type === 'official');
       const video = items.find((i) => i.videoId);
-      const content = {
-        title: String(a.title).trim(),
-        summary: String(a.summary || '').trim(),
-        sections: cleanSections(a.sections),
-      };
-      let translations = {};
-      if (TRANSLATE_LANGS.length) {
-        try {
-          await sleep(4000);
-          const tr = await generateJSON({ system: translateSystem(TRANSLATE_LANGS), prompt: JSON.stringify(content), temperature: 0.1 });
-          for (const l of TRANSLATE_LANGS) {
-            const t = tr?.[l];
-            if (t?.title && Array.isArray(t.sections)) {
-              translations[l] = { title: String(t.title), summary: String(t.summary || ''), sections: cleanSections(t.sections) };
-            }
-          }
-        } catch (e) {
-          console.warn(`  ! الترجمة فشلات: ${e.message}`);
-        }
-      }
       newArticles.push({
         id,
-        ...content,
+        ...a,
         image,
-        translations,
-        category: CATEGORIES[a.category] ? a.category : 'other',
-        countries: (a.countries || []).filter((c) => COUNTRIES[c]).slice(0, 4),
-        status: ['official', 'media_only', 'proposal'].includes(a.status) ? a.status : (official ? 'official' : 'media_only'),
+        status: a.status || (official ? 'official' : 'media_only'),
         priority: story.priority || 1,
         date: new Date().toISOString(),
         officialUrl: official?.link || null,
@@ -163,12 +153,14 @@ if (candidates.length) {
       console.log(`  ✓ ${a.title}`);
     } catch (e) {
       console.warn(`  ✗ ${e.message}`);
+      report.errors.push(String(e.message).slice(0, 120));
+      if (e.busy) items.forEach((it) => retry.add(it.key));
     }
   }
 }
 
 // ---------- 4) الحفظ ----------
-for (const c of candidates) seen[c.key] = now;
+for (const c of candidates) if (!retry.has(c.key)) seen[c.key] = now;
 const cutoff = now - KEEP_DAYS * 86400000;
 for (const [k, t] of Object.entries(seen)) if (t < cutoff) delete seen[k];
 
@@ -182,5 +174,7 @@ for (const k of Object.keys(refs)) if (!items.some((it) => it.id === k)) delete 
 await writeJson(NEWS_FILE, { updatedAt: new Date().toISOString(), count: items.length, items });
 await writeJson(STATE_FILE, seen);
 await writeJson(REFS_FILE, refs);
+report.published = newArticles.map((a) => a.id);
+await writeJson(REPORT_FILE, report);
 console.log(`\nتنشرو ${newArticles.length} مقال جديد. المجموع: ${items.length}`);
 process.exit(0);

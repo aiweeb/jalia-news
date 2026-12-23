@@ -32,14 +32,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS || 'gemini-3.8-flash,gemini-3.5-flash,gemini-3.5-flash-lite' }}
-          MAX_ARTICLES: ${{ vars.MAX_ARTICLES || '4' }}
-          TRANSLATE_LANGS: ${{ vars.TRANSLATE_LANGS || 'fr,es,it,nl,de,en' }}
-          IMAGES_FROM_MEDIA: ${{ vars.IMAGES_FROM_MEDIA || 'true' }}
         run: node collect.mjs
 
-      - name: Commit
+      - name: Publish
         run: |
-          git config user.name "news-bot"
-          git config user.email "news-bot@users.noreply.github.com"
-          git add docs/news.json collector/state
-          git diff --cached --quiet || (git commit -m "تحديث الأخبار" && git push)
+          mkdir -p "$RUNNER_TEMP/out"
+          cp -r docs/news.json collector/state "$RUNNER_TEMP/out/"
+          rm -f "$RUNNER_TEMP/out/state/requests.json"   # ديال manual.yml، يقدر يكون تبدل فهاد الوقت
+          bash collector/publish.sh "تحديث الأخبار" bash -c 'cp "$RUNNER_TEMP/out/news.json" docs/news.json && cp -r "$RUNNER_TEMP/out/state" collector/'

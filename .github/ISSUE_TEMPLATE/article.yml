@@ -1,0 +1,59 @@
+# خاص العناوين (label) يبقاو متطابقين مع collector/lib/form.mjs
+name: مقال جديد
+description: صيفط رابط ولا أفكارك، والمقال كيتكتب وكيتنشر فالتطبيق بوحدو
+title: "مقال: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        عمر **الرابط** ولا **الأفكار** (ولا بجوج)، ومن بعد ضغط على الزر الأخضر. المقال كيتنشر فالتطبيق من بعد دقائق.
+        هاد الصفحة عمومية: ماتكتبش فيها معلومات شخصية.
+  - type: dropdown
+    id: type
+    attributes:
+      label: القسم
+      options:
+        - قضايا اجتماعية
+        - قوانين أوروبا
+        - خبر (التطبيق كيختار القسم)
+    validations:
+      required: true
+  - type: dropdown
+    id: country
+    attributes:
+      label: البلد
+      options:
+        - أوروبا كاملة
+        - إسبانيا
+        - فرنسا
+        - إيطاليا
+        - بلجيكا
+        - هولندا
+        - ألمانيا
+        - كندا
+        - أمريكا
+        - المغرب
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: الرابط
+      description: رابط الخبر ولا القانون (حتى 3 روابط، كل واحد فسطر). ضروري إلا كان الموضوع قانون.
+      placeholder: https://...
+  - type: textarea
+    id: notes
+    attributes:
+      label: الأفكار ديالك
+      description: بالدارجة عادي. شنو بغيتي تقول؟ شنو النصائح؟ للقضايا الاجتماعية هادشي كافي بلا رابط.
+  - type: textarea
+    id: image
+    attributes:
+      label: التصويرة
+      description: ماشي ضرورية. ضغط هنا وزيد تصويرة من التيليفون، ولا حط رابط ديالها. استعمل غير تصاور ديالك ولا مجانية.
+  - type: checkboxes
+    id: important
+    attributes:
+      label: الأهمية
+      options:
+        - label: خبر مهم بزاف (كيوصل إشعار حتى للي بغاو غير المهم)

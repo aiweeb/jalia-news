@@ -13,13 +13,13 @@ const today = () => new Date().toLocaleDateString('ar-MA', { weekday: 'long', da
 
 export default function Home() {
   const { c } = useAppTheme();
-  const { items, loading, refreshing, error, refresh } = useNews();
+  const { items, announcements, loading, refreshing, error, refresh } = useNews();
   const { settings } = useSettings();
   const mine = settings.countries;
   const [filter, setFilter] = useState(mine.length ? 'mine' : 'all');
 
   // الأخبار اللي شافهم المستخدم ماكنبعتوش عليهم إشعار
-  useEffect(() => { if (notificationsSupported && items.length) markSeen(items); }, [items]);
+  useEffect(() => { if (notificationsSupported && items.length) markSeen(items, announcements); }, [items, announcements]);
 
   const options = useMemo(() => [
     ...(mine.length ? [{ key: 'mine', label: 'ليك' }] : []),
