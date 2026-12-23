@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-23T19:01:49.890Z",
+ "sources": {
+  "boe": {
+   "total": 11,
+   "kept": 0
+  },
+  "service-public": {
+   "total": 23,
+   "kept": 0
+  },
+  "ind": {
+   "total": 8,
+   "kept": 0
+  },
+  "bundesregierung": {
+   "total": 20,
+   "kept": 0
+  },
+  "ircc": {
+   "total": 30,
+   "kept": 0
+  },
+  "uscis": {
+   "total": 133,
+   "kept": 0
+  },
+  "federal-register": {
+   "total": 15,
+   "kept": 0
+  },
+  "eu-home": {
+   "total": 30,
+   "kept": 1
+  },
+  "ec-press": {
+   "total": 10,
+   "kept": 1
+  },
+  "ec-news": {
+   "total": 30,
+   "kept": 0
+  },
+  "europarl": {
+   "total": 20,
+   "kept": 0
+  },
+  "eurlex": {
+   "total": 100,
+   "kept": 0
+  },
+  "eu-court": {
+   "total": 10,
+   "kept": 0
+  },
+  "eu-rights-agency": {
+   "total": 10,
+   "kept": 7
+  },
+  "infomigrants-ar": {
+   "error": "HTTP 403"
+  },
+  "infomigrants-fr": {
+   "error": "HTTP 403"
+  },
+  "enar": {
+   "total": 10,
+   "kept": 0
+  },
+  "picum": {
+   "total": 10,
+   "kept": 0
+  },
+  "ecre": {
+   "total": 10,
+   "kept": 0
+  },
+  "lemonde-societe": {
+   "total": 20,
+   "kept": 2
+  },
+  "eldiario-sociedad": {
+   "total": 20,
+   "kept": 3
+  },
+  "lemonde-immigration": {
+   "total": 20,
+   "kept": 1
+  },
+  "france24-immigration": {
+   "total": 24,
+   "kept": 0
+  },
+  "eldiario-desalambre": {
+   "total": 28,
+   "kept": 0
+  },
+  "lavanguardia": {
+   "total": 100,
+   "kept": 0
+  },
+  "europapress": {
+   "total": 10,
+   "kept": 0
+  },
+  "stranieriinitalia": {
+   "total": 10,
+   "kept": 3
+  },
+  "ansa": {
+   "total": 102,
+   "kept": 1
+  },
+  "rtbf": {
+   "total": 20,
+   "kept": 2
+  },
+  "7sur7": {
+   "total": 30,
+   "kept": 3
+  },
+  "lalibre": {
+   "total": 100,
+   "kept": 1
+  },
+  "vrt": {
+   "total": 50,
+   "kept": 3
+  },
+  "nos": {
+   "total": 20,
+   "kept": 0
+  },
+  "tagesschau": {
+   "total": 49,
+   "kept": 0
+  },
+  "cicnews": {
+   "error": "The operation was aborted due to timeout"
+  },
+  "dw-ar": {
+   "total": 47,
+   "kept": 1
+  },
+  "france24-ar": {
+   "total": 24,
+   "kept": 0
+  },
+  "hespress-mre": {
+   "total": 12,
+   "kept": 2
+  },
+  "hespress": {
+   "total": 12,
+   "kept": 0
+  },
+  "lakome2": {
+   "total": 12,
+   "kept": 0
+  },
+  "alayam24": {
+   "total": 10,
+   "kept": 0
+  },
+  "hespress-fr": {
+   "total": 10,
+   "kept": 1
+  },
+  "al3omk": {
+   "total": 20,
+   "kept": 2
+  }
+ },
+ "candidates": 34,
+ "published": [],
+ "errors": []
+}
