@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:33:54.881Z",
+ "updatedAt": "2026-12-23T20:35:11.649Z",
  "count": 44,
  "categories": [
   {
@@ -171,7 +171,278 @@
      ]
     }
    ],
-   "translations": {},
+   "translations": {
+    "fr": {
+     "title": "Droits des locataires en Espagne : Tout ce qu'il faut savoir sur la fianza, la durée du contrat et les frais d'agence",
+     "summary": "La loi sur le logement en Espagne protège le locataire sur plusieurs points essentiels tels que les frais d'agence et la caution. Voici les principaux droits et procédures juridiques que les Marocains en Espagne doivent connaître.",
+     "sections": [
+      {
+       "heading": "Frais d'agence et garantie (fianza)",
+       "paragraphs": [],
+       "bullets": [
+        "Les frais d'agence immobilière (gastos de gestión inmobiliaria) : la loi interdit de les faire payer au locataire, que ce soit de manière directe ou indirecte.",
+        "La garantie de base (fianza) : elle est fixée à un mois de loyer pour les logements à usage d'habitation.",
+        "Les garanties supplémentaires (garantías adicionales) : elles ne peuvent pas dépasser deux mois de loyer pour les contrats d'une durée allant jusqu'à 5 ans (ou 7 ans si le bailleur est une personne morale), et un seul mois pour un logement temporaire.",
+        "L'assurance loyers impayés (seguro de impago) : il est interdit au propriétaire de l'imposer au locataire."
+       ]
+      },
+      {
+       "heading": "Durée du contrat et renouvellement",
+       "paragraphs": [],
+       "bullets": [
+        "La durée du contrat est convenue entre les deux parties, mais si elle est inférieure à 5 ans (ou 7 ans si le propriétaire est une entreprise), le contrat est obligatoirement prorogé chaque année jusqu'à atteindre cette durée minimale.",
+        "Si vous ne souhaitez pas renouveler le contrat, vous devez en informer le propriétaire au moins 30 jours avant l'échéance ou le renouvellement.",
+        "Exception importante : après la première année, le propriétaire (s'il s'agit d'une personne physique et non d'une entreprise) peut récupérer le logement s'il en a besoin pour s'y loger lui-même, ses parents, ses enfants, ou son conjoint à la suite d'un jugement définitif de divorce ou de séparation. Cette clause doit être inscrite dans le contrat dès le départ, et il doit vous prévenir au moins deux mois à l'avance.",
+        "Si vous quittez les lieux pour cette raison et que trois mois passent sans qu'aucun d'eux n'y habite, vous disposez de 30 jours pour choisir : réintégrer le logement avec indemnisation des frais de déménagement, ou obtenir une indemnisation équivalente à un mois de loyer par année restant à courir jusqu'à 5 ans (sauf cas de force majeure).",
+        "Les contrats de logement temporaire (vivienda temporal) ne sont pas soumis à ces règles."
+       ]
+      },
+      {
+       "heading": "Comment résilier le contrat avant son terme (desistimiento) ?",
+       "paragraphs": [],
+       "bullets": [
+        "Pour un logement ordinaire : vous pouvez partir après au moins 6 mois de contrat, à condition d'en informer le propriétaire au moins 30 jours à l'avance.",
+        "Pour un logement temporaire : vous pouvez partir après au moins 1 mois à compter de la signature du contrat, à condition d'en informer le propriétaire au moins 10 jours à l'avance.",
+        "Dans ces deux cas, la résiliation légale ne donne pas le droit au propriétaire de réclamer une indemnisation."
+       ]
+      },
+      {
+       "heading": "Procédures de restitution de la fianza",
+       "paragraphs": [],
+       "bullets": [
+        "À la fin du contrat, un document de sortie (documento de finalización) doit être établi par écrit et signé entre le locataire et le propriétaire, précisant l'état du logement.",
+        "Si ce document n'est pas signé ou si aucun défaut n'y est mentionné, la loi considère que le logement a été rendu en bon état, sauf si le propriétaire apporte la preuve du contraire.",
+        "Si un mois s'est écoulé depuis la remise des clés et que le propriétaire n'a pas restitué la garantie, l'intérêt légal (interés legal) commence à s'appliquer."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Derechos de alquiler en España: Todo lo que debes saber sobre la fianza, la duración del contrato y los gastos de agencia",
+     "summary": "La ley de arrendamientos de España protege al inquilino en aspectos fundamentales como los gastos de agencia y la garantía financiera. Estos son los derechos y trámites legales más importantes que los marroquíes en España deben conocer.",
+     "sections": [
+      {
+       "heading": "Gastos de agencia y garantía (fianza)",
+       "paragraphs": [],
+       "bullets": [
+        "Gastos de gestión inmobiliaria: La ley prohíbe repercutirlos al inquilino, ni directa ni indirectamente.",
+        "La garantía básica (fianza): Está fijada en un mes de alquiler para el uso de vivienda.",
+        "Garantías adicionales: No pueden superar los dos meses de alquiler en contratos de hasta 5 años de duración (o 7 años si el arrendador es una empresa), y solo un mes en la vivienda temporal.",
+        "Seguro de impago: El propietario tiene prohibido imponérselo al inquilino."
+       ]
+      },
+      {
+       "heading": "Duración del contrato y renovación",
+       "paragraphs": [],
+       "bullets": [
+        "La duración del contrato la acuerdan ambas partes, pero si es inferior a 5 años (o 7 años si el propietario es una empresa), el contrato se prorroga obligatoriamente cada año hasta alcanzar dicho mínimo.",
+        "Si no deseas renovar el contrato, debes avisar al propietario al menos 30 días antes del vencimiento o de la prórroga.",
+        "Excepción importante: Tras el primer año, el propietario (si es persona física, no empresa) puede recuperar la vivienda si la necesita para destinarla a vivienda permanente para sí o sus familiares en primer grado de consanguinidad o por adopción o para su cónyuge en los supuestos de sentencia firme de divorcio o separación. Esto debe constar expresamente en el contrato desde el principio y debe notificarte con al menos dos meses de antelación.",
+        "Si desalojas por esta causa y transcurren 3 meses sin que ninguno de ellos ocupe la vivienda, dispones de 30 días para elegir: reincorporarte a la vivienda con indemnización de los gastos del desalojo, o recibir una indemnización de una mensualidad por cada año que quedase por cumplir hasta 5 años (salvo fuerza mayor).",
+        "Los contratos de vivienda temporal no están sujetos a estas normas."
+       ]
+      },
+      {
+       "heading": "¿Cómo desistir del contrato antes de tiempo (desistimiento)?",
+       "paragraphs": [],
+       "bullets": [
+        "En vivienda habitual: Puedes desistir tras al menos 6 meses de contrato, siempre que avises al propietario con al menos 30 días de antelación.",
+        "En vivienda temporal: Puedes desistir tras al menos 1 mes desde la firma del contrato, siempre que avises al propietario con al menos 10 días de antelación.",
+        "En ambos casos, el desistimiento legal no da derecho al propietario a exigir indemnización."
+       ]
+      },
+      {
+       "heading": "Trámites para la devolución de la fianza",
+       "paragraphs": [],
+       "bullets": [
+        "Al finalizar el contrato, se debe redactar un documento de finalización por escrito y firmado entre el inquilino y el propietario, reflejando el estado de la vivienda.",
+        "Si no se firma este documento o no se menciona ningún desperfecto, la ley presume que la vivienda se entregó en buen estado, salvo que el propietario pruebe lo contrario.",
+        "Si transcurre un mes desde la entrega de llaves y el propietario no devuelve la fianza, comenzará a devengarse el interés legal."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Diritti d'affitto in Spagna: Tutto quello che c'è da sapere sulla fianza, durata del contratto e spese d'agenzia",
+     "summary": "La legge spagnola sulle locazioni protegge l'inquilino in diversi aspetti fondamentali come le spese d'agenzia e il deposito cauzionale. Ecco i principali diritti e procedure legali che i marocchini in Spagna devono conoscere.",
+     "sections": [
+      {
+       "heading": "Spese d'agenzia e garanzia (fianza)",
+       "paragraphs": [],
+       "bullets": [
+        "Spese di gestione immobiliare (gastos de gestión inmobiliaria): la legge vieta di addebitarle all'inquilino, sia direttamente che indirettamente.",
+        "La garanzia di base (fianza): è fissata a una mensilità di canone per l'uso abitativo.",
+        "Garanzie aggiuntive (garantías adicionales): non possono superare due mensilità di canone nei contratti fino a 5 anni (o 7 anni se il locatore è una società), e solo una mensilità per gli alloggi temporanei.",
+        "Assicurazione contro il mancato pagamento (seguro de impago): al proprietario è vietato imporla all'inquilino."
+       ]
+      },
+      {
+       "heading": "Durata del contratto e rinnovo",
+       "paragraphs": [],
+       "bullets": [
+        "La durata del contratto è concordata tra le parti, ma se è inferiore a 5 anni (o 7 anni se il proprietario è una società), il contratto si rinnova obbligatoriamente ogni anno fino a raggiungere tale soglia minima.",
+        "Se non desideri rinnovare il contratto, devi darne comunicazione al proprietario almeno 30 giorni prima della scadenza o del rinnovo.",
+        "Eccezione importante: dopo il primo anno, il proprietario (se persona fisica e non società) può riprendere l'immobile se ne ha necessità per sé, per i suoi genitori, per i figli o per il coniuge a seguito di una sentenza definitiva di divorzio o separazione. Questa condizione deve essere specificata nel contratto fin dall'inizio e deve darti un preavviso di almeno due mesi.",
+        "Se lasci la casa per questo motivo e trascorrono 3 mesi senza che nessuno di loro vi vada ad abitare, hai 30 giorni per scegliere: rientrare nell'abitazione con il rimborso delle spese di trasloco, oppure ottenere un indennizzo pari a una mensilità per ogni anno rimanente fino a 5 anni (salvo casi di forza maggiore).",
+        "I contratti di alloggio temporaneo (vivienda temporal) non sono soggetti a queste regole."
+       ]
+      },
+      {
+       "heading": "Come recedere dal contratto prima della scadenza (desistimiento)?",
+       "paragraphs": [],
+       "bullets": [
+        "In un'abitazione ordinaria: puoi recedere dopo almeno 6 mesi di contratto, a condizione di avvisare il proprietario con almeno 30 giorni di anticipo.",
+        "In un alloggio temporaneo: puoi recedere dopo almeno 1 mese dalla firma del contratto, a condizione di avvisare il proprietario con almeno 10 giorni di anticipo.",
+        "In entrambi i casi, il recesso legale non dà diritto al proprietario di richiedere alcun indennizzo."
+       ]
+      },
+      {
+       "heading": "Procedure per il recupero della fianza",
+       "paragraphs": [],
+       "bullets": [
+        "Alla fine del contratto, deve essere redatto un documento di chiusura (documento de finalización) scritto e firmato tra inquilino e proprietario, che indichi lo stato dell'immobile.",
+        "Se questo documento non viene firmato o non riporta alcun danno, la legge presuppone che l'immobile sia stato riconsegnato in buone condizioni, a meno che il proprietario non dimostri il contrario.",
+        "Se trascorre un mese dalla consegna delle chiavi e il proprietario non ha restituito la garanzia, iniziano a maturare gli interessi legali (interés legal)."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Huurrechten in Spanje: Alles wat u moet weten over de fianza, contractduur en makelaarskosten",
+     "summary": "De Spaanse huurwet bescheremt de huurder op cruciale punten zoals makelaarskosten en de borg. Dit zijn de belangrijkste rechten en juridische procedures die Marokkanen in Spanje moeten kennen.",
+     "sections": [
+      {
+       "heading": "Makelaarskosten en waarborgsom (fianza)",
+       "paragraphs": [],
+       "bullets": [
+        "Makelaars- en beheerskosten (gastos de gestión inmobiliaria): de wet verbiedt het om deze direct of indirect aan de huurder door te berekenen.",
+        "De basiswaarborgsom (fianza): staat vast op één maand huur voor reguliere woonruimte.",
+        "Aanvullende garanties (garantías adicionales): mogen niet hoger zijn dan twee maanden huur bij contracten tot 5 jaar (of 7 jaar als de verhuurder een bedrijf is), en slechts één maand bij tijdelijke huisvesting.",
+        "Wanbetalingsverzekering (seguro de impago): het is de verhuurder verboden deze aan de huurder op te leggen."
+       ]
+      },
+      {
+       "heading": "Contractduur en verlenging",
+       "paragraphs": [],
+       "bullets": [
+        "De contractduur wordt door beide partijen overeengekomen, maar als deze minder dan 5 jaar is (of 7 jaar als de verhuurder een bedrijf is), wordt het contract verplicht elk jaar verlengd tot deze minimumtermijn is bereikt.",
+        "Als u het contract niet wilt verlengen, moet u de verhuurder ten minste 30 dagen voor de vervaldatum of verlenging op de hoogte stellen.",
+        "Belangrijke uitzondering: na het eerste jaar mag de verhuurder (indien het een natuurlijk persoon is en geen bedrijf) de woning opeisen als hij deze nodig heeft voor zichzelf, zijn ouders, kinderen of echtgenoot na een definitieve echtscheidings- of scheidingsuitspraak. Dit moet vanaf het begin in het contract staan en hij moet u ten minste twee maanden van tevoren informeren.",
+        "Als u om deze reden de woning verlaat en er gaan 3 maanden voorbij zonder dat iemand van hen er gaat wonen, heeft u 30 dagen om te kiezen: terugkeren naar de woning met een vergoeding voor verhuizingskosten, of een vergoeding ontvangen van één maand huur voor elk resterend jaar tot 5 jaar (behalve bij overmacht).",
+        "Contracten voor tijdelijke huisvesting (vivienda temporal) vallen niet onder deze regels."
+       ]
+      },
+      {
+       "heading": "Hoe het contract voortijdig opzeggen (desistimiento)?",
+       "paragraphs": [],
+       "bullets": [
+        "Bij een reguliere woning: u kunt opzeggen na ten minste 6 maanden contractduur, mits u de verhuurder ten minste 30 dagen van tevoren informeert.",
+        "Bij tijdelijke huisvesting: u kunt opzeggen na ten minste 1 maand na ondertekening van het contract, mits u de verhuurder ten minste 10 dagen van tevoren informeert.",
+        "In beide gevallen geeft de wettelijke opzegging de verhuurder geen recht om een schadevergoeding te eisen."
+       ]
+      },
+      {
+       "heading": "Procedures voor de terugbetaling van de fianza",
+       "paragraphs": [],
+       "bullets": [
+        "Aan het einde van het contract moet een beëindigingsdocument (documento de finalización) schriftelijk worden opgesteld en ondertekend door huurder en verhuurder, waarin de staat van de woning wordt vermeld.",
+        "Als dit document niet wordt ondertekend of als er geen gebreken in worden vermeld, gaat de wet ervan uit dat de woning in goede staat is opgeleverd, tenzij de verhuurder het tegendeel bewijst.",
+        "Als er een maand is verstreken sinds de sleuteloverdracht en de verhuurder de fianza niet heeft terugbetaald, begint de wettelijke rente (interés legal) te lopen."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Mietrechte in Spanien: Alles, was Sie über die fianza, Vertragslaufzeit und Maklergebühren wissen müssen",
+     "summary": "Das spanische Mietrecht schützt Mieter in wesentlichen Punkten wie Maklergebühren und Kautionen. Hier sind die wichtigsten Rechte und rechtlichen Schritte, die Marokkaner in Spanien kennen sollten.",
+     "sections": [
+      {
+       "heading": "Maklergebühren und Kaution (fianza)",
+       "paragraphs": [],
+       "bullets": [
+        "Immobilienverwaltungskosten (gastos de gestión inmobiliaria): Das Gesetz verbietet es, diese weder direkt noch indirekt dem Mieter aufzuerlegen.",
+        "Grundkaution (fianza): Sie ist bei Wohnraum auf eine Monatsmiete festgelegt.",
+        "Zusätzliche Garantien (garantías adicionales): Sie dürfen bei Verträgen mit einer Laufzeit von bis zu 5 Jahren (oder 7 Jahren, wenn der Vermieter ein Unternehmen ist) zwei Monatsmieten und bei temporärem Wohnraum nur eine Monatsmiete nicht überschreiten.",
+        "Mietausfallversicherung (seguro de impago): Es ist dem Vermieter untersagt, diese dem Mieter vorzuschreiben."
+       ]
+      },
+      {
+       "heading": "Vertragslaufzeit und Verlängerung",
+       "paragraphs": [],
+       "bullets": [
+        "Die Vertragslaufzeit wird zwischen beiden Parteien vereinbart. Beträgt sie jedoch weniger als 5 Jahre (oder 7 Jahre, wenn der Vermieter ein Unternehmen ist), verlängert sich der Vertrag zwingend jedes Jahr bis zum Erreichen dieser Mindestdauer.",
+        "Wenn Sie den Vertrag nicht verlängern möchten, müssen Sie den Vermieter mindestens 30 Tage vor Ablauf oder Verlängerung informieren.",
+        "Wichtige Ausnahme: Nach dem ersten Jahr kann der Vermieter (sofern es sich um eine Privatperson und kein Unternehmen handelt) die Wohnung zurückfordern, wenn er sie für sich selbst, seine Eltern, Kinder oder seinen Ehepartner nach einem rechtskräftigen Scheidungs- oder Trennungsurteil benötigt. Dies muss von Anfang an im Vertrag festgehalten sein und er muss Sie mindestens zwei Monate im Voraus benachrichtigen.",
+        "Wenn Sie aus diesem Grund ausziehen und 3 Monate vergehen, ohne dass jemand von ihnen einzieht, haben Sie 30 Tage Zeit zu wählen: Rückkehr in die Wohnung mit Erstattung der Umzugskosten oder eine Entschädigung in Höhe einer Monatsmiete pro verbleibendem Jahr bis zu 5 Jahren (außer in Fällen höherer Gewalt).",
+        "Für Verträge über temporären Wohnraum (vivienda temporal) gelten diese Regeln nicht."
+       ]
+      },
+      {
+       "heading": "Wie beendet man den Vertrag vorzeitig (desistimiento)?",
+       "paragraphs": [],
+       "bullets": [
+        "Bei regulärem Wohnraum: Sie können nach mindestens 6 Monaten Vertragslaufzeit kündigen, vorausgesetzt, Sie informieren den Vermieter mindestens 30 Tage im Voraus.",
+        "Bei temporärem Wohnraum: Sie können nach mindestens 1 Monat ab Unterzeichnung des Vertrags kündigen, vorausgesetzt, Sie informieren den Vermieter mindestens 10 Tage im Voraus.",
+        "In beiden Fällen berechtigt der gesetzliche Rücktritt den Vermieter nicht dazu, eine Entschädigung zu verlangen."
+       ]
+      },
+      {
+       "heading": "Verfahren zur Rückforderung der fianza",
+       "paragraphs": [],
+       "bullets": [
+        "Bei Vertragsende muss ein Übergabeprotokoll (documento de finalización) schriftlich aufgesetzt und von Mieter und Vermieter unterzeichnet werden, das den Zustand der Wohnung festhält.",
+        "Wird dieses Dokument nicht unterzeichnet oder werden darin keine Mängel erwähnt, geht das Gesetz davon aus, dass die Wohnung in gutem Zustand übergeben wurde, es sei denn, der Vermieter weist das Gegenteil nach.",
+        "Verstreicht ein Monat nach Schlüsselübergabe, ohne dass der Vermieter die Kaution zurückgezahlt hat, fallen gesetzliche Zinsen (interés legal) an."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Tenant Rights in Spain: Everything You Need to Know About the fianza, Lease Duration, and Agency Fees",
+     "summary": "Spanish tenancy law protects renters in key areas such as agency fees and security deposits. Here are the main legal rights and procedures that Moroccans in Spain should know.",
+     "sections": [
+      {
+       "heading": "Agency Fees and Security Deposit (fianza)",
+       "paragraphs": [],
+       "bullets": [
+        "Real estate management fees (gastos de gestión inmobiliaria): The law prohibits charging them to the tenant, whether directly or indirectly.",
+        "Basic security deposit (fianza): Set at one month's rent for residential housing.",
+        "Additional guarantees (garantías adicionales): Cannot exceed two months' rent for contracts lasting up to 5 years (or 7 years if the landlord is a corporation), and just one month for temporary housing.",
+        "Non-payment insurance (seguro de impago): The landlord is forbidden from forcing the tenant to pay for it."
+       ]
+      },
+      {
+       "heading": "Lease Duration and Renewal",
+       "paragraphs": [],
+       "bullets": [
+        "The lease duration is agreed upon by both parties, but if it is less than 5 years (or 7 years if the landlord is a company), the contract is mandatorily renewed each year until it reaches this minimum threshold.",
+        "If you do not wish to renew the contract, you must notify the landlord at least 30 days before the expiration or renewal date.",
+        "Important exception: After the first year, the landlord (if an individual, not a company) may reclaim the home if needed for personal residence, or for their parents, children, or spouse following a final divorce or separation decree. This condition must be clearly stated in the contract from the start, and they must give you at least two months' notice.",
+        "If you move out for this reason and 3 months pass without any of them moving in, you have 30 days to choose: move back into the home with compensation for moving expenses, or receive compensation equal to one month's rent for each remaining year up to 5 years (unless due to force majeure).",
+        "Temporary housing contracts (vivienda temporal) are not subject to these rules."
+       ]
+      },
+      {
+       "heading": "How to Terminate the Lease Early (desistimiento)?",
+       "paragraphs": [],
+       "bullets": [
+        "For regular housing: You can leave after at least 6 months of the contract, provided you notify the landlord at least 30 days in advance.",
+        "For temporary housing: You can leave after at least 1 month from signing the contract, provided you notify the landlord at least 10 days in advance.",
+        "In both cases, legal early termination does not give the landlord the right to claim compensation."
+       ]
+      },
+      {
+       "heading": "Procedures for Reclaiming the fianza",
+       "paragraphs": [],
+       "bullets": [
+        "When the contract ends, a termination document (documento de finalización) must be drawn up in writing and signed by both the tenant and landlord, stating the condition of the property.",
+        "If this document is not signed or mentions no damages, the law presumes the property was returned in good condition, unless the landlord proves otherwise.",
+        "If one month passes after the keys are handed over and the landlord has not returned the deposit, statutory interest (interés legal) begins to accrue."
+       ]
+      }
+     ]
+    }
+   },
    "category": "social",
    "countries": [
     "ES"
