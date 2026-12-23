@@ -207,6 +207,5 @@
  "officialUrl": null,
  "videoId": null,
  "manual": true,
- "origin": "auto",
- "hidden": true
+ "origin": "auto"
 }
