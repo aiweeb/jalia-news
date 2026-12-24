@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24T01:30:04.644Z",
+ "date": "2026-12-24T10:27:33.800Z",
  "sources": {
   "boe": {
    "total": 11,
@@ -46,8 +46,7 @@
    "kept": 0
   },
   "eurlex": {
-   "total": 100,
-   "kept": 0
+   "error": "The operation was aborted due to timeout"
   },
   "eu-court": {
    "total": 10,
@@ -93,7 +92,7 @@
   },
   "eldiario-desalambre": {
    "total": 28,
-   "kept": 1
+   "kept": 0
   },
   "lavanguardia": {
    "total": 100,
@@ -105,15 +104,15 @@
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "ansa": {
-   "total": 103,
+   "total": 96,
    "kept": 0
   },
   "rtbf": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   },
   "7sur7": {
    "total": 30,
@@ -141,38 +140,35 @@
   },
   "dw-ar": {
    "total": 46,
-   "kept": 0
+   "kept": 1
   },
   "france24-ar": {
    "total": 24,
    "kept": 1
   },
   "hespress-mre": {
-   "total": 12,
-   "kept": 0
+   "error": "HTTP 403"
   },
   "hespress": {
-   "total": 12,
-   "kept": 1
+   "error": "HTTP 403"
   },
   "lakome2": {
    "total": 12,
-   "kept": 0
+   "kept": 2
   },
   "alayam24": {
    "total": 10,
    "kept": 0
   },
   "hespress-fr": {
-   "total": 10,
-   "kept": 1
+   "error": "HTTP 403"
   },
   "al3omk": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   }
  },
- "candidates": 4,
+ "candidates": 7,
  "published": [],
  "errors": []
 }
