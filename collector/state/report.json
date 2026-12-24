@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24T10:27:33.800Z",
+ "date": "2026-12-24T18:46:52.565Z",
  "sources": {
   "boe": {
    "total": 11,
@@ -26,8 +26,8 @@
    "kept": 0
   },
   "federal-register": {
-   "total": 15,
-   "kept": 0
+   "total": 16,
+   "kept": 1
   },
   "eu-home": {
    "total": 30,
@@ -46,7 +46,8 @@
    "kept": 0
   },
   "eurlex": {
-   "error": "The operation was aborted due to timeout"
+   "total": 100,
+   "kept": 0
   },
   "eu-court": {
    "total": 10,
@@ -76,7 +77,7 @@
   },
   "lemonde-societe": {
    "total": 20,
-   "kept": 0
+   "kept": 2
   },
   "eldiario-sociedad": {
    "total": 20,
@@ -104,15 +105,15 @@
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "ansa": {
-   "total": 96,
-   "kept": 0
+   "total": 85,
+   "kept": 1
   },
   "rtbf": {
    "total": 20,
-   "kept": 1
+   "kept": 0
   },
   "7sur7": {
    "total": 30,
@@ -120,7 +121,7 @@
   },
   "lalibre": {
    "total": 100,
-   "kept": 0
+   "kept": 1
   },
   "vrt": {
    "total": 50,
@@ -128,29 +129,30 @@
   },
   "nos": {
    "total": 20,
-   "kept": 0
+   "kept": 2
   },
   "tagesschau": {
    "total": 49,
    "kept": 0
   },
   "cicnews": {
-   "total": 10,
-   "kept": 0
+   "error": "The operation was aborted due to timeout"
   },
   "dw-ar": {
-   "total": 46,
+   "total": 44,
    "kept": 1
   },
   "france24-ar": {
    "total": 24,
-   "kept": 1
+   "kept": 3
   },
   "hespress-mre": {
-   "error": "HTTP 403"
+   "total": 12,
+   "kept": 1
   },
   "hespress": {
-   "error": "HTTP 403"
+   "total": 12,
+   "kept": 1
   },
   "lakome2": {
    "total": 12,
@@ -161,14 +163,18 @@
    "kept": 0
   },
   "hespress-fr": {
-   "error": "HTTP 403"
+   "total": 10,
+   "kept": 1
   },
   "al3omk": {
    "total": 20,
-   "kept": 1
+   "kept": 2
   }
  },
- "candidates": 7,
- "published": [],
+ "candidates": 18,
+ "published": [
+  "1803a01685a8",
+  "b81eb5954b24"
+ ],
  "errors": []
 }

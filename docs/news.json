@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T10:30:06.525Z",
- "count": 44,
+ "updatedAt": "2026-12-24T18:48:41.788Z",
+ "count": 46,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,474 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "1803a01685a8",
+   "title": "تقرير حقوقي يكشف عن وفيات واعتداءات ضد مهاجرين بسبتة ويطالب بالتحقيق",
+   "summary": "كشف المجلس الوطني لحقوق الإنسان في المغرب عن تسجيل وفيات واعتداءات جسدية وجنسية طالت مهاجرين في سبتة خلال صيف 2026. ودعا التقرير إلى فتح تحقيقات مستقلة وتحديد هويات المتوفين وتوفير الحماية القانونية والنفسية للضحايا.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "أصدر المجلس الوطني لحقوق الإنسان (CNDH) تقريراً وثق فيه انتهاكات رافقت محاولات العبور الجماعي نحو مدينة سبتة، شملت 11 حالة وفاة مرتبطة مباشرة بالأحداث، واعتداءات جسدية وجنسية، وسوء معاملة، بالإضافة إلى وفاة قاصر مغربي داخل مركز للإيواء دون كشف نتائج التشريح الطبي.",
+      "سجل التقرير أيضاً معطيات قضائية إسبانية تفيد بوضع 39 شخصاً (38 امرأة، بينهن 14 قاصراً، ورجل واحد) شكايات حول تعرضهم لاعتداءات جنسية وتهديدات داخل مراكز الإيواء أو في الفضاء العام، فضلاً عن رصد حملات رقمية واسعة للتضليل الإعلامي وخطاب الكراهية والتحريض على العنف ضد المهاجرين."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المهاجرون والمهاجرات الذين عبروا أو حاولوا العبور نحو سبتة.",
+      "القاصرات والفتيات المغربيات غير المصحوبات المتواجدات بمراكز الاستقبال والإيواء.",
+      "عائلات المفقودين والمتوفين خلال أحداث العبور الجماعي."
+     ]
+    },
+    {
+     "heading": "شنو المطالب والتوصيات؟",
+     "paragraphs": [],
+     "bullets": [
+      "فتح تحقيقات مستقلة لتحديد المسؤوليات في الوفيات والاعتداءات المبلغ عنها.",
+      "تحديد هوية الأشخاص المتوفين ووقف عمليات الدفن السريعة أو غير الموثقة، لتمكين عائلاتهم من معرفة مصيرهم.",
+      "توفير الحماية القانونية، والسرية، والرعاية النفسية والطبية للضحايا المشتكيات لضمان عدم تعرضهن للترهيب.",
+      "متابعة مصير التحقيقات في الشكايات المحالة على القضاء الإسباني ومحاسبة المتورطين."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Un rapport des droits de l'homme révèle des décès et des agressions contre des migrants à Ceuta et exige une enquête",
+     "summary": "Le Conseil national des droits de l'Homme (CNDH) au Maroc a révélé l'enregistrement de décès ainsi que d'agressions physiques et sexuelles ayant ciblé des migrants à Ceuta durant l'été 2026. Le rapport a appelé à l'ouverture d'enquêtes indépendantes, à l'identification des personnes décédées et à la mise en place d'une protection juridique et psychologique pour les victimes.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le Conseil national des droits de l'Homme (CNDH) a publié un rapport documentant les violations ayant accompagné les tentatives de passage collectif vers la ville de Ceuta. Le bilan fait état de 11 décès directement liés aux événements, d'agressions physiques et sexuelles, de mauvais traitements, ainsi que de la mort d'un mineur marocain à l'intérieur d'un centre d'hébergement sans que les résultats de l'autopsie médicale n'aient été communiqués.",
+        "Le rapport relève également des données judiciaires espagnoles indiquant que 39 personnes (38 femmes, dont 14 mineures, et un homme) ont déposé plainte pour des agressions sexuelles et des menaces subies à l'intérieur de centres d'hébergement ou sur la voie publique. De plus, de vastes campagnes numériques de désinformation, de discours de haine et d'incitation à la violence contre les migrants ont été constatées."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les migrants et migrantes ayant traversé ou tenté de traverser vers Ceuta.",
+        "Les filles et mineures marocaines non accompagnées se trouvant dans les centres d'accueil et d'hébergement.",
+        "Les familles des personnes disparues et décédées lors des tentatives de traversée collective."
+       ]
+      },
+      {
+       "heading": "Quelles sont les revendications et recommandations ?",
+       "paragraphs": [],
+       "bullets": [
+        "Ouvrir des enquêtes indépendantes pour établir les responsabilités concernant les décès et agressions signalés.",
+        "Identifier les personnes décédées et mettre fin aux inhumations rapides ou non documentées, afin de permettre à leurs familles de connaître leur sort.",
+        "Assurer une protection juridique, la confidentialité, ainsi qu'une prise en charge psychologique et médicale aux victimes plaignantes pour garantir qu'elles ne subissent aucune intimidation.",
+        "Suivre l'évolution des enquêtes sur les plaintes déposées devant la justice espagnole et poursuivre les coupables."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Un informe de derechos humanos revela muertes y agresiones contra migrantes en Ceuta y exige una investigación",
+     "summary": "El Consejo Nacional de Derechos Humanos de Marruecos (CNDH) reveló la existencia de muertes y agresiones físicas y sexuales contra migrantes en Ceuta durante el verano de 2026. El informe pide abrir investigaciones independientes, identificar a los fallecidos y proporcionar protección jurídica y psicológica a las víctimas.",
+     "sections": [
+      {
+       "heading": "¿Qué ocurrió?",
+       "paragraphs": [
+        "El Consejo Nacional de Derechos Humanos (CNDH) publicó un informe en el que documenta violaciones cometidas durante los intentos de cruce colectivo hacia la ciudad de Ceuta, entre ellas 11 muertes vinculadas directamente a los hechos, agresiones físicas y sexuales, malos tratos y el fallecimiento de un menor marroquí dentro de un centro de acogida sin que se hayan revelado los resultados de la autopsia médica.",
+        "El informe recoge asimismo datos judiciales españoles que señalan que 39 personas (38 mujeres, entre ellas 14 menores, y un hombre) presentaron denuncias por agresiones sexuales y amenazas dentro de centros de acogida o en el espacio público, además de haberse detectado amplias campañas digitales de desinformación, discurso de odio e incitación a la violencia contra los migrantes."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes son los afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los y las migrantes que cruzaron o intentaron cruzar hacia Ceuta.",
+        "Las menores y jóvenes marroquíes no acompañadas que se encuentran en centros de acogida y alojamiento.",
+        "Las familias de las personas desaparecidas y fallecidas durante los sucesos de cruce colectivo."
+       ]
+      },
+      {
+       "heading": "¿Cuáles son las demandas y recomendaciones?",
+       "paragraphs": [],
+       "bullets": [
+        "Abrir investigaciones independientes para depurar responsabilidades en torno a las muertes y agresiones denunciadas.",
+        "Identificar a las personas fallecidas y detener los entierros rápidos o no documentados, para permitir que sus familias conozcan su paradero y destino.",
+        "Proporcionar protección legal, confidencialidad y atención psicológica y médica a las víctimas denunciantes para garantizar que no sufran intimidaciones.",
+        "Hacer un seguimiento del avance de las investigaciones sobre las denuncias remitidas a la justicia española y exigir responsabilidades a los implicados."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Un rapporto sui diritti umani denuncia morti e aggressioni contro i migranti a Ceuta e chiede un'indagine",
+     "summary": "Il Consiglio Nazionale per i Diritti Umani (CNDH) in Marocco ha reso noto che nell'estate del 2026 sono stati registrati decessi e violenze fisiche e sessuali ai danni di migranti a Ceuta. Il rapporto ha chiesto l'avvio di indagini indipendenti, l'identificazione dei deceduti e una tutela legale e psicologica per le vittime.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il Consiglio Nazionale per i Diritti Umani (CNDH) ha pubblicato un rapporto che documenta le violazioni legate ai tentativi di ingresso collettivo nella città di Ceuta, tra cui 11 decessi direttamente correlati agli eventi, aggressioni fisiche e sessuali, maltrattamenti e la morte di un minore marocchino all'interno di una struttura di accoglienza senza che siano stati resi noti gli esiti dell'autopsia medica.",
+        "Il rapporto rileva inoltre dati della magistratura spagnola secondo cui 39 persone (38 donne, tra cui 14 minori, e un uomo) hanno sporto denuncia per violenze sessuali e minacce all'interno dei centri di accoglienza o in strada, segnalando anche ampie campagne online di disinformazione, discorsi d'odio e istigazione alla violenza contro i migranti."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è coinvolto?",
+       "paragraphs": [],
+       "bullets": [
+        "I migranti e le migranti che hanno attraversato o tentato di attraversare la frontiera verso Ceuta.",
+        "Le minori e le ragazze marocchine non accompagnate presenti nei centri di accoglienza e alloggio.",
+        "Le famiglie delle persone scomparse e decedute durante i tentativi di passaggio collettivo."
+       ]
+      },
+      {
+       "heading": "Quali sono le richieste e le raccomandazioni?",
+       "paragraphs": [],
+       "bullets": [
+        "Avviare indagini indipendenti per accertare le responsabilità riguardo ai decessi e alle aggressioni denunciate.",
+        "Identificare le persone decedute e fermare le sepolture rapide o non documentate, per consentire alle famiglie di conoscere la sorte dei propri cari.",
+        "Garantire protezione legale, riservatezza e assistenza psicologica e medica alle vittime denuncianti, assicurando che non subiscano intimidazioni.",
+        "Seguire da vicino l'esito delle indagini sulle denunce presentate alla magistratura spagnola e punire i responsabili."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Mensenrechtenrapport onthult sterfgevallen en mishandeling van migranten in Ceuta en eist onderzoek",
+     "summary": "De Nationale Raad voor de Mensenrechten (CNDH) in Marokko heeft gemeld dat er tijdens de zomer van 2026 sterfgevallen en fysieke en seksuele aanvallen op migranten in Ceuta hebben plaatsgevonden. Het rapport roept op tot onafhankelijke onderzoeken, identificatie van de overledenen en juridische en psychologische bescherming voor de slachtoffers.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Nationale Raad voor de Mensenrechten (CNDH) heeft een rapport gepubliceerd waarin schendingen tijdens pogingen tot collectieve grensoverschrijding naar Ceuta zijn gedocumenteerd. Het gaat om 11 sterfgevallen die direct verband houden met de gebeurtenissen, fysieke en seksuele aanvallen, mishandeling en het overlijden van een Marokkaanse minderjarige in een opvangcentrum waarvan de autopsieresultaten niet zijn vrijgegeven.",
+        "Het rapport vermeldt ook Spaanse gerechtelijke gegevens waaruit blijkt dat 39 personen (38 vrouwen, onder wie 14 minderjarigen, en één man) aangifte hebben gedaan van seksueel geweld en bedreigingen in opvangcentra of op straat. Daarnaast werd gewezen op grootschalige online campagnes vol desinformatie, haatzaaiende uitlatingen en aanzetten tot geweld tegen migranten."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Migranten die Ceuta zijn binnengekomen of hebben geprobeerd binnen te komen.",
+        "Niet-begeleide Marokkaanse minderjarige meisjes die in opvang- en verblijfscentra verblijven.",
+        "Families van de vermisten en overledenen tijdens de collectieve grensovergangen."
+       ]
+      },
+      {
+       "heading": "Wat zijn de eisen en aanbevelingen?",
+       "paragraphs": [],
+       "bullets": [
+        "Het openen van onafhankelijke onderzoeken om de verantwoordelijken voor de gemelde sterfgevallen en mishandelingen aan te wijzen.",
+        "Het identificeren van overleden personen en het stoppen van snelle of niet-gedocumenteerde begrafenissen, zodat families uitsluitsel krijgen over het lot van hun dierbaren.",
+        "Het bieden van juridische bescherming, vertrouwelijkheid en psychologische en medische zorg aan slachtoffers die een klacht indienen, om intimidatie te voorkomen.",
+        "Het opvolgen van de onderzoeken naar klachten bij de Spaanse justitie en het ter verantwoording roepen van de daders."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Menschenrechtsbericht deckt Todesfälle und Übergriffe auf Migranten in Ceuta auf und fordert Ermittlungen",
+     "summary": "Der Nationale Menschenrechtsrat (CNDH) in Marokko hat Todesfälle sowie körperliche und sexuelle Übergriffe auf Migranten in Ceuta im Sommer 2026 offengelegt. Der Bericht fordert unabhängige Untersuchungen, die Identifizierung der Verstorbenen sowie rechtlichen und psychologischen Schutz für die Opfer.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Der Nationale Menschenrechtsrat (CNDH) hat einen Bericht veröffentlicht, in dem Übergriffe im Zusammenhang mit den Massenübertritten nach Ceuta dokumentiert sind. Dazu gehören 11 Todesfälle, die direkt mit den Ereignissen in Verbindung stehen, körperliche und sexuelle Angriffe, Misshandlungen sowie der Tod eines marokkanischen Minderjährigen in einer Unterkunft, dessen Obduktionsergebnisse nicht bekannt gegeben wurden.",
+        "Der Bericht führt zudem Daten der spanischen Justiz an, wonach 39 Personen (38 Frauen, darunter 14 Minderjährige, und ein Mann) Anzeige wegen sexueller Übergriffe und Drohungen in Aufnahmezentren oder im öffentlichen Raum erstattet haben. Zudem wurden umfangreiche Online-Kampagnen mit Falschinformationen, Hassrede und Aufrufen zu Gewalt gegen Migranten festgestellt."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Migrantinnen und Migranten, die nach Ceuta übergesetzt sind oder den Grenzübertritt versucht haben.",
+        "Unbegleitete marokkanische minderjährige Mädchen in Aufnahme- und Notunterkünften.",
+        "Familien der Personen, die bei den Massenübertritten vermisst wurden oder ums Leben kamen."
+       ]
+      },
+      {
+       "heading": "Was sind die Forderungen und Empfehlungen?",
+       "paragraphs": [],
+       "bullets": [
+        "Einleitung unabhängiger Untersuchungen, um Verantwortlichkeiten für die gemeldeten Todesfälle und Übergriffe festzustellen.",
+        "Identifizierung der Verstorbenen und Stopp schneller oder undokumentierter Beisetzungen, damit Angehörige Gewissheit über deren Schicksal erlangen.",
+        "Rechtlicher Schutz, Vertraulichkeit sowie psychologische und medizinische Betreuung für die Anzeige erstattenden Opfer, um sie vor Einschüchterung zu schützen.",
+        "Weiterverfolgung der Ermittlungen zu den bei der spanischen Justiz eingereichten Anzeigen und Bestrafung der Beteiligten."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Human Rights Report Reveals Deaths and Assaults Against Migrants in Ceuta, Demands Investigation",
+     "summary": "The National Human Rights Council (CNDH) in Morocco has revealed that deaths as well as physical and sexual assaults were recorded against migrants in Ceuta during the summer of 2026. The report called for independent investigations, identifying the deceased, and providing legal and psychological protection for the victims.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The National Human Rights Council (CNDH) released a report documenting violations during mass border-crossing attempts into Ceuta. These included 11 deaths directly linked to the events, physical and sexual assaults, mistreatment, and the death of a Moroccan minor inside a reception center without the autopsy results being disclosed.",
+        "The report also noted Spanish judicial data showing that 39 individuals (38 women, including 14 minors, and one man) filed complaints regarding sexual assaults and threats inside shelters or in public spaces. In addition, widespread digital campaigns involving misinformation, hate speech, and incitement to violence against migrants were monitored."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Migrants who crossed or attempted to cross into Ceuta.",
+        "Unaccompanied Moroccan female minors and young girls staying in reception and accommodation centers.",
+        "Families of those missing and deceased during the mass crossing attempts."
+       ]
+      },
+      {
+       "heading": "What are the demands and recommendations?",
+       "paragraphs": [],
+       "bullets": [
+        "Open independent investigations to determine responsibility for the reported deaths and assaults.",
+        "Identify the deceased and halt rapid or undocumented burials, enabling their families to learn their fate.",
+        "Provide legal protection, confidentiality, and psychological and medical care to victims who filed complaints to ensure they are shielded from intimidation.",
+        "Follow up on the investigations into complaints submitted to the Spanish judiciary and hold those responsible accountable."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "social",
+   "countries": [
+    "MA",
+    "ES"
+   ],
+   "status": "official",
+   "image": "https://f2.hespress.com/wp-content/overlay/2026/09/sebta_migrants.jpg?v2",
+   "priority": 2,
+   "date": "2026-12-24T18:48:02.107Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "b81eb5954b24",
+   "title": "محكمة فهولندا كتأيد إلغاء غرامات التأخير على طلبات اللجوء",
+   "summary": "قضات محكمة فهولندا بأن مصلحة الهجرة (IND) ماشي ملزمة تخلص غرامات مالية بسبب التأخير فالبت فطلبات اللجوء. هاد الحكم كيخالف حكم سابق، والملف غادي يتعرض على أعلى محكمة إدارية باش تحسم فيه.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "قضات محكمة مدينة هارلم بأن مصلحة الهجرة والتجنيس (IND) ما محتاجاش تخلص غرامات التأخير (dwangsommen) لجوج من طالبي اللجوء حيت تعطلات فالرد على ملفاتهم، وهاد الحكم كيهم غير هاد الحالتين بجوج.",
+      "هاد القرار جا عكس حكم صادر قبل أسابيع قليلة على محكمة أمستردام، اللي شافت أن إلغاء هاد الغرامات كيحرم طالبي اللجوء من وسيلة قانونية فعالة باش يلزمو الدولة تحترم الآجال القانونية.",
+      "بسبب هاد التضارب بين الأحكام، كيسعى قطاع اللجوء والهجرة باش يرفع الملف لأعلى هيئة قضائية إدارية وهي مجلس الدولة (Raad van State) للبت النهائي فالموضوع."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "طالبو اللجوء فهولندا اللي كيتسناو قرارات مصلحة الهجرة بخصوص ملفاتهم."
+     ]
+    },
+    {
+     "heading": "معلومات إضافية",
+     "paragraphs": [],
+     "bullets": [
+      "البرلمان الهولندي كان وافق على إلغاء غرامات التأخير من قانون الأجانب (Vreemdelingenwet) فمنتصف أكتوبر، حيت مصلحة الهجرة (IND) كانت ملزمة تخلص ما يقارب 100 مليون يورو فالنصف الأول من هاد السنة بسبب التراكم الكبير للملفات.",
+      "الناطق الرسمي باسم الوزارة وضح بلي عدد القضايا اللي كيطالبو فيها أصحابها بهاد الغرامات نزل للنصف من بعد قرار الإلغاء."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Un tribunal aux Pays-Bas valide la suppression des pénalités de retard pour les demandes d'asile",
+     "summary": "Un tribunal néerlandais a jugé que le service d'immigration (IND) n'est pas tenu de payer des pénalités financières pour les retards de traitement des demandes d'asile. Ce jugement contredit une décision précédente, et le dossier sera soumis à la plus haute juridiction administrative pour être tranché.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le tribunal de Haarlem a jugé que le Service de l'immigration et de la naturalisation (IND) n'a pas à verser d'astreintes pour retard (dwangsommen) à deux demandeurs d'asile en raison du retard de traitement de leurs dossiers. Ce jugement ne concerne que ces deux cas précis.",
+        "Cette décision va à l'encontre d'un jugement rendu quelques semaines plus tôt par le tribunal d'Amsterdam, qui estimait que la suppression de ces pénalités privait les demandeurs d'asile d'un moyen légal efficace pour contraindre l'État à respecter les délais légaux.",
+        "En raison de cette divergence entre les jugements, le secteur de l'asile et de l'immigration cherche à porter l'affaire devant la plus haute juridiction administrative, le Conseil d'État (Raad van State), pour obtenir une décision définitive."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les demandeurs d'asile aux Pays-Bas qui attendent les décisions de l'IND concernant leurs dossiers."
+       ]
+      },
+      {
+       "heading": "Informations supplémentaires",
+       "paragraphs": [],
+       "bullets": [
+        "Le parlement néerlandais avait approuvé la suppression des astreintes de retard dans la loi sur les étrangers (Vreemdelingenwet) à la mi-octobre, car l'IND devait payer près de 100 millions d'euros au cours du premier semestre de cette année en raison de l'accumulation importante des dossiers.",
+        "Le porte-parole du ministère a précisé que le nombre de recours réclamant ces astreintes a diminué de moitié après la décision de suppression."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Un tribunal de los Países Bajos respalda la eliminación de las multas por retrasos en las solicitudes de asilo",
+     "summary": "Un tribunal de los Países Bajos ha dictaminado que el servicio de inmigración (IND) no está obligado a pagar multas coercitivas por los retrasos en la resolución de las solicitudes de asilo. Esta sentencia contradice una resolución previa, y el caso se elevará al más alto tribunal administrativo para que tome una decisión definitiva.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "El tribunal de Haarlem dictaminó que el Servicio de Inmigración y Naturalización (IND) no tiene que pagar multas coercitivas por retraso (dwangsommen) a dos solicitantes de asilo por la demora en responder a sus expedientes. Esta sentencia afecta únicamente a estos dos casos concretos.",
+        "La decisión contradice una resolución emitida pocas semanas antes por el tribunal de Ámsterdam, que consideró que eliminar estas penalizaciones priva a los solicitantes de asilo de una vía legal eficaz para obligar al Estado a cumplir los plazos legales.",
+        "Ante esta discrepancia entre fallos judiciales, el sector de asilo y migración busca elevar el asunto a la más alta instancia judicial administrativa, el Consejo de Estado (Raad van State), para que dicte una sentencia definitiva."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién afecta?",
+       "paragraphs": [],
+       "bullets": [
+        "A los solicitantes de asilo en los Países Bajos que están esperando las resoluciones del IND sobre sus expedientes."
+       ]
+      },
+      {
+       "heading": "Información adicional",
+       "paragraphs": [],
+       "bullets": [
+        "El parlamento neerlandés aprobó a mediados de octubre eliminar las multas coercitivas por retraso de la Ley de Extranjería (Vreemdelingenwet), ya que el IND estaba obligado a pagar casi 100 millones de euros en el primer semestre de este año debido a la gran acumulación de expedientes.",
+        "El portavoz del ministerio aclaró que el número de casos en los que los solicitantes reclaman estas multas se ha reducido a la mitad tras la decisión de eliminarlas."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Un tribunale dei Paesi Bassi conferma l'abolizione delle penali per i ritardi sulle richieste d'asilo",
+     "summary": "Un tribunale dei Paesi Bassi ha stabilito che il servizio di immigrazione (IND) non è tenuto a pagare sanzioni finanziarie per i ritardi nell'esame delle domande d'asilo. La sentenza contraddice una decisione precedente e il caso sarà sottoposto al più alto tribunale amministrativo per una decisione definitiva.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il tribunale di Haarlem ha stabilito che il Servizio per l'immigrazione e la naturalizzazione (IND) non deve pagare penalità di mora (dwangsommen) a due richiedenti asilo per i ritardi nella risposta alle loro pratiche. Questo provvedimento riguarda unicamente questi due casi.",
+        "La decisione è in contrasto con la sentenza emessa poche settimane prima dal tribunale di Amsterdam, secondo cui l'abolizione di queste penali priva i richiedenti asilo di uno strumento giuridico efficace per imporre allo Stato il rispetto dei termini di legge.",
+        "A causa di questo contrasto giurisprudenziale, il settore asilo e migrazione punta a portare la questione davanti alla massima autorità giudiziaria amministrativa, il Consiglio di Stato (Raad van State), per un pronunciamento definitivo."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I richiedenti asilo nei Paesi Bassi in attesa delle decisioni dell'IND sulle proprie pratiche."
+       ]
+      },
+      {
+       "heading": "Informazioni aggiuntive",
+       "paragraphs": [],
+       "bullets": [
+        "A metà ottobre il parlamento olandese ha approvato l'eliminazione delle penali per ritardo dalla legge sugli stranieri (Vreemdelingenwet), dato che l'IND è stato tenuto a pagare quasi 100 milioni di euro nella prima metà di quest'anno a causa del massiccio accumulo di pratiche arretrate.",
+        "Il portavoce del ministero ha chiarito che il numero di ricorsi con cui si richiedono queste penalità si è dimezzato dopo la decisione di abolirle."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Rechtbank in Nederland steunt afschaffing van dwangsommen bij asielaanvragen",
+     "summary": "Een rechtbank in Nederland heeft geoordeeld dat de Immigratie- en Naturalisatiedienst (IND) geen dwangsommen hoeft te betalen voor vertragingen bij het behandelen van asielaanvragen. Deze uitspraak staat haaks op een eerdere uitspraak; de zaak wordt voorgelegd aan de hoogste bestuursrechter voor een definitief oordeel.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De rechtbank Haarlem heeft geoordeeld dat de Immigratie- en Naturalisatiedienst (IND) geen dwangsommen hoeft te betalen aan twee asielzoekers vanwege de vertraging bij het beslissen op hun dossiers. Deze uitspraak heeft uitsluitend betrekking op deze twee zaken.",
+        "Deze uitspraak druist in tegen een oordeel dat enkele weken eerder werd uitgesproken door de rechtbank Amsterdam. Die oordeelde juist dat het afschaffen van deze dwangsommen asielzoekers berooft van een effectief rechtsmiddel om de overheid te dwingen de wettelijke termijnen na te leven.",
+        "Vanwege deze tegenstrijdige rechtspraak wil de asiel- en migratiesector de zaak voorleggen aan de hoogste bestuursrechter, de Raad van State, om tot een definitief oordeel te komen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Asielzoekers in Nederland die wachten op beslissingen van de IND over hun dossiers."
+       ]
+      },
+      {
+       "heading": "Aanvullende informatie",
+       "paragraphs": [],
+       "bullets": [
+        "Het Nederlandse parlement stemde medio oktober in met het schrappen van dwangsommen uit de Vreemdelingenwet, omdat de IND in de eerste helft van dit jaar bijna 100 miljoen euro moest betalen door de enorme achterstand bij de afhandeling van dossiers.",
+        "De woordvoerder van het ministerie gaf aan dat het aantal zaken waarin dergelijke dwangsommen worden geëist na het besluit tot afschaffing is gehalveerd."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Gericht in den Niederlanden stützt Abschaffung von Zwangsgeldern bei Asylanträgen",
+     "summary": "Ein Gericht in den Niederlanden hat entschieden, dass der Einwanderungsdienst (IND) keine Zwangsgelder wegen verspäteter Entscheidungen über Asylanträge zahlen muss. Dieses Urteil widerspricht einer früheren Entscheidung; der Fall wird dem höchsten Verwaltungsgericht zur endgültigen Klärung vorgelegt.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Das Gericht in Haarlem hat entschieden, dass der Einwanderungs- und Einbürgerungsdienst (IND) an zwei Asylbewerber keine Zwangsgelder (dwangsommen) zahlen muss, weil sich die Bearbeitung ihrer Anträge verzögert hat. Das Urteil betrifft ausschließlich diese beiden Fälle.",
+        "Diese Entscheidung widerspricht einem Urteil des Gerichts Amsterdam von vor wenigen Wochen. Dieses sah in der Abschaffung der Zwangsgelder einen Entzug eines wirksamen Rechtsmittels für Asylbewerber, um den Staat zur Einhaltung der gesetzlichen Fristen anzuhalten.",
+        "Aufgrund dieser widersprüchlichen Rechtsprechung beabsichtigt der Asyl- und Migrationssektor, den Fall vor das höchste Verwaltungsgericht, den Staatsrat (Raad van State), zu bringen, um eine endgültige Entscheidung herbeizuführen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Asylbewerber in den Niederlanden, die auf Entscheidungen des IND zu ihren Anträgen warten."
+       ]
+      },
+      {
+       "heading": "Zusätzliche Informationen",
+       "paragraphs": [],
+       "bullets": [
+        "Das niederländische Parlament hatte Mitte Oktober der Streichung der Zwangsgelder aus dem Ausländergesetz (Vreemdelingenwet) zugestimmt, da der IND in der ersten Jahreshälfte wegen des massiven Antragsstaus fast 100 Millionen Euro zahlen musste.",
+        "Der Ministeriumssprecher stellte klar, dass sich die Zahl der Verfahren, in denen diese Zwangsgelder gefordert werden, nach dem Abschaffungsbeschluss halbiert hat."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Dutch court upholds abolition of delay penalties for asylum applications",
+     "summary": "A court in the Netherlands has ruled that the Immigration and Naturalisation Service (IND) is not required to pay financial penalties for delays in deciding on asylum applications. This ruling contradicts a previous judgment, and the case will be referred to the highest administrative court for a final ruling.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The court in Haarlem ruled that the Immigration and Naturalisation Service (IND) does not have to pay delay penalty payments (dwangsommen) to two asylum seekers because it was late in responding to their applications. This ruling applies only to these two specific cases.",
+        "This decision goes against a ruling issued a few weeks earlier by the Amsterdam court, which held that abolishing these penalties deprives asylum seekers of an effective legal remedy to compel the state to respect statutory deadlines.",
+        "Because of this conflict between court rulings, the asylum and migration sector is seeking to bring the case before the highest administrative judicial body, the Council of State (Raad van State), for a final decision."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Asylum seekers in the Netherlands waiting for decisions from the IND on their applications."
+       ]
+      },
+      {
+       "heading": "Additional information",
+       "paragraphs": [],
+       "bullets": [
+        "The Dutch parliament approved the removal of delay penalties from the Aliens Act (Vreemdelingenwet) in mid-October, as the IND was obligated to pay nearly 100 million euros in the first half of this year due to the massive backlog of files.",
+        "The ministry's spokesperson clarified that the number of cases in which applicants demand these penalty payments has dropped by half following the decision to abolish them."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "NL"
+   ],
+   "status": "media_only",
+   "image": "https://images.cdn.nos.nl/4/7/i/g/G/3/1SAxCzusaK2jHDdmHBg2awNu66zDUMN1Wnrbk44/291x802x2832x1593-1280x720.jpg",
+   "priority": 1,
+   "date": "2026-12-24T18:48:41.474Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "diza4oq5k8j",
    "title": "حقوق الكراء فإسبانيا: كل ما خاصك تعرف على الضمانة، مدة العقد، ومصاريف الوكالة",
