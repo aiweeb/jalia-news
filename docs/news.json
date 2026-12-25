@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T18:48:41.788Z",
- "count": 46,
+ "updatedAt": "2026-12-25T01:25:33.956Z",
+ "count": 47,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,306 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "682f09cbb9c6",
+   "title": "كندا تمدد تيسيرات تصريح العمل لمرشحي الأقاليم (PNP) حتى لـ 2027",
+   "summary": "قررت كندا تمديد تدبير مؤقت يتيح لمرشحي برنامج الترشيح الإقليمي (PNP) وأزواجهم التقديم على تصريح عمل من داخل البلاد دون الحاجة لانتظار وصل استلام طلب الإقامة الدائمة (AOR). هذا التسهيل سيبقى سارياً إلى غاية 31 دجنبر 2027.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "مددات سلطات الهجرة الكندية (IRCC) إجراء استثنائي كيمكّن الأجانب اللي قدموا طلب الإقامة الدائمة عبر برنامج الترشيح الإقليمي (PNP)، وكذا أزواجهم، من التقديم على تصاريح عمل (work permits) من داخل كندا بلا ما ينتظروا صدور وصل استلام الطلب (AOR).",
+      "هاد القرار كان مفروض يسالي فـ 31 دجنبر 2026، ولكن وزارة الهجرة قررات تمديد العمل بيه حتى لـ 31 دجنبر 2027 لتفادي انقطاع المتقدمين عن العمل بسبب التأخير فمعالجة ملفات الإقامة الدائمة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الأجانب المقيمون داخل كندا اللي قدموا على الإقامة الدائمة عبر برنامج (PNP) سواء العادي أو المرتبط بنظام (Express Entry).",
+      "أزواج أو شركاء المتقدمين الرئيسيين فـ (PNP) المؤهلون للحصول على تصريح عمل مفتوح.",
+      "الراغبون فتقديم طلب تصريح عمل تجسيري مفتوح (bridging open work permit) أو تصريح عمل مرتبط بمشغل محدد فحالة انتهت صلاحية الترشيح الإقليمي.",
+      "تنبيه: هاد التسهيل كينطبق حصرياً على الطلبات المقدمة من داخل كندا، أما التقديم من خارج كندا فكيبقى فيه وصل (AOR) شرطاً إجبارياً."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير كبديل لوصل (AOR)؟",
+     "paragraphs": [],
+     "bullets": [
+      "تقديم نسخة من البريد الإلكتروني كيثبت تأكيد إرسال طلب الإقامة الدائمة عبر البوابة الإلكترونية.",
+      "تقديم إثبات دفع الرسوم الخاصة بطلب الإقامة الدائمة.",
+      "يمكن لموظفي الهجرة الاعتماد على التأكيد المسجل فأنظمة (IRCC) مثل نظام (GCMS).",
+      "إذا كنتي استلمتي وصل (AOR) قبل تقديم طلب تصريح العمل، فخاصك تقدمو وجوباً وما عندكش الحق تستعمل الوثائق البديلة."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "31 دجنبر 2027: تاريخ انتهاء العمل بهذا الإجراء الاستثنائي ما لم تصدر تعليمات أخرى."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Le Canada prolonge les facilités de permis de travail pour les candidats des provinces (PNP) jusqu'en 2027",
+     "summary": "Le Canada a décidé de prolonger une mesure temporaire permettant aux candidats du Programme des candidats des provinces (PNP) et à leurs conjoints de demander un permis de travail depuis l'intérieur du pays sans attendre l'accusé de réception (AOR) de leur demande de résidence permanente. Cette mesure restera en vigueur jusqu'au 31 décembre 2027.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Les autorités canadiennes de l'immigration (IRCC) ont prolongé une mesure d'exception permettant aux ressortissants étrangers ayant présenté une demande de résidence permanente via le Programme des candidats des provinces (PNP), ainsi qu'à leurs conjoints, de demander un permis de travail depuis l'intérieur du Canada sans attendre la délivrance de l'accusé de réception (AOR).",
+        "Cette décision devait initialement prendre fin le 31 décembre 2026, mais le ministère de l'Immigration a décidé de la prolonger jusqu'au 31 décembre 2027 afin d'éviter toute interruption de travail pour les demandeurs en raison des délais de traitement des dossiers de résidence permanente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les ressortissants étrangers résidant au Canada qui ont présenté une demande de résidence permanente via le PNP (qu'il s'agisse de la voie classique ou liée au système Express Entry).",
+        "Les conjoints ou partenaires des demandeurs principaux du PNP éligibles à l'obtention d'un permis de travail ouvert.",
+        "Les personnes souhaitant demander un permis de travail ouvert de transition (bridging open work permit) ou un permis de travail lié à un employeur spécifique dans le cas où le certificat de désignation provinciale aurait expiré.",
+        "Avertissement : Cette facilité s'applique exclusivement aux demandes présentées depuis l'intérieur du Canada ; pour les demandes soumises depuis l'extérieur du Canada, l'accusé de réception (AOR) demeure une condition obligatoire."
+       ]
+      },
+      {
+       "heading": "Que faut-il fournir à la place de l'accusé de réception (AOR) ?",
+       "paragraphs": [],
+       "bullets": [
+        "Une copie de l'e-mail confirmant la transmission de la demande de résidence permanente via le portail en ligne.",
+        "Une preuve de paiement des frais relatifs à la demande de résidence permanente.",
+        "Les agents d'immigration peuvent s'appuyer sur la confirmation enregistrée dans les systèmes d'IRCC, comme le système GCMS.",
+        "Si vous avez reçu l'accusé de réception (AOR) avant de soumettre la demande de permis de travail, vous devez obligatoirement le fournir et vous n'avez pas le droit d'utiliser les documents de remplacement."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 décembre 2027 : Date d'expiration de cette mesure d'exception, sauf nouvelles instructions."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá amplía las facilidades de permiso de trabajo para candidatos provinciales (PNP) hasta 2027",
+     "summary": "Canadá ha decidido extender una medida temporal que permite a los candidatos del Programa de Nominación Provincial (PNP) y a sus cónyuges solicitar un permiso de trabajo desde el interior del país sin necesidad de esperar el acuse de recibo (AOR) de su solicitud de residencia permanente. Esta facilidad se mantendrá vigente hasta el 31 de diciembre de 2027.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Las autoridades de inmigración de Canadá (IRCC) han ampliado una medida excepcional que permite a los extranjeros que han presentado una solicitud de residencia permanente a través del Programa de Nominación Provincial (PNP), así como a sus cónyuges, solicitar permisos de trabajo desde dentro de Canadá sin esperar a que se emita el acuse de recibo (AOR).",
+        "Esta medida debía finalizar originalmente el 31 de diciembre de 2026, pero el Ministerio de Inmigración ha decidido prorrogar su aplicación hasta el 31 de diciembre de 2027 para evitar que los solicitantes sufran interrupciones laborales debido a los retrasos en el procesamiento de sus expedientes de residencia permanente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los extranjeros residentes en Canadá que hayan solicitado la residencia permanente a través del programa PNP (ya sea el ordinario o el vinculado al sistema Express Entry).",
+        "Los cónyuges o parejas de los solicitantes principales del PNP que sean elegibles para obtener un permiso de trabajo abierto.",
+        "Quienes deseen solicitar un permiso de trabajo abierto de transición (bridging open work permit) o un permiso de trabajo vinculado a un empleador específico en caso de que la nominación provincial haya expirado.",
+        "Aviso: Esta facilidad se aplica exclusivamente a las solicitudes presentadas desde el interior de Canadá; para las solicitudes enviadas desde el extranjero, el acuse de recibo (AOR) sigue siendo un requisito obligatorio."
+       ]
+      },
+      {
+       "heading": "¿Qué se debe presentar como alternativa al acuse de recibo (AOR)?",
+       "paragraphs": [],
+       "bullets": [
+        "Una copia del correo electrónico que confirme el envío de la solicitud de residencia permanente a través del portal en línea.",
+        "Un comprobante del pago de las tasas correspondientes a la solicitud de residencia permanente.",
+        "Los funcionarios de inmigración pueden recurrir a la confirmación registrada en los sistemas de IRCC, como el sistema GCMS.",
+        "Si ya ha recibido el acuse de recibo (AOR) antes de presentar la solicitud del permiso de trabajo, debe aportarlo obligatoriamente y no podrá utilizar los documentos alternativos."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 de diciembre de 2027: Fecha de finalización de esta medida excepcional, a menos que se emitan otras instrucciones."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Il Canada proroga le agevolazioni per il permesso di lavoro per i candidati provinciali (PNP) fino al 2027",
+     "summary": "Il Canada ha deciso di prorogare una misura temporanea che consente ai candidati del Provincial Nominee Program (PNP) e ai loro coniugi di richiedere un permesso di lavoro all'interno del paese senza dover attendere la ricevuta di presa in carico (AOR) della domanda di residenza permanente. Questa agevolazione rimarrà in vigore fino al 31 dicembre 2027.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Le autorità canadesi per l'immigrazione (IRCC) hanno prorogato una misura eccezionale che permette ai cittadini stranieri che hanno presentato domanda di residenza permanente tramite il Provincial Nominee Program (PNP), nonché ai loro coniugi, di richiedere un permesso di lavoro dall'interno del Canada senza attendere il rilascio della ricevuta di presa in carico (AOR).",
+        "Questo provvedimento doveva inizialmente concludersi il 31 dicembre 2026, ma il Ministero dell'Immigrazione ha deciso di estenderne la validità fino al 31 dicembre 2027 per evitare che i richiedenti debbano interrompere l'attività lavorativa a causa dei ritardi nell'elaborazione delle pratiche di residenza permanente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "I cittadini stranieri residenti in Canada che hanno richiesto la residenza permanente tramite il programma PNP (sia nella modalità ordinaria che in quella collegata al sistema Express Entry).",
+        "I coniugi o partner dei richiedenti principali del PNP idonei a ottenere un permesso di lavoro aperto.",
+        "Coloro che desiderano richiedere un permesso di lavoro aperto di transizione (bridging open work permit) o un permesso di lavoro legato a un datore di lavoro specifico qualora la nomina provinciale sia scaduta.",
+        "Avviso: Questa agevolazione si applica esclusivamente alle domande inviate dall'interno del Canada; per le domande inoltrate dall'estero, la ricevuta (AOR) rimane un requisito obbligatorio."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fornire in alternativa alla ricevuta (AOR)?",
+       "paragraphs": [],
+       "bullets": [
+        "Una copia dell'e-mail che conferma l'invio della domanda di residenza permanente tramite il portale online.",
+        "Una prova del pagamento dei diritti relativi alla domanda di residenza permanente.",
+        "Gli funzionari dell'immigrazione possono fare riferimento alla conferma registrata nei sistemi IRCC, come il sistema GCMS.",
+        "Se avete già ricevuto la ricevuta (AOR) prima di presentare la domanda di permesso di lavoro, siete tenuti a fornirla e non potete utilizzare i documenti alternativi."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "31 dicembre 2027: Data di scadenza di questa misura eccezionale, salvo diverse disposizioni."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada verlengt versoepelingen werkvergunning voor provinciale kandidaten (PNP) tot 2027",
+     "summary": "Canada heeft besloten een tijdelijke maatregel te verlengen waarmee kandidaten van het Provincial Nominee Program (PNP) en hun echtgenoten vanuit het land een werkvergunning kunnen aanvragen zonder te hoeven wachten op het ontvangstbewijs (AOR) van hun aanvraag voor permanent verblijf. Deze versoepeling blijft van kracht tot 31 december 2027.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Canadese immigratiediensten (IRCC) hebben een uitzonderlijke maatregel verlengd waarmee buitenlanders die een aanvraag voor permanent verblijf hebben ingediend via het Provincial Nominee Program (PNP), evenals hun echtgenoten, vanuit Canada een werkvergunning kunnen aanvragen zonder te wachten op de afgifte van het ontvangstbewijs (AOR).",
+        "Deze regeling zou oorspronkelijk aflopen op 31 december 2026, maar het ministerie van Immigratie heeft besloten de maatregel te verlengen tot 31 december 2027 om te voorkomen dat aanvragers zonder werk komen te zitten door vertragingen in de verwerking van hun dossier voor permanent verblijf."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt in aanmerking?",
+       "paragraphs": [],
+       "bullets": [
+        "Buitenlandse inwoners in Canada die permanent verblijf hebben aangevraagd via het PNP-programma (zowel de reguliere weg als via het Express Entry-systeem).",
+        "Echtgenoten of partners van de hoofdaanvragers binnen het PNP die in aanmerking komen voor een open werkvergunning.",
+        "Personen die een overbruggingswerkvergunning (bridging open work permit) of een werkvergunning gebonden aan een specifieke werkgever willen aanvragen indien de provinciale nominatie is verlopen.",
+        "Let op: Deze versoepeling geldt uitsluitend voor aanvragen die vanuit Canada worden ingediend. Bij aanvragen vanuit het buitenland blijft het ontvangstbewijs (AOR) een verplichte voorwaarde."
+       ]
+      },
+      {
+       "heading": "Wat moet u indienen als alternatief voor het ontvangstbewijs (AOR)?",
+       "paragraphs": [],
+       "bullets": [
+        "Een kopie van de e-mail waarin het verzenden van de aanvraag voor permanent verblijf via het online portaal wordt bevestigd.",
+        "Een betalingsbewijs van de kosten voor de aanvraag van permanent verblijf.",
+        "Immigratieambtenaren kunnen afgaan op de bevestiging die is geregistreerd in de systemen van IRCC, zoals het GCMS-systeem.",
+        "Als u het ontvangstbewijs (AOR) al heeft ontvangen voordat u de werkvergunningsaanvraag indient, bent u verplicht dit in te dienen en mag u geen gebruikmaken van de vervangende documenten."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "31 december 2027: Einddatum van deze uitzonderlijke maatregel, tenzij anders aangegeven."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada verlängert Erleichterungen bei der Arbeitserlaubnis für Provinz-Kandidaten (PNP) bis 2027",
+     "summary": "Kanada hat beschlossen, eine vorübergehende Maßnahme zu verlängern, die es Kandidaten des Provincial Nominee Program (PNP) und ihren Ehepartnern ermöglicht, eine Arbeitserlaubnis aus dem Inland zu beantragen, ohne auf die Eingangsbestätigung (AOR) ihres Antrags auf Daueraufenthalt zu warten. Diese Regelung gilt bis zum 31. Dezember 2027.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Die kanadischen Einwanderungsbehörden (IRCC) haben eine Ausnahmeregelung verlängert, die es ausländischen Staatsangehörigen, die einen Antrag auf Daueraufenthalt über das Provincial Nominee Program (PNP) gestellt haben, sowie ihren Ehepartnern ermöglicht, eine Arbeitserlaubnis von innerhalb Kanadas zu beantragen, ohne auf das Ausstellen der Eingangsbestätigung (AOR) warten zu müssen.",
+        "Diese Regelung sollte ursprünglich am 31. Dezember 2026 auslaufen, aber das Einwanderungsministerium hat entschieden, sie bis zum 31. Dezember 2027 zu verlängern, um zu verhindern, dass Antragsteller aufgrund von Verzögerungen bei der Bearbeitung ihrer Daueraufenthaltsakten ihre Beschäftigung unterbrechen müssen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Ausländische Einwohner in Kanada, die einen Antrag auf Daueraufenthalt über das PNP-Programm (entweder regulär oder gekoppelt an das Express Entry-System) gestellt haben.",
+        "Ehepartner oder Lebenspartner von Hauptantragstellern im PNP, die für eine offene Arbeitserlaubnis infrage kommen.",
+        "Personen, die eine Überbrückungs-Arbeitserlaubnis (bridging open work permit) oder eine an einen bestimmten Arbeitgeber gebundene Arbeitserlaubnis beantragen möchten, falls die Provinz-Nominierung abgelaufen ist.",
+        "Hinweis: Diese Erleichterung gilt ausschließlich für Anträge, die aus dem Inland gestellt werden; bei Anträgen aus dem Ausland bleibt die Eingangsbestätigung (AOR) eine zwingende Voraussetzung."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie anstelle der Eingangsbestätigung (AOR) einreichen?",
+       "paragraphs": [],
+       "bullets": [
+        "Eine Kopie der E-Mail, die die Übermittlung des Antrags auf Daueraufenthalt über das Online-Portal bestätigt.",
+        "Einen Nachweis über die Zahlung der Gebühren für den Antrag auf Daueraufenthalt.",
+        "Einwanderungsbeamte können sich auf die in den IRCC-Systemen (wie dem GCMS-System) registrierte Bestätigung stützen.",
+        "Wenn Sie die Eingangsbestätigung (AOR) vor der Einreichung des Antrags auf Arbeitserlaubnis erhalten haben, müssen Sie diese zwingend vorlegen und dürfen keine Ersatzdokumente verwenden."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "31. Dezember 2027: Ablaufdatum dieser Ausnahmeregelung, sofern keine weiteren Anweisungen ergehen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada extends work permit facilities for Provincial Nominee Program (PNP) candidates until 2027",
+     "summary": "Canada has decided to extend a temporary measure allowing Provincial Nominee Program (PNP) candidates and their spouses to apply for a work permit from within the country without needing to wait for the Acknowledgement of Receipt (AOR) of their permanent residence application. This facility will remain in effect until December 31, 2027.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Canadian immigration authorities (IRCC) have extended an exceptional measure allowing foreign nationals who submitted a permanent residence application through the Provincial Nominee Program (PNP), as well as their spouses, to apply for work permits from inside Canada without waiting for the Acknowledgement of Receipt (AOR) to be issued.",
+        "This measure was originally scheduled to end on December 31, 2026, but the Ministry of Immigration decided to extend its application until December 31, 2027, to prevent applicants from facing work interruptions caused by delays in processing permanent residence files."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Foreign residents inside Canada who applied for permanent residence through the PNP program (whether the base stream or linked to Express Entry).",
+        "Spouses or partners of principal PNP applicants who are eligible to obtain an open work permit.",
+        "Those wishing to apply for a bridging open work permit or an employer-specific work permit in case the provincial nomination has expired.",
+        "Notice: This facility applies exclusively to applications submitted from inside Canada; for applications submitted from outside Canada, the AOR remains a mandatory requirement."
+       ]
+      },
+      {
+       "heading": "What should you provide instead of the AOR?",
+       "paragraphs": [],
+       "bullets": [
+        "A copy of the email confirming the submission of the permanent residence application via the online portal.",
+        "Proof of payment of the fees related to the permanent residence application.",
+        "Immigration officers can rely on confirmation recorded in IRCC systems, such as the GCMS system.",
+        "If you received the AOR before submitting your work permit application, you are required to submit it and are not allowed to use alternative documents."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 31, 2027: Expiration date of this exceptional measure unless further instructions are issued."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "CA"
+   ],
+   "status": "official",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Canada-extends-measures-PNP.jpg",
+   "priority": 3,
+   "date": "2026-12-25T01:25:33.629Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "1803a01685a8",
    "title": "تقرير حقوقي يكشف عن وفيات واعتداءات ضد مهاجرين بسبتة ويطالب بالتحقيق",
