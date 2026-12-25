@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T10:42:07.276Z",
- "count": 48,
+ "updatedAt": "2026-12-25T18:51:05.738Z",
+ "count": 50,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,487 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "4eba08755894",
+   "title": "نيوبراونزويك فـ كندا كتوجه الدعوة لـ 627 عاملاً للهجرة والإقامة الدائمة",
+   "summary": "حسب تقارير إعلامية، وجهات مقاطعة نيوبراونزويك الكندية 627 دعوة فبرنامج الترشيح الإقليمي للهجرة بين 16 و18 دجنبر، بالإضافة لـ 34 دعوة فبرنامج هجرة المنطقة الأطلسية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، أعلنت مقاطعة نيوبراونزويك (New Brunswick) فـ كندا على نتائج سحوبات جديدة فبرنامج الترشيح الإقليمي (NBPNP)، فين وجهات 627 دعوة للعمال فمجموعة من القطاعات بحال البناء، الصحة، التعليم، التكنولوجيا، والتجارة.",
+      "كما تم اختيار 34 طلب فبرنامج الهجرة بالمنطقة الأطلسية (AIP) فسحب دار فـ 30 نونبر، باش يكملو الإجراءات ديال الحصول على الإقامة الدائمة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "مسار إكسبريس إنتري (Express Entry Stream): العمال اللي خدامين فـ نيوبراونزويك وقت كامل فمستويات مهنية محددة (TEER 0–3) لمدة 12 شهر على الأقل.",
+      "مسار العمال المهرة والخريجين (Skilled Worker Stream): الخريجين من مؤسسات المقاطعة أو العمال الأجانب اللي عايشين وخدامين تمة لمدة 6 أشهر على الأقل.",
+      "المبادرة الاستراتيجية للفرنكوفونيين (Strategic Initiative Stream): الأجانب الناطقين بالفرنسية اللي عندهم عقد عمل أو قراو فالمقاطعة، أو عندهم علاقات وروابط معتمدة بها.",
+      "برنامج الهجرة بالأطلسي (AIP): اللي عندهم عرض عمل من مشغل معتمد فإحدى مقاطعات كندا الأطلسية ووفاو بشروط اللغة والخبرة."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "إلا توصلتي بالدعوة، خاصك ترفق الطلب ديالك للحصول على الترشيح الإقليمي (nomination) أو التأييد (endorsement).",
+      "بعد الحصول على الترشيح، كتقدم طلب الإقامة الدائمة (Permanent residence) للحكومة الفيدرالية الكندية.",
+      "المرشحين المقيمين فـ كندا يقدروا يستافدو من رخصة عمل مؤقتة (bridging open work permit) باش يكملو الخدمة بين ما تدرس الطلب ديالهم."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Le Nouveau-Brunswick au Canada invite 627 travailleurs pour l'immigration et la résidence permanente",
+     "summary": "Selon des rapports médias, la province canadienne du Nouveau-Brunswick a envoyé 627 invitations dans le cadre du Programme des candidats de la province entre le 16 et le 18 décembre, en plus de 34 invitations dans le cadre du Programme d'immigration au Canada Atlantique.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médias, la province du Nouveau-Brunswick (New Brunswick) au Canada a annoncé les résultats de tirages au sort récents du Programme des candidats du Nouveau-Brunswick (NBPNP), en envoyant 627 invitations à des travailleurs dans plusieurs secteurs comme la construction, la santé, l'éducation, la technologie et le commerce.",
+        "De plus, 34 demandes ont été sélectionnées dans le cadre du Programme d'immigration au Canada Atlantique (AIP) lors d'un tirage effectué le 30 novembre, afin de finaliser les démarches d'obtention de la résidence permanente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Volet Entrée express (Express Entry Stream) : les travailleurs occupant un emploi à temps plein au Nouveau-Brunswick dans des catégories professionnelles spécifiques (TEER 0–3) depuis au moins 12 mois.",
+        "Volet Travailleurs qualifiés (Skilled Worker Stream) : les diplômés des établissements de la province ou les travailleurs étrangers qui y vivent et y travaillent depuis au moins 6 mois.",
+        "Volet Initiative stratégique pour les francophones (Strategic Initiative Stream) : les étrangers francophones titulaires d'une offre d'emploi, ayant étudié dans la province ou justifiant de liens reconnus avec celle-ci.",
+        "Programme d'immigration au Canada Atlantique (AIP) : les personnes détenant une offre d'emploi d'un employeur désigné dans l'une des provinces de l'Atlantique canadien et remplissant les conditions de langue et d'expérience."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Si vous avez reçu une invitation, vous devez soumettre votre demande pour obtenir la nomination provinciale (nomination) ou l'approbation (endorsement).",
+        "Après avoir obtenu la nomination, vous déposez une demande de résidence permanente (Permanent residence) auprès du gouvernement fédéral canadien.",
+        "Les candidats résidant au Canada peuvent bénéficier d'un permis de travail ouvert de transition (bridging open work permit) pour continuer à travailler pendant l'examen de leur dossier."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Nuevo Brunswick en Canadá invita a 627 trabajadores para inmigración y residencia permanente",
+     "summary": "Según informes de prensa, la provincia canadiense de Nuevo Brunswick envió 627 invitaciones en el marco del Programa de Nominación Provincial entre el 16 y el 18 de diciembre, además de 34 invitaciones en el Programa de Inmigración Atlántica.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según informes de prensa, la provincia de Nuevo Brunswick (New Brunswick) en Canadá anunció los resultados de nuevos sorteos del Programa de Nominación Provincial de Nuevo Brunswick (NBPNP), enviando 627 invitaciones a trabajadores de diversos sectores como la construcción, la salud, la educación, la tecnología y el comercio.",
+        "Asimismo, se seleccionaron 34 solicitudes en el marco del Programa de Inmigración Atlántica (AIP) en un sorteo realizado el 30 de noviembre, para completar los trámites de obtención de la residencia permanente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes son los afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Vía Express Entry (Express Entry Stream): trabajadores con empleo a tiempo completo en Nuevo Brunswick en niveles profesionales específicos (TEER 0–3) durante al menos 12 meses.",
+        "Vía de Trabajadores Cualificados (Skilled Worker Stream): graduados de instituciones de la provincia o trabajadores extranjeros que vivan y trabajen allí desde hace al menos 6 meses.",
+        "Vía Iniciativa Estratégica para Francófonos (Strategic Initiative Stream): extranjeros de habla francesa con oferta de trabajo, estudios en la provincia o lazos acreditados con la misma.",
+        "Programa de Inmigración Atlántica (AIP): personas con una oferta de empleo de un empleador designado en una de las provincias del Atlántico canadiense y que cumplan los requisitos de idioma y experiencia."
+       ]
+      },
+      {
+       "heading": "¿Qué hay que hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Si ha recibido una invitación, debe presentar su solicitud para obtener la nominación provincial (nomination) o el aval (endorsement).",
+        "Tras obtener la nominación, se presenta la solicitud de residencia permanente (Permanent residence) ante el gobierno federal canadiense.",
+        "Los candidatos residentes en Canadá pueden beneficiarse de un permiso de trabajo abierto de transición (bridging open work permit) para seguir trabajando mientras se examina su solicitud."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Il Nuovo Brunswick in Canada invita 627 lavoratori per immigrazione e residenza permanente",
+     "summary": "Secondo i media, la provincia canadese del Nuovo Brunswick ha inviato 627 inviti nell'ambito del Programma di Candidatura Provinciale tra il 16 e il 18 dicembre, oltre a 34 inviti nel Programma d'Immigrazione Atlantica.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo i media, la provincia del Nuovo Brunswick (New Brunswick) in Canada ha annunciato i risultati delle nuove estrazioni del Programma dei Candidati del Nuovo Brunswick (NBPNP), inviando 627 inviti a lavoratori in vari settori quali edilizia, sanità, istruzione, tecnologia e commercio.",
+        "Inoltre, 34 domande sono state selezionate nell'ambito del Programma d'Immigrazione Atlantica (AIP) in un'estrazione effettuata il 30 novembre, per completare le procedure di ottenimento della residenza permanente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "Percorso Express Entry (Express Entry Stream): lavoratori che lavorano a tempo pieno nel Nuovo Brunswick in livelli professionali specifici (TEER 0–3) da almeno 12 mesi.",
+        "Percorso Lavoratori Qualificati (Skilled Worker Stream): laureati di istituti della provincia o lavoratori stranieri che vivono e lavorano lì da almeno 6 mesi.",
+        "Percorso Iniziativa Strategica per i Francofoni (Strategic Initiative Stream): stranieri di lingua francese in possesso di un'offerta di lavoro, che hanno studiato nella provincia o con legami riconosciuti con essa.",
+        "Programma d'Immigrazione Atlantica (AIP): persone con un'offerta di lavoro da parte di un datore di lavoro designato in una delle province dell'Atlantico canadese e che soddisfano i requisiti linguistici e di esperienza."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Se avete ricevuto un invito, dovete inviare la domanda per ottenere la candidatura provinciale (nomination) o l'approvazione (endorsement).",
+        "Dopo aver ottenuto la candidatura, si presenta la domanda di residenza permanente (Permanent residence) al governo federale canadese.",
+        "I candidati residenti in Canada possono beneficiare di un permesso di lavoro aperto transitorio (bridging open work permit) per continuare a lavorare mentre la domanda viene esaminata."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "New Brunswick in Canada nodigt 627 werknemers uit voor immigratie en permanente residentie",
+     "summary": "Volgens mediarapporten heeft de Canadese provincie New Brunswick tussen 16 en 18 december 627 uitnodigingen verstuurd via het Provinciaal Nomineeprogramma, naast 34 uitnodigingen via het Atlantisch Immigratieprogramma.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediarapporten heeft de provincie New Brunswick in Canada de resultaten bekendgemaakt van nieuwe lotingen binnen het New Brunswick Provincial Nominee Program (NBPNP). Er werden 627 uitnodigingen verstuurd naar werknemers in verschillende sectoren zoals de bouw, gezondheidszorg, onderwijs, technologie en handel.",
+        "Daarnaast zijn er 34 aanvragen geselecteerd in het Atlantic Immigration Program (AIP) tijdens een loting op 30 november om de procedures voor het verkrijgen van permanente residentie af te ronden."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Voor wie geldt dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Express Entry-stroom (Express Entry Stream): werknemers die al ten minste 12 maanden voltijds werken in New Brunswick in specifieke beroepscategorieën (TEER 0–3).",
+        "Gekwalificeerde Werknemers-stroom (Skilled Worker Stream): afgestudeerden van onderwijsinstellingen in de provincie of buitenlandse werknemers die er al ten minste 6 maanden wonen en werken.",
+        "Strategisch Initiatief voor Franstaligen (Strategic Initiative Stream): Franstalige buitenlanders met een jobaanbod, een studieachtergrond in de provincie of erkende banden met New Brunswick.",
+        "Atlantisch Immigratieprogramma (AIP): personen met een jobaanbod van een erkende werkgever in een van de Atlantische provincies van Canada die voldoen aan de taal- en ervaringseisen."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Als u een uitnodiging heeft ontvangen, moet u uw aanvraag indienen om de provinciale nominatie (nomination) of goedkeuring (endorsement) te verkrijgen.",
+        "Na het behalen van de nominatie dient u de aanvraag voor permanente residentie (Permanent residence) in bij de Canadese federale overheid.",
+        "Kandidaten die in Canada verblijven, kunnen gebruikmaken van een overbruggingswerkvergunning (bridging open work permit) om te blijven werken terwijl hun dossier wordt onderzocht."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanadische Provinz New Brunswick lädt 627 Arbeitskräfte zur Zuwanderung und Daueraufenthalt ein",
+     "summary": "Medienberichten zufolge hat die kanadische Provinz New Brunswick zwischen dem 16. und 18. Dezember 627 Einladungen im Rahmen des Provinziellen Nominierungsprogramms sowie 34 Einladungen über das Atlantische Einwanderungsprogramm ausgestellt.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge hat die Provinz New Brunswick in Kanada die Ergebnisse neuer Ziehungen des New Brunswick Provincial Nominee Program (NBPNP) bekannt gegeben. Dabei wurden 627 Einladungen an Arbeitskräfte in verschiedenen Branchen wie Bauwesen, Gesundheit, Bildung, Technologie und Handel verschickt.",
+        "Zudem wurden bei einer Ziehung am 30. November 34 Anträge im Rahmen des Atlantischen Einwanderungsprogramms (AIP) ausgewählt, um die Verfahren zum Erhalt eines Daueraufenthalts abzuschließen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Express Entry-Sparte (Express Entry Stream): Arbeitskräfte, die seit mindestens 12 Monaten Vollzeit in New Brunswick in bestimmten Berufskategorien (TEER 0–3) tätig sind.",
+        "Fachkräfte-Sparte (Skilled Worker Stream): Absolventen von Bildungseinrichtungen der Provinz oder ausländische Arbeitskräfte, die seit mindestens 6 Monaten dort leben und arbeiten.",
+        "Strategische Initiative für Francophone (Strategic Initiative Stream): Französischsprachige Ausländer mit einem Stellenangebot, einem Studium in der Provinz oder anerkannten Verbindungen zu dieser.",
+        "Atlantisches Einwanderungsprogramm (AIP): Personen mit einem Stellenangebot eines anerkannten Arbeitgebers in einer der kanadischen Atlantikprovinzen, die die Sprach- und Berufserfahrungsanforderungen erfüllen."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Wenn Sie eine Einladung erhalten haben, müssen Sie Ihren Antrag einreichen, um die provinzielle Nominierung (nomination) oder Bestätigung (endorsement) zu erhalten.",
+        "Nach Erhalt der Nominierung beantragen Sie den Daueraufenthalt (Permanent residence) bei der kanadischen Bundesregierung.",
+        "In Kanada ansässige Bewerber können eine Überbrückungsarbeitserlaubnis (bridging open work permit) in Anspruch nehmen, um weiterzuarbeiten, während ihr Antrag geprüft wird."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada's New Brunswick Invites 627 Workers for Immigration and Permanent Residence",
+     "summary": "According to media reports, the Canadian province of New Brunswick issued 627 invitations through its Provincial Nominee Program between December 16 and 18, in addition to 34 invitations under the Atlantic Immigration Program.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the province of New Brunswick in Canada announced the results of new draws under the New Brunswick Provincial Nominee Program (NBPNP), issuing 627 invitations to workers across several sectors including construction, healthcare, education, technology, and trade.",
+        "Additionally, 34 applications were selected under the Atlantic Immigration Program (AIP) in a draw held on November 30 to complete the steps for obtaining permanent residence."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible?",
+       "paragraphs": [],
+       "bullets": [
+        "Express Entry Stream: Workers currently working full-time in New Brunswick in specified professional levels (TEER 0–3) for at least 12 months.",
+        "Skilled Worker Stream: Graduates from provincial institutions or foreign workers living and working there for at least 6 months.",
+        "Strategic Initiative Stream for Francophones: French-speaking foreigners who hold a job offer, studied in the province, or have recognized ties to it.",
+        "Atlantic Immigration Program (AIP): Individuals with a job offer from a designated employer in one of Canada's Atlantic provinces who meet the language and work experience requirements."
+       ]
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [],
+       "bullets": [
+        "If you received an invitation, you must submit your application to obtain provincial nomination or endorsement.",
+        "After receiving the nomination, you submit an application for permanent residence (Permanent residence) to the Canadian federal government.",
+        "Candidates residing in Canada can benefit from a bridging open work permit to continue working while their application is being processed."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/NEW-BRUNSWICK-DRAWS-627.jpg",
+   "priority": 2,
+   "date": "2026-12-25T18:49:41.129Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "007193a4ee12",
+   "title": "شنو كيعني حرف Z فـ \"الكوديتشي فيسكالي\" (Codice Fiscale) فـ إيطاليا؟",
+   "summary": "حرف Z فـ الرقم الضريبي الإيطالي كيبين أن الشخص تزاد خارج إيطاليا وماكيعنيش الجنسية ديالو. كاينين أرقام خاصة بكل دولة، والمغرب عنده الرمز Z330.",
+   "sections": [
+    {
+     "heading": "شنو خاصك تعرف؟",
+     "paragraphs": [
+      "فـ إيطاليا، الأرقام والحروف اللي فـ \"الكوديتشي فيسكالي\" (Codice Fiscale) عندها معنى. من الحرف 12 حتى لـ 15، الناس اللي تزادو فـ الخارج كيكون عندهم حرف Z متبوع بثلاثة د الأرقام كتمثل دولة الإزدياد.",
+      "هاد الرمز كيدل غير على البلاصة اللي تزاد فيها الشخص وماشي على الجنسية ديالو. يعني حتى إلا خديتي الجنسية الإيطالية، كيبقى عندك نفس الرمز اللي تزاديتي بيه."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "تفاصيل الرموز وكيفاش كتقرا",
+     "paragraphs": [],
+     "bullets": [
+      "الرقم الأول بعد حرف Z كيدل على القارة: 1 لأوروبا، 2 لآسيا، و3 لإفريقيا.",
+      "رمز المغرب فـ الكوديتشي فيسكالي هو Z330.",
+      "الكود الموقت اللي فيه غير الأرقام كيتعطى من طرف شباك الهجرة (Sportello Unico per l’Immigrazione).",
+      "الكود النهائي كيتسلم من الكويستورا (Questura) مع بطاقة الإقامة (permesso di soggiorno)."
+     ]
+    },
+    {
+     "heading": "تنبيه مهم",
+     "paragraphs": [],
+     "bullets": [
+      "المواقع اللي كتحسب الكوديتشي فيسكالي فـ الأنترنيت ماعندها حتى شي قيمة رسمية.",
+      "الرمز الرسمي والوحيد هو اللي كتعطيه مصلحة الضرائب (Agenzia delle Entrate)."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Que signifie la lettre Z dans le « Codice Fiscale » en Italie ?",
+     "summary": "La lettre Z dans le numéro fiscal italien indique qu'une personne est née hors d'Italie et ne concerne pas sa nationalité. Chaque pays a des chiffres spécifiques, et le Maroc possède le code Z330.",
+     "sections": [
+      {
+       "heading": "Ce que vous devez savoir",
+       "paragraphs": [
+        "En Italie, les chiffres et les lettres du « Codice Fiscale » ont une signification précise. De la 12e à la 15e position, les personnes nées à l'étranger ont la lettre Z suivie de trois chiffres représentant leur pays de naissance.",
+        "Ce code indique uniquement le lieu de naissance de la personne et non sa nationalité. Même si vous obtenez la nationalité italienne, le code attribué à votre naissance reste inchangé."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Détails des codes et lecture",
+       "paragraphs": [],
+       "bullets": [
+        "Le premier chiffre après la lettre Z indique le continent : 1 pour l'Europe, 2 pour l'Asie et 3 pour l'Afrique.",
+        "Le code du Maroc dans le Codice Fiscale est Z330.",
+        "Le code temporaire composé uniquement de chiffres est délivré par le guichet unique pour l'immigration (Sportello Unico per l’Immigrazione).",
+        "Le code définitif est délivré par la préfecture de police (Questura) avec le titre de séjour (permesso di soggiorno)."
+       ]
+      },
+      {
+       "heading": "Avertissement important",
+       "paragraphs": [],
+       "bullets": [
+        "Les sites web qui calculent le Codice Fiscale en ligne n'ont aucune valeur officielle.",
+        "Le seul code officiel est celui délivré par l'administration fiscale (Agenzia delle Entrate)."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "¿Qué significa la letra Z en el \"Codice Fiscale\" en Italia?",
+     "summary": "La letra Z en el número fiscal italiano indica que la persona nació fuera de Italia y no guarda relación con su nacionalidad. Hay números específicos para cada país, y el código de Marruecos es Z330.",
+     "sections": [
+      {
+       "heading": "Lo que debes saber",
+       "paragraphs": [
+        "En Italia, los números y letras del \"Codice Fiscale\" tienen un significado específico. Del carácter 12 al 15, las personas nacidas en el extranjero tienen la letra Z seguida de tres dígitos que representan el país de nacimiento.",
+        "Este código indica únicamente el lugar de nacimiento y no la nacionalidad. Por tanto, aunque obtengas la nacionalidad italiana, mantendrás el mismo código asignado al nacer."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Detalles de los códigos y cómo se leen",
+       "paragraphs": [],
+       "bullets": [
+        "El primer dígito después de la letra Z indica el continente: 1 para Europa, 2 para Asia y 3 para África.",
+        "El código de Marruecos en el Codice Fiscale es Z330.",
+        "El código temporal compuesto solo por números lo emite la oficina de extranjería (Sportello Unico per l’Immigrazione).",
+        "El código definitivo lo entrega la Questura junto con el permiso de residencia (permesso di soggiorno)."
+       ]
+      },
+      {
+       "heading": "Aviso importante",
+       "paragraphs": [],
+       "bullets": [
+        "Los sitios web que calculan el Codice Fiscale en internet no tienen valor oficial.",
+        "El único código oficial es el emitido por la Agencia Tributaria (Agenzia delle Entrate)."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Cosa significa la lettera Z nel \"Codice Fiscale\" in Italia?",
+     "summary": "La lettera Z nel codice fiscale italiano indica che la persona è nata fuori dall'Italia e non riguarda la sua nazionalità. Esistono codici specifici per ogni paese e il Marocco ha il codice Z330.",
+     "sections": [
+      {
+       "heading": "Cosa c'è da sapere",
+       "paragraphs": [
+        "In Italia, i numeri e le lettere del \"Codice Fiscale\" hanno un significato ben preciso. Dal 12° al 15° carattere, le persone nate all'estero presentano la lettera Z seguita da tre cifre che rappresentano il paese di nascita.",
+        "Questo codice indica solo il luogo di nascita della persona e non la sua nazionalità. Di conseguenza, anche se si acquisisce la cittadinanza italiana, si conserva lo stesso codice attribuito alla nascita."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Dettagli dei codici e come si leggono",
+       "paragraphs": [],
+       "bullets": [
+        "La prima cifra dopo la lettera Z indica il continente: 1 per l'Europa, 2 per l'Asia e 3 per l'Africa.",
+        "Il codice del Marocco nel Codice Fiscale è Z330.",
+        "Il codice provvisorio composto da sole cifre viene rilasciato dallo Sportello Unico per l’Immigrazione.",
+        "Il codice definitivo viene consegnato dalla Questura insieme al permesso di soggiorno."
+       ]
+      },
+      {
+       "heading": "Avviso importante",
+       "paragraphs": [],
+       "bullets": [
+        "I siti internet che calcolano il Codice Fiscale online non hanno alcun valore ufficiale.",
+        "L'unico codice ufficiale è quello rilasciato dall'Agenzia delle Entrate."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Wat betekent de letter Z in de \"Codice Fiscale\" in Italië?",
+     "summary": "De letter Z in het Italiaanse belastingnummer geeft aan dat de persoon buiten Italië is geboren en heeft niets te maken met diens nationaliteit. Er zijn specifieke nummers voor elk land, en Marokko heeft de code Z330.",
+     "sections": [
+      {
+       "heading": "Wat u moet weten",
+       "paragraphs": [
+        "In Italië hebben de cijfers en letters in de \"Codice Fiscale\" een specifieke betekenis. Van het 12e tot het 15e teken hebben mensen die in het buitenland zijn geboren de letter Z, gevolgd door drie cijfers die het geboorteland vertegenwoordigen.",
+        "Deze code geeft enkel de geboorteplaats aan en niet de nationaliteit. Zelfs als u de Italiaanse nationaliteit verkrijgt, behoudt u dezelfde code die u bij uw geboorte is toegewezen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details van de codes en hoe ze te lezen",
+       "paragraphs": [],
+       "bullets": [
+        "Het eerste cijfer na de letter Z geeft het continent aan: 1 voor Europa, 2 voor Azië en 3 voor Afrika.",
+        "De code voor Marokko in de Codice Fiscale is Z330.",
+        "De tijdelijke code die alleen uit cijfers bestaat, wordt afgegeven door het immigratieloket (Sportello Unico per l’Immigrazione).",
+        "De definitieve code wordt verstrekt door de Questura samen met de verblijfsvergunning (permesso di soggiorno)."
+       ]
+      },
+      {
+       "heading": "Belangrijke waarschuwing",
+       "paragraphs": [],
+       "bullets": [
+        "Websites die de Codice Fiscale online berekenen, hebben geen enkele officiële waarde.",
+        "De enige officiële code is de code die wordt afgegeven door de belastingdienst (Agenzia delle Entrate)."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Was bedeutet der Buchstabe Z in der \"Codice Fiscale\" in Italien?",
+     "summary": "Der Buchstabe Z in der italienischen Steuernummer zeigt an, dass die Person außerhalb Italiens geboren wurde, und bezieht sich nicht auf ihre Staatsangehörigkeit. Es gibt spezifische Nummern für jedes Land, und Marokko hat den Code Z330.",
+     "sections": [
+      {
+       "heading": "Was Sie wissen müssen",
+       "paragraphs": [
+        "In Italien haben die Zahlen und Buchstaben in der \"Codice Fiscale\" eine genaue Bedeutung. An den Stellen 12 bis 15 haben Personen, die im Ausland geboren wurden, den Buchstaben Z gefolgt von drei Ziffern, die das Geburtsland darstellen.",
+        "Dieser Code zeigt nur den Geburtsort der Person an und nicht ihre Staatsangehörigkeit. Selbst wenn Sie die italienische Staatsbürgerschaft annehmen, behalten Sie denselben Code, der Ihnen bei der Geburt zugewiesen wurde."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details zu den Codes und wie man sie liest",
+       "paragraphs": [],
+       "bullets": [
+        "Die erste Ziffer nach dem Buchstaben Z steht für den Kontinent: 1 für Europa, 2 für Asien und 3 für Afrika.",
+        "Der Code für Marokko in der Codice Fiscale lautet Z330.",
+        "Der vorläufige Code, der nur aus Zahlen besteht, wird vom Einwanderungsbüro (Sportello Unico per l’Immigrazione) ausgestellt.",
+        "Der endgültige Code wird von der Questura zusammen mit der Aufenthaltserlaubnis (permesso di soggiorno) ausgehändigt."
+       ]
+      },
+      {
+       "heading": "Wichtiger Hinweis",
+       "paragraphs": [],
+       "bullets": [
+        "Websites, die die Codice Fiscale online berechnen, haben keinerlei offiziellen Wert.",
+        "Der einzige offizielle Code ist der von der Finanzbehörde (Agenzia delle Entrate) ausgestellte."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "What does the letter Z mean in the \"Codice Fiscale\" in Italy?",
+     "summary": "The letter Z in the Italian tax identification number indicates that a person was born outside Italy and does not signify their nationality. There are specific numbers for each country, and Morocco has the code Z330.",
+     "sections": [
+      {
+       "heading": "What you need to know",
+       "paragraphs": [
+        "In Italy, the numbers and letters in the \"Codice Fiscale\" have specific meanings. From characters 12 to 15, people born abroad have the letter Z followed by three digits representing their country of birth.",
+        "This code only indicates the person's place of birth and not their nationality. Even if you acquire Italian citizenship, you keep the same code assigned to you based on your birthplace."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Code details and how to read them",
+       "paragraphs": [],
+       "bullets": [
+        "The first digit after the letter Z indicates the continent: 1 for Europe, 2 for Asia, and 3 for Africa.",
+        "Morocco's code in the Codice Fiscale is Z330.",
+        "The temporary code consisting only of numbers is issued by the immigration desk (Sportello Unico per l’Immigrazione).",
+        "The final code is delivered by the Questura along with the residence permit (permesso di soggiorno)."
+       ]
+      },
+      {
+       "heading": "Important warning",
+       "paragraphs": [],
+       "bullets": [
+        "Websites that calculate the Codice Fiscale online have no official value.",
+        "The only official code is the one issued by the tax agency (Agenzia delle Entrate)."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "tax",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/z-codice-fiscale-paese-di-nascita.jpg",
+   "priority": 1,
+   "date": "2026-12-25T18:51:05.460Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "25e91649081c",
    "title": "القضاء الأمريكي كيمنع مؤقتا إخفاء بلايص احتجاز المهاجرين",
