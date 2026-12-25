@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T01:25:33.956Z",
- "count": 47,
+ "updatedAt": "2026-12-25T10:42:07.276Z",
+ "count": 48,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,173 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "25e91649081c",
+   "title": "القضاء الأمريكي كيمنع مؤقتا إخفاء بلايص احتجاز المهاجرين",
+   "summary": "قاضية اتحادية فـ أمريكا أصدرات أمر مؤقت كيمنع إخفاء أماكن احتجاز المهاجرين غير النظاميين من قاعدة البيانات العامة. هاد القرار جا بعدما تبين بلي هاد الإجراء كيعرقل تواصل المحتجزين مع المحامين وعائلاتهم.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، أصدرات القاضية الاتحادية فـ بوسطن أمر مؤقت كيوقف قرار إدارة الرئيس الأمريكي اللي كيهدف لإخفاء أماكن احتجاز المهاجرين غير النظاميين من قاعدة البيانات المتاحة للعموم.",
+      "وضحات القاضية بلي هاد السياسة خلات من الصعيب على الناس المحتجزين يتواصلو مع عائلاتهم أو المحامين ديالهم، وأشارت ل أن المنظمات غير الربحية اللي كتقدم المساعدة القانونية للمهاجرين غالباً غادي تربح الدعوى القضائية اللي رفعتها ضد هاد الإجراء."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المهاجرون غير النظاميين اللي كيتعرضو للاحتجاز فـ الولايات المتحدة الأمريكية.",
+      "عائلات المحتجزين والجمعيات اللي كتوفر الخدمات والمساعدة القانونية للمهاجرين."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "La justice américaine interdit temporairement de masquer les lieux de rétention des migrants",
+     "summary": "Une juge fédérale aux États-Unis a rendu une ordonnance temporaire interdisant de masquer les lieux de rétention des migrants en situation irrégulière dans la base de données publique. Cette décision intervient après qu'il a été constaté que cette mesure entrave la communication des détenus avec leurs avocats et leurs familles.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des médias, la juge fédérale de Boston a rendu une ordonnance temporaire suspendant la décision de l'administration du président américain visant à masquer les lieux de rétention des migrants en situation irrégulière de la base de données accessible au public.",
+        "La juge a expliqué que cette politique a rendu difficile la communication des personnes détenues avec leurs familles ou leurs avocats, soulignant que les organisations à but non lucratif fournissant une assistance juridique aux migrants l'emporteront très probablement dans le recours en justice qu'elles ont intenté contre cette mesure."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les migrants en situation irrégulière faisant l'objet d'une rétention aux États-Unis.",
+        "Les familles des personnes détenues et les associations fournissant des services et une assistance juridique aux migrants."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "La justicia estadounidense prohíbe temporalmente ocultar los lugares de detención de migrantes",
+     "summary": "Una jueza federal en Estados Unidos dictó una orden temporal que prohíbe ocultar los lugares de detención de migrantes en situación irregular en la base de datos pública. Esta decisión llega tras comprobarse que esta medida dificulta el contacto de los detenidos con sus abogados y familias.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según medios de comunicación, la jueza federal de Boston emitió una orden temporal que suspende la decisión de la administración del presidente estadounidense destinada a ocultar los lugares de detención de migrantes en situación irregular de la base de datos pública.",
+        "La jueza aclaró que esta política dificultó que las personas detenidas se comunicaran con sus familias o abogados, señalando que es muy probable que las organizaciones sin fines de lucro que brindan asistencia legal a los migrantes ganen la demanda que presentaron contra esta medida."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los migrantes en situación irregular sometidos a detención en los Estados Unidos.",
+        "Las familias de los detenidos y las asociaciones que prestan servicios y asistencia legal a los migrantes."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "La giustizia americana vieta temporaneamente di nascondere i luoghi di detenzione dei migranti",
+     "summary": "Una giudice federale negli Stati Uniti ha emesso un ordine temporaneo che vieta di nascondere i luoghi di detenzione dei migranti in situazione irregolare dal database pubblico. Questa decisione arriva dopo che si è constatato che tale misura ostacola la comunicazione dei detenuti con i loro avvocati e famiglie.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo fonti di stampa, la giudice federale di Boston ha emesso un ordine temporaneo che sospende la decisione dell'amministrazione del presidente americano volta a nascondere i luoghi di detenzione dei migranti in situazione irregolare dal database accessibile al pubblico.",
+        "La giudice ha chiarito che questa politica ha reso difficile per le persone detenute comunicare con le proprie famiglie o i propri avvocati, sottolineando che è molto probabile che le organizzazioni no-profit che forniscono assistenza legale ai migranti vincano la causa legale intentata contro questa misura."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I migranti in situazione irregolare soggetti a detenzione negli Stati Uniti.",
+        "Le famiglie dei detenuti e le associazioni che forniscono servizi e assistenza legale ai migranti."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Amerikaanse rechter verbiedt tijdelijk het verbergen van detentielocaties voor migranten",
+     "summary": "Een federale rechter in de VS heeft een tijdelijk bevel uitgevaardigd dat verbiedt om detentielocaties voor onregelmatige migranten in de openbare database te verbergen. Dit besluit komt nadat bleek dat deze maatregel het contact van gedetineerden met hun advocaten en families belemmert.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediarapporten heeft de federale rechter in Boston een tijdelijk bevel uitgevaardigd dat het besluit van de Amerikaanse administratie opschort om detentielocaties voor onregelmatige migranten te verbergen in de voor het publiek toegankelijke database.",
+        "De rechter legde uit dat dit beleid het voor gedetineerden moeilijk maakte om te communiceren met hun families of advocaten, en merkte op dat non-profitorganisaties die juridische bijstand verlenen aan migranten de rechtszaak die ze tegen deze maatregel hebben aangespannen waarschijnlijk zullen winnen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Onregelmatige migranten die in de Verenigde Staten worden vastgehouden.",
+        "Families van gedetineerden en organisaties die diensten en juridische bijstand verlenen aan migranten."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "US-Justiz verbietet vorübergehend das Verbergen von Migranten-Haftorten",
+     "summary": "Eine Bundesrichterin in den USA hat eine einstweilige Anordnung erlassen, die das Verbergen von Haftorten unregelmäßiger Migranten in der öffentlichen Datenbank verbietet. Diese Entscheidung erging, nachdem festgestellt wurde, dass diese Maßnahme die Kommunikation der Inhaftierten mit ihren Anwälten und Familien behindert.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge hat die Bundesrichterin in Boston eine einstweilige Anordnung erlassen, die den Beschluss der US-Präsidentenverwaltung aussetzt, Haftorte von unregelmäßigen Migranten aus der öffentlich zugänglichen Datenbank auszublenden.",
+        "Die Richterin stellte klar, dass diese Politik es den festgenommenen Personen erschwert hat, mit ihren Familien oder Anwälten zu kommunizieren, und wies darauf hin, dass gemeinnützige Organisationen, die Migranten rechtliche Unterstützung bieten, die gegen diese Maßnahme eingereichte Klage sehr wahrscheinlich gewinnen werden."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Unregelmäßige Migranten, die in den Vereinigten Staaten festgenommen werden.",
+        "Familien der Inhaftierten sowie Verbände, die Dienstleistungen und rechtliche Unterstützung für Migranten bereitstellen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "US Court Temporarily Bars Hiding Migrant Detention Locations",
+     "summary": "A federal judge in the US issued a temporary order prohibiting the concealment of irregular migrants' detention locations from the public database. This decision came after it was found that this measure obstructs detainees' communication with their lawyers and families.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the federal judge in Boston issued a temporary order suspending the US president's administration decision aimed at hiding irregular migrants' detention locations from the publicly accessible database.",
+        "The judge explained that this policy made it difficult for detained people to communicate with their families or lawyers, pointing out that non-profit organizations providing legal assistance to migrants are likely to win the lawsuit filed against this measure."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Irregular migrants subject to detention in the United States.",
+        "Families of detainees and associations providing services and legal assistance to migrants."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "borders",
+   "countries": [
+    "US"
+   ],
+   "status": "media_only",
+   "image": null,
+   "priority": 2,
+   "date": "2026-12-25T10:42:06.752Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "682f09cbb9c6",
    "title": "كندا تمدد تيسيرات تصريح العمل لمرشحي الأقاليم (PNP) حتى لـ 2027",
