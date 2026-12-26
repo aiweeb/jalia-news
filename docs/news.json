@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T10:06:46.525Z",
- "count": 51,
+ "updatedAt": "2026-12-26T17:48:55.917Z",
+ "count": 54,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,801 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "20abe3683ecb",
+   "title": "القضاء الفرنسي ينصف مغاربة ويثبت أهمية الاندماج والأسرة للحصول على الإقامة",
+   "summary": "حسب تقارير إعلامية وباقي ماتأكدش رسمياً، ألغت محكمتان إداريتان بفرنسا قرارات رفض تسوية الوضعية لمواطنين مغاربة، واعتبرت أن الاندماج المهني والاجتماعي والحياة الأسرية عوامل حاسمة. وألزمت الأحكام السلطات المحلية بإعادة دراسة الملفات أو تسليم بطاقات الإقامة (titre de séjour) للمعنيين فآجال محددة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "أنصفت محكمتان إداريتان بكل من نانت (Nantes) وكاين (Caen) مواطنين مغاربة ففضيتين منفصلتين، بعدما ألغت قرارات الإدارة الفرنسية اللي رفضات تسوية وضعيتهم القانونية.",
+      "استند القضاء الإداري فالحكمين على ضرورة مراعاة الحق فالحياة الأسرية، إضافة لمؤشرات الاندماج الاجتماعي والمهني، واعتبر أن رفض الإقامة فبعض الحالات كيشكل تدخلا غير متناسب فالحياة الخاصة والعائلية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "تفاصيل الحالات اللي ينصفها القضاء",
+     "paragraphs": [],
+     "bullets": [
+      "حالة الأب بمدينة نانت: ألغت محكمة الاستئناف الإدارية رفض منح تصريح الإقامة لأب مغربي، حيت أثبتت التقارير انتظام زياراته لطفليه ومساهمته فنفقاتهم، إضافة لتوفره على عرض عمل دائم (CDI) فمجال النجارة.",
+      "حالة الزوجين بمدينة كاين: ألغت المحكمة الإدارية قرار رفض إقامة زوجين مغربيين، بعين الاعتبار عمل الزوج كنادل بعقد غير محدد المدة (CDI) منذ سنة 2019، ومساهمة الزوجة فأنشطة تطوعية، وتمدرس بناتهما."
+     ]
+    },
+    {
+     "heading": "شنو خاصك تستفد من هاد الأحكام؟",
+     "paragraphs": [],
+     "bullets": [
+      "الاندماج المهني (عقود العمل أو وعود التوظيف) كيعزز موقف الملفات أمام القضاء الإداري.",
+      "المصلحة الفضلى للأطفال والاستقرار الأسري والأنشطة التطوعية والاجتماعية كتمثل أدلة قوية على الاندماج."
+     ]
+    },
+    {
+     "heading": "آجال وأوامر المحاكم للسلطات",
+     "paragraphs": [],
+     "bullets": [
+      "أجل شهر واحد: أمرت بيه محكمة نانت سلطات إقليم (Loire-Atlantique) باش تعاود دراسة ملف الأب المغربي.",
+      "أجل شهرين: أمرت بيه محكمة كاين السلطات المعنية باش تسلم وثائق الإقامة للزوجين."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "La justice française donne raison à des Marocains et confirme l'importance de l'intégration et de la famille pour l'obtention du titre de séjour",
+     "summary": "Selon des informations médiatiques non encore confirmées officiellement, deux tribunaux administratifs en France ont annulé des décisions de refus de régularisation de la situation de citoyens marocains, estimant que l'intégration professionnelle et sociale ainsi que la vie familiale sont des facteurs déterminants. Les jugements ont obligé les autorités locales à réexaminer les dossiers ou à délivrer des cartes de séjour (titre de séjour) dans des délais précis.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Deux tribunaux administratifs à Nantes et à Caen ont donné raison à des citoyens marocains dans deux affaires distinctes, après l'annulation des décisions de l'administration française refusant la régularisation de leur situation juridique.",
+        "La justice administrative s'est basée dans les deux jugements sur la nécessité de prendre en compte le droit à la vie familiale, en plus des indicateurs d'intégration sociale et professionnelle, estimant que le refus de séjour dans certains cas constitue une ingérence disproportionnée dans la vie privée et familiale."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Détails des cas tranchés par la justice",
+       "paragraphs": [],
+       "bullets": [
+        "Le cas du père à Nantes : La cour administrative d'appel a annulé le refus de délivrer un titre de séjour à un père marocain, les rapports ayant prouvé la régularité de ses visites à ses deux enfants et sa contribution à leurs dépenses, en plus de disposer d'une offre d'emploi permanent (CDI) dans la menuiserie.",
+        "Le cas du couple à Caen : Le tribunal administratif a annulé la décision de refus de séjour d'un couple marocain, prenant en considération le travail du mari comme serveur sous contrat à durée indéterminée (CDI) depuis 2019, la participation de l'épouse à des activités bénévoles et la scolarisation de leurs filles."
+       ]
+      },
+      {
+       "heading": "Que faut-il retenir de ces jugements ?",
+       "paragraphs": [],
+       "bullets": [
+        "L'intégration professionnelle (contrats de travail ou promesses d'embauche) renforce la position des dossiers devant la justice administrative.",
+        "L'intérêt supérieur des enfants, la stabilité familiale et les activités bénévoles et sociales constituent de fortes preuves d'intégration."
+       ]
+      },
+      {
+       "heading": "Délais et injonctions des tribunaux aux autorités",
+       "paragraphs": [],
+       "bullets": [
+        "Délai d'un mois : Ordonné par le tribunal de Nantes aux autorités du département de la Loire-Atlantique pour réexaminer le dossier du père marocain.",
+        "Délai de deux mois : Ordonné par le tribunal de Caen aux autorités concernées pour délivrer les documents de séjour (titre de séjour) au couple."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "La justicia francesa da la razón a varios marroquíes y confirma la importancia de la integración y la familia para obtener la residencia",
+     "summary": "Según informes de prensa aún no confirmados oficialmente, dos tribunales administrativos de Francia anularon las decisiones de rechazo de regularización a ciudadanos marroquíes, al considerar que la integración laboral y social, así como la vida familiar, son factores determinantes. Las sentencias obligan a las autoridades locales a reexaminar los expedientes o a entregar tarjetas de residencia (titre de séjour) en plazos determinados.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Dos tribunales administrativos en Nantes y Caen dieron la razón a ciudadanos marroquíes en dos casos independientes, tras anular las decisiones de la administración francesa que rechazaban regularizar su situación legal.",
+        "La justicia administrativa se basó en ambas sentencias en la necesidad de respetar el derecho a la vida familiar, además de los indicadores de integración social y laboral, considerando que rechazar la residencia en ciertos casos representa una injerencia desproporcionada en la vida privada y familiar."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Detalles de los casos amparados por la justicia",
+       "paragraphs": [],
+       "bullets": [
+        "El caso del padre en Nantes: El Tribunal Administrativo de Apelación anuló la denegación del permiso de residencia a un padre marroquí, al demostrarse la regularidad de las visitas a sus dos hijos y su contribución a sus gastos, además de contar con una oferta de trabajo permanente (CDI) en carpintería.",
+        "El caso de la pareja en Caen: El Tribunal Administrativo anuló la decisión de rechazo de residencia a una pareja marroquí, teniendo en cuenta el trabajo del marido como camarero con contrato indefinido (CDI) desde 2019, la participación de la esposa en actividades de voluntariado y la escolarización de sus hijas."
+       ]
+      },
+      {
+       "heading": "¿Qué lección se extrae de estas sentencias?",
+       "paragraphs": [],
+       "bullets": [
+        "La integración laboral (contratos de trabajo o promesas de empleo) refuerza la posición de los expedientes ante la justicia administrativa.",
+        "El interés superior de los niños, la estabilidad familiar y las actividades sociales y de voluntariado constituyen pruebas sólidas de integración."
+       ]
+      },
+      {
+       "heading": "Plazos u órdenes de los tribunales a las autoridades",
+       "paragraphs": [],
+       "bullets": [
+        "Plazo de un mes: Ordenado por el tribunal de Nantes a las autoridades del departamento de Loire-Atlantique para reexaminar el expediente del padre marroquí.",
+        "Plazo de dos meses: Ordenado por el tribunal de Caen a las autoridades competentes para entregar la documentación de residencia (titre de séjour) a la pareja."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "La giustizia francese dà ragione a cittadini marocchini e conferma l'importanza dell'integrazione e della famiglia per ottenere il soggiorno",
+     "summary": "Secondo notizie di stampa non ancora confermate ufficialmente, due tribunali amministrativi in Francia hanno annullato le decisioni di rifiuto di regolarizzazione per cittadini marocchini, ritenendo che l'integrazione lavorativa e sociale e la vita familiare siano fattori determinanti. Le sentenze hanno imposto alle autorità locali di riesaminare i fascicoli o rilasciare carte di soggiorno (titre de séjour) entro scadenze precise.",
+     "sections": [
+      {
+       "heading": "Cos'è successo?",
+       "paragraphs": [
+        "Due tribunali amministrativi a Nantes e Caen hanno dato ragione a cittadini marocchini in due casi distinti, annullando le decisioni dell'amministrazione francese che avevano rifiutato la regolarizzazione della loro posizione legale.",
+        "La giustizia amministrativa si è basata in entrambe le sentenze sulla necessità di tutelare il diritto alla vita familiare, unito agli indicatori di integrazione sociale e lavorativa, considerando che il rifiuto del soggiorno in alcuni casi costituisce un'ingerenza sproporzionata nella vita privata e familiare."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Dettagli dei casi accolti dalla giustizia",
+       "paragraphs": [],
+       "bullets": [
+        "Il caso del padre a Nantes: La Corte d'appello amministrativa ha annullato il rifiuto di concedere il permesso di soggiorno a un padre marocchino, poiché i rapporti hanno dimostrato la regolarità delle visite ai suoi due figli e il suo contributo alle loro spese, oltre alla disponibilità di un'offerta di lavoro a tempo indeterminato (CDI) nella falegnameria.",
+        "Il caso della coppia a Caen: Il Tribunale amministrativo ha annullato la decisione di rifiuto del soggiorno a una coppia marocchina, tenendo conto del lavoro del marito come cameriere con contratto a tempo indeterminato (CDI) dal 2019, della partecipazione della moglie ad attività di volontariato e della scolarizzazione delle figlie."
+       ]
+      },
+      {
+       "heading": "Cosa insegnano queste sentenze?",
+       "paragraphs": [],
+       "bullets": [
+        "L'integrazione lavorativa (contratti di lavoro o offerte di assunzione) rafforza la posizione dei fascicoli dinanzi alla giustizia amministrativa.",
+        "Il prioritario interesse dei minori, la stabilità familiare e le attività di volontariato e sociali costituiscono forti prove di integrazione."
+       ]
+      },
+      {
+       "heading": "Scadenze e disposizioni dei tribunali per le autorità",
+       "paragraphs": [],
+       "bullets": [
+        "Termine di un mese: Ordinato dal tribunale di Nantes alle autorità del dipartimento della Loire-Atlantique per riesaminare la pratica del padre marocchino.",
+        "Termine di due mesi: Ordinato dal tribunale di Caen alle autorità competenti per rilasciare i documenti di soggiorno (titre de séjour) alla coppia."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Franse rechter stelt Marokkanen in het gelijk en bevestigt belang van integratie en gezin voor verblijfsvergunning",
+     "summary": "Volgens mediaberichten die nog niet officieel zijn bevestigd, hebben twee bestuursrechters in Frankrijk besluiten vernietigd waarbij de legalisatie van Marokkaanse burgers werd geweigerd. Zij oordeelden dat professionele en sociale integratie en het gezinsleven doorslaggevende factoren zijn. De uitspraken verplichten de lokale autoriteiten om dossiers opnieuw te onderzoeken of verblijfsdocumenten (titre de séjour) af te geven binnen gestelde termijnen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Twee bestuursrechters in Nantes en Caen hebben Marokkaanse burgers in het gelijk gesteld in twee afzonderlijke zaken, nadat zij de besluiten van de Franse administratie die hun legalisatie weigerden, hadden vernietigd.",
+        "De bestuursrechter baseerde zich in beide uitspraken op de noodzaak om het recht op gezinsleven te eerbiedigen, naast indicatoren van sociale en professionele integratie, en oordeelde dat een weigering van verblijf in sommige gevallen een onevenredige inbreuk vormt op het privé- en gezinsleven."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details van de zaken die door de rechter zijn toegewezen",
+       "paragraphs": [],
+       "bullets": [
+        "De zaak van de vader in Nantes: Het administratief hof van beroep vernietigde de weigering van een verblijfsvergunning voor een Marokkaanse vader, omdat uit rapporten bleek dat hij zijn twee kinderen regelmatig bezoekt en bijdraagt in hun kosten, naast het hebben van een vast jobaanbod (CDI) in de timmersector.",
+        "De zaak van het echtpaar in Caen: De bestuursrechter vernietigde het besluit tot weigering van verblijf voor een Marokkaans echtpaar, rekening houdend met het werk van de echtgenoot als ober met een contract van onbepaalde duur (CDI) sinds 2019, de deelname van de echtgenote aan vrijwilligerswerk en de schoolgang van hun dochters."
+       ]
+      },
+      {
+       "heading": "Wat kunt u leren van deze uitspraken?",
+       "paragraphs": [],
+       "bullets": [
+        "Professionele integratie (arbeidscontracten of werkbeloftes) versterkt de positie van dossiers bij de bestuursrechter.",
+        "Het belang van de kinderen, gezinsstabiliteit en vrijwillige en sociale activiteiten vormen sterke bewijzen van integratie."
+       ]
+      },
+      {
+       "heading": "Termijnen en bevelen van de rechtbanken aan de autoriteiten",
+       "paragraphs": [],
+       "bullets": [
+        "Termijn van één maand: Opgelegd door de rechtbank van Nantes aan de autoriteiten van het departement Loire-Atlantique om het dossier van de Marokkaanse vader opnieuw te onderzoeken.",
+        "Termijn van twee maanden: Opgelegd door de rechtbank van Caen aan de bevoegde autoriteiten om verblijfsdocumenten (titre de séjour) af te geven aan het echtpaar."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Französische Justiz gibt Marokkanern recht und bestätigt Bedeutung von Integration und Familie für Aufenthaltsgenehmigung",
+     "summary": "Laut noch nicht offiziell bestätigten Medienberichten haben zwei Verwaltungsgerichte in Frankreich Aufenthaltsablehnungen für marokkanische Staatsbürger aufgehoben. Sie befanden, dass berufliche und soziale Integration sowie das Familienleben entscheidende Faktoren sind. Die Urteile verpflichten die lokalen Behörden, die Akten erneut zu prüfen oder innerhalb bestimmter Fristen Aufenthaltsdokumente (titre de séjour) auszustellen.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Zwei Verwaltungsgerichte in Nantes und Caen gaben marokkanischen Staatsbürgern in zwei getrennten Fällen recht und hoben die Entscheidungen der französischen Verwaltung auf, die eine Legalisierung ihres Rechtsstatus abgelehnt hatte.",
+        "Die Verwaltungsgerichtsbarkeit stützte sich in beiden Urteilen auf die Notwendigkeit, das Recht auf Familienleben zu achten, ergänzt durch Indikatoren für die soziale und berufliche Integration, und entschied, dass eine Aufenthaltsverweigerung in manchen Fällen einen unverhältnismäßigen Eingriff in das Privat- und Familienleben darstellt."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details der von der Justiz zugunsten der Betroffenen entschiedenen Fälle",
+       "paragraphs": [],
+       "bullets": [
+        "Der Fall des Vaters in Nantes: Das Verwaltungsberufungsgericht hob die Ablehnung einer Aufenthaltsgenehmigung für einen marokkanischen Vater auf, da Berichte die Regelmäßigkeit seiner Besuche bei seinen zwei Kindern und seinen Beitrag zu deren Lebensunterhalt belegten, zusätzlich zu einem dauerhaften Stellenangebot (CDI) im Schreinerhandwerk.",
+        "Der Fall des Ehepaars in Caen: Das Verwaltungsgericht hob die Ablehnung des Aufenthalts für ein marokkanisches Ehepaar auf und berücksichtigte dabei die Arbeit des Ehemanns als Kellner mit einem unbefristeten Arbeitsvertrag (CDI) seit 2019, das ehrenamtliche Engagement der Ehefrau und den Schulbesuch ihrer Töchter."
+       ]
+      },
+      {
+       "heading": "Was ist aus diesen Urteilen mitzunehmen?",
+       "paragraphs": [],
+       "bullets": [
+        "Berufliche Integration (Arbeitsverträge oder Einstellungszusagen) stärkt die Position der Akten vor den Verwaltungsgerichten.",
+        "Das Wohl der Kinder, familiäre Stabilität sowie ehrenamtliche und soziale Aktivitäten sind starke Nachweise für die Integration."
+       ]
+      },
+      {
+       "heading": "Fristen und gerichtliche Anordnungen an die Behörden",
+       "paragraphs": [],
+       "bullets": [
+        "Frist von einem Monat: Vom Gericht in Nantes den Behörden des Departements Loire-Atlantique auferlegt, um die Akte des marokkanischen Vaters erneut zu prüfen.",
+        "Frist von zwei Monaten: Vom Gericht in Caen den zuständigen Behörden auferlegt, um dem Ehepaar Aufenthaltsdokumente (titre de séjour) auszustellen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "French justice rules in favor of Moroccans, confirming the importance of integration and family for obtaining a residence permit",
+     "summary": "According to media reports that have not yet been officially confirmed, two administrative courts in France canceled decisions refusing to regularize Moroccan citizens, considering that professional and social integration and family life are decisive factors. The rulings obliged local authorities to re-examine the files or issue residence permits (titre de séjour) within specified deadlines.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Two administrative courts in Nantes and Caen ruled in favor of Moroccan citizens in two separate cases, canceling decisions by the French administration that refused to regularize their legal status.",
+        "The administrative judiciary based both rulings on the need to respect the right to family life, in addition to indicators of social and professional integration, considering that refusing residence in certain cases constitutes disproportionate interference in private and family life."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Details of the cases ruled in favor by the courts",
+       "paragraphs": [],
+       "bullets": [
+        "The case of the father in Nantes: The Administrative Court of Appeal canceled the refusal to issue a residence permit to a Moroccan father, as reports proved the regularity of his visits to his two children and his contribution to their expenses, in addition to holding a permanent job offer (CDI) in carpentry.",
+        "The case of the couple in Caen: The Administrative Court canceled the decision refusing residence to a Moroccan couple, taking into account the husband's work as a waiter under an open-ended contract (CDI) since 2019, the wife's involvement in voluntary activities, and their daughters' schooling."
+       ]
+      },
+      {
+       "heading": "What should you take away from these rulings?",
+       "paragraphs": [],
+       "bullets": [
+        "Professional integration (employment contracts or job offers) strengthens the position of files before administrative courts.",
+        "The best interests of children, family stability, and voluntary and social activities represent strong evidence of integration."
+       ]
+      },
+      {
+       "heading": "Court deadlines and orders to the authorities",
+       "paragraphs": [],
+       "bullets": [
+        "One-month deadline: Ordered by the Nantes court to the authorities of the Loire-Atlantique department to re-examine the Moroccan father's file.",
+        "Two-month deadline: Ordered by the Caen court to the relevant authorities to issue residence permits (titre de séjour) to the couple."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "FR"
+   ],
+   "status": "media_only",
+   "image": "https://i1.hespress.com/wp-content/overlay/2026/12/tribunal-france.jpg",
+   "priority": 2,
+   "date": "2026-12-26T17:46:16.948Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "bb30ebe04e64",
+   "title": "إيطاليا: مشروع ميزانية 2027 يقترح تخفيضات ضريبية ومساعدات مالية للأمهات العاملات",
+   "summary": "صادق مجلس النواب الإيطالي على مشروع قانون ميزانية 2027 المعروض حاليا على مجلس الشيوخ. ويتضمن المشروع تخفيض الضرائب على زيادة الأجور ورفع منحة الأمهات العاملات، مع استثناء العاملات المنزليات.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "وافق مجلس النواب الإيطالي (Camera dei deputati) على مشروع قانون الميزانية لسنة 2027 (legge di Bilancio 2027)، وينتظر حاليا التصويت النهائي فمجلس الشيوخ (Senato).",
+      "يهدف مشروع القانون إلى حماية القدرة الشرائية للعائلات وتخفيض العبء الضريبي على أجور العمال، إضافة إلى تقديم حوافز للتشغيل ورفع المساعدات المالية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "أهم القرارات والمساعدات المقترحة",
+     "paragraphs": [],
+     "bullets": [
+      "تطبيق ضريبة مخفضة بنسبة 5% على الزيادات فـ الأجور الناتجة عن تجديد الاتفاقيات الجماعية لأجراء القطاع الخاص الذين لم يتجاوز دخلهم 33 ألف يورو فـ 2026.",
+      "الرفع من قيمة منحة الأمهات العاملات (bonus mamme) من 60 إلى 100 يورو شهريا (لتصل إلى 1.200 يورو سنويا). وتستفيد منها الأمهات بعقد عمل أو المشتغلات لحسابهن الخاص اللاتي لديهن طفلان (بدخل أقل من 40 ألف يورو سنويا حتى يبلغ الطفل الثاني 10 سنوات) أو ثلاثة أطفال فما فوق (دون حد أقصى للدخل حتى يبلغ أصلغر طفل 18 سنة).",
+      "استمرار استثناء العاملات المنزليات (colf و badanti و baby-sitter) من الاستفادة من منحة الأمهات.",
+      "تخفيض الضريبة على الشباب أقل من 30 سنة عند الحصول على أول عقد عمل دائم (tempo indeterminato) فـ 2026 أو 2027 ودخلهم أقل من 40 ألف يورو (إخضاع 70% فقط من الدخل للضريبة).",
+      "تخفيض الضريبة إلى 15% على تعويضات العمل الليلي وفـ أيام العطل والسيظام بالناوبة (بحد أقصى 1.500 يورو سنويا)، مع امتيازات خاصة لعمال قطاع السياحة والمطاعم والفنادق."
+     ]
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "العمال والموظفون فـ القطاع الخاص فـ إيطاليا، بما فـ ذلك العمال الأجانب المستوفون للشروط.",
+      "الأمهات العاملات الأجيرات والمستقلات (باستثناء عاملات البيوت والريعاية المنزليات).",
+      "الشباب أقل من 30 و35 سنة المقبلون على عقود عمل دائمة."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Italie : Le projet de budget 2027 propose des réductions d'impôts et des aides financières pour les mères travailleuses",
+     "summary": "La Chambre des députés italienne a approuvé le projet de loi de finances 2027, actuellement soumis au Sénat. Le projet prévoit une baisse des impôts sur les augmentations de salaires et une hausse de la prime pour les mères travailleuses, tout en excluant les travailleuses domestiques.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "La Chambre des députés italienne (Camera dei deputati) a approuvé le projet de loi de finances pour l'année 2027 (legge di Bilancio 2027), qui attend actuellement le vote final du Sénat (Senato).",
+        "Ce projet de loi vise à protéger le pouvoir d'achat des familles et à réduire la charge fiscale sur les salaires des travailleurs, tout en offrant des incitations à l'emploi et en augmentant les aides financières."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Principales décisions et aides proposées",
+       "paragraphs": [],
+       "bullets": [
+        "Application d'un taux d'imposition réduit de 5 % sur les augmentations de salaire découlant du renouvellement des conventions collectives pour les salariés du secteur privé dont le revenu n'a pas dépassé 33 000 euros en 2026.",
+        "Augmentation du montant de la prime aux mères travailleuses (bonus mamme) de 60 à 100 euros par mois (pour atteindre 1 200 euros par an). Sont concernées les mères salariées ou indépendantes ayant deux enfants (avec un revenu inférieur à 40 000 euros par an jusqu'à ce que le deuxième enfant atteigne 10 ans) ou trois enfants et plus (sans plafond de revenus jusqu'à ce que le plus jeune enfant atteigne 18 ans).",
+        "Maintien de l'exclusion des travailleuses domestiques (colf, badanti et baby-sitter) du bénéfice de cette prime.",
+        "Réduction d'impôt pour les jeunes de moins de 30 ans lors de l'obtention de leur premier contrat à durée indéterminée (tempo indeterminato) en 2026 ou 2027 et dont le revenu est inférieur à 40 000 euros (seuls 70 % du revenu seront soumis à l'impôt).",
+        "Réduction de l'impôt à 15 % sur les indemnités de travail de nuit, des jours fériés et du travail par roulement (jusqu'à un plafond de 1 500 euros par an), avec des avantages spécifiques pour les travailleurs du secteur du tourisme, de la restauration et de l'hôtellerie."
+       ]
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les travailleurs et employés du secteur privé en Italie, y compris les travailleurs étrangers remplissant les conditions.",
+        "Les mères travailleuses salariées et indépendantes (à l'exception des travailleuses domestiques et des aides à domicile).",
+        "Les jeunes de moins de 30 et 35 ans qui s'apprêtent à signer des contrats de travail à durée indéterminée."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Italia: El proyecto de presupuesto de 2027 propone reducciones fiscales y ayudas financieras para las madres trabajadoras",
+     "summary": "La Cámara de Diputados de Italia ha aprobado el proyecto de ley de presupuestos de 2027, actualmente en trámite en el Senado. El proyecto incluye la reducción de impuestos sobre los aumentos salariales y el incremento de la bonificación para las madres trabajadoras, excluyendo a las empleadas del hogar.",
+     "sections": [
+      {
+       "heading": "¿Qué pasó?",
+       "paragraphs": [
+        "La Cámara de Diputados de Italia (Camera dei deputati) ha aprobado el proyecto de ley de presupuestos para el año 2027 (legge di Bilancio 2027), que actualmente espera la votación final en el Senado (Senato).",
+        "El proyecto de ley tiene como objetivo proteger el poder adquisitivo de las familias y reducir la carga fiscal sobre los salarios de los trabajadores, además de ofrecer incentivos al empleo e incrementar las ayudas financieras."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Principales decisiones y ayudas propuestas",
+       "paragraphs": [],
+       "bullets": [
+        "Aplicación de un tipo impositivo reducido del 5 % a los aumentos salariales derivados de la renovación de convenios colectivos para trabajadores del sector privado cuyos ingresos no hayan superado los 33.000 euros en 2026.",
+        "Incremento del importe del bono para madres trabajadoras (bonus mamme) de 60 a 100 euros al mes (hasta alcanzar los 1.200 euros anuales). Se beneficiarán las madres asalariadas o autónomas con dos hijos (con ingresos inferiores a 40.000 euros anuales hasta que el segundo hijo cumpla 10 años) o con tres o más hijos (sin límite de ingresos hasta que el hijo menor cumpla 18 años).",
+        "Continuación de la exclusión de las trabajadoras del hogar (colf, badanti y baby-sitter) de la ayuda para madres.",
+        "Reducción fiscal para jóvenes menores de 30 años al obtener su primer contrato indefinido (tempo indeterminato) en 2026 o 2027 con ingresos inferiores a 40.000 euros (solo el 70 % de los ingresos estará sujeto a impuestos).",
+        "Reducción del impuesto al 15 % para los complementos de trabajo nocturno, festivos y turnos (hasta un máximo de 1.500 euros anuales), con beneficios especiales para los trabajadores del sector turístico, de restauración y hostelero."
+       ]
+      },
+      {
+       "heading": "¿Quiénes son los afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los trabajadores y empleados del sector privado en Italia, incluidos los trabajadores extranjeros que cumplan las condiciones.",
+        "Las madres trabajadoras asalariadas y autónomas (excluyendo a las empleadas del hogar y de cuidados domésticos).",
+        "Los jóvenes menores de 30 y 35 años que vayan a firmar contratos de trabajo indefinidos."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Italia: La bozza di bilancio 2027 propone riduzioni fiscali e aiuti finanziari per le madri lavoratrici",
+     "summary": "La Camera dei deputati italiana ha approvato il disegno di legge di bilancio 2027, attualmente all'esame del Senato. Il progetto prevede la riduzione delle tasse sugli aumenti salariali e l'aumento del bonus per le madri lavoratrici, con l'esclusione delle lavoratrici domestiche.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "La Camera dei deputati ha approvato il disegno di legge di Bilancio 2027, che attende ora il voto finale al Senato.",
+        "Il disegno di legge mira a tutelare il potere d'acquisto delle famiglie e a ridurre la pressione fiscale sui salari dei lavoratori, oltre a offrire incentivi all'occupazione e ad aumentare gli aiuti finanziari."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Principali decisioni e aiuti proposti",
+       "paragraphs": [],
+       "bullets": [
+        "Applicazione di un'aliquota fiscale ridotta al 5% sugli aumenti retributivi derivanti dal rinnovo dei contratti collettivi per i lavoratori dipendenti del settore privato con reddito non superiore a 33.000 euro nel 2026.",
+        "Aumento dell'importo del bonus mamme da 60 a 100 euro al mese (fino a 1.200 euro all'anno). Ne beneficiano le madri lavoratrici dipendenti o autonome con due figli (con reddito inferiore a 40.000 euro all'anno fino al compimento dei 10 anni del secondo figlio) o con tre o più figli (senza limite di reddito fino al compimento dei 18 anni del figlio più piccolo).",
+        "Confermata l'esclusione delle lavoratrici domestiche (colf, badanti e baby-sitter) dal bonus mamme.",
+        "Agevolazione fiscale per i giovani sotto i 30 anni all'ottenimento del primo contratto a tempo indeterminato nel 2026 o 2027 con reddito inferiore a 40.000 euro (solo il 70% del reddito sarà tassato).",
+        "Tassazione ridotta al 15% sulle indennità per lavoro notturno, festivo e a turni (fino a un massimo di 1.500 euro all'anno), con agevolazioni specifiche per i lavoratori del settore turistico, della ristorazione e alberghiero."
+       ]
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "I lavoratori e dipendenti del settore privato in Italia, compresi i lavoratori stranieri in possesso dei requisiti.",
+        "Le madri lavoratrici dipendenti e autonome (escluse le lavoratrici domestiche e dell'assistenza familiare).",
+        "I giovani sotto i 30 e 35 anni in procinto di stipulare contratti di lavoro a tempo indeterminato."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Italië: Begrotingsontwerp 2027 stelt belastingverlagingen en financiële steun voor werkende moeders voor",
+     "summary": "Het Italiaanse Huis van Afgevaardigden heeft het wetsontwerp voor de begroting van 2027 goedgekeurd, dat momenteel voorligt bij de Senaat. Het ontwerp omvat belastingverlagingen op loonsverhogingen en een verhoging van de uitkering voor werkende moeders, met uitzondering van huishoudelijk personeel.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Het Italiaanse Huis van Afgevaardigden (Camera dei deputati) heeft het wetsontwerp voor de begroting van het jaar 2027 (legge di Bilancio 2027) goedgekeurd, dat nu wacht op de definitieve stemming in de Senaat (Senato).",
+        "Het wetsontwerp heeft tot doel de koopkracht van gezinnen te beschermen en de belastingdruk op de lonen van werknemers te verlagen, evenals het bieden van werkgelegenheidsprikkels en het verhogen van financiële steun."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Belangrijkste besluiten en voorgestelde steun",
+       "paragraphs": [],
+       "bullets": [
+        "Toepassing van een verlaagd belastingtarief van 5% op loonsverhogingen als gevolg van de vernieuwing van collectieve arbeidsovereenkomsten voor werknemers in de private sector met een inkomen van ten hoogste 33.000 euro in 2026.",
+        "Verhoging van de uitkering voor werkende moeders (bonus mamme) van 60 naar 100 euro per maand (tot 1.200 euro per jaar). Moeders in loondienst of zelfstandigen met twee kinderen (met een inkomen van minder dan 40.000 euro per jaar totdat het tweede kind 10 jaar wordt) of met drie of meer kinderen (zonder inkomensgrens totdat het jongste kind 18 jaar wordt) komen hiervoor in aanmerking.",
+        "Voortzetting van de uitsluiting van huishoudelijk personeel (colf, badanti en baby-sitter) van de moederschapsuitkering.",
+        "Belastingverlaging voor jongeren onder de 30 jaar bij het verkrijgen van hun eerste vaste contract (tempo indeterminato) in 2026 of 2027 met een inkomen van minder dan 40.000 euro (slechts 70% van het inkomen wordt belast).",
+        "Verlaging van de belasting naar 15% op vergoedingen voor nachtwerk, werk op feestdagen en ploegendienst (tot een maximum van 1.500 euro per jaar), met speciale voordelen voor werknemers in de toerisme-, horeca- en hotelsector."
+       ]
+      },
+      {
+       "heading": "Wie heeft er recht op?",
+       "paragraphs": [],
+       "bullets": [
+        "Werknemers in de private sector in Italië, inclusief buitenlandse werknemers die aan de voorwaarden voldoen.",
+        "Werkende moeders in loondienst en zelfstandigen (met uitzondering van huishoudelijke hulp en thuiszorgverleners).",
+        "Jongeren onder de 30 en 35 jaar die een vast arbeidscontract gaan ondertekenen."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Italien: Haushaltsentwurf 2027 sieht Steuersenkungen und finanzielle Hilfen für erwerbstätige Mütter vor",
+     "summary": "Die italienische Abgeordnetenkammer hat den Entwurf des Haushaltsgesetzes 2027 gebilligt, der derzeit dem Senat vorliegt. Der Entwurf sieht Steuersenkungen auf Lohnerhöhungen und eine Erhöhung des Bonus für erwerbstätige Mütter vor, schließt jedoch Hausangestellte aus.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Die italienische Abgeordnetenkammer (Camera dei deputati) hat den Entwurf des Haushaltsgesetzes für das Jahr 2027 (legge di Bilancio 2027) gebilligt, der nun auf die endgültige Abstimmung im Senat (Senato) wartet.",
+        "Der Gesetzentwurf zielt darauf ab, die Kaufkraft von Familien zu schützen und die Steuerlast auf die Gehälter der Arbeitnehmer zu senken sowie Beschäftigungsanreize zu bieten und die finanzielle Unterstützung zu erhöhen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wichtigste Beschlüsse und vorgeschlagene Hilfen",
+       "paragraphs": [],
+       "bullets": [
+        "Anwendung eines ermäßigten Steuersatzes von 5 % auf Lohnerhöhungen, die sich aus der Erneuerung von Tarifverträgen für Arbeitnehmer im privaten Sektor ergeben, deren Einkommen im Jahr 2026 33.000 Euro nicht überstiegen hat.",
+        "Erhöhung des Bonus für erwerbstätige Mütter (bonus mamme) von 60 auf 100 Euro pro Monat (bis zu 1.200 Euro pro Jahr). Anrecht haben angestellte oder selbstständige Mütter mit zwei Kindern (mit einem Einkommen von weniger als 40.000 Euro pro Jahr, bis das zweite Kind 10 Jahre alt wird) oder mit drei und mehr Kindern (ohne Einkommensgrenze, bis das jüngste Kind 18 Jahre alt wird).",
+        "Fortführung des Ausschlusses von Hausangestellten (colf, badanti und baby-sitter) vom Erhalt des Mütterbonus.",
+        "Steuervergünstigung für Jugendliche unter 30 Jahren beim Erhalt ihres ersten unbefristeten Arbeitsvertrags (tempo indeterminato) in den Jahren 2026 oder 2027 mit einem Einkommen von weniger als 40.000 Euro (nur 70 % des Einkommens werden besteuert).",
+        "Steuersenkung auf 15 % für Zuschläge für Nachtarbeit, Feiertagsarbeit und Schichtarbeit (bis zu maximal 1.500 Euro pro Jahr) mit besonderen Vorteilen für Beschäftigte im Tourismus-, Gastronomie- und Hotelgewerbe."
+       ]
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Arbeitnehmer und Angestellte im privaten Sektor in Italien, einschließlich ausländischer Arbeitnehmer, die die Voraussetzungen erfüllen.",
+        "Erwerbstätige Mütter in Anstellung oder Selbstständigkeit (mit Ausnahme von Hausangestellten und Pflegekräften im Haushalt).",
+        "Junge Menschen unter 30 und 35 Jahren, die vor dem Abschluss eines unbefristeten Arbeitsvertrags stehen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Italy: 2027 Draft Budget Proposes Tax Cuts and Financial Aid for Working Mothers",
+     "summary": "The Italian Chamber of Deputies has approved the draft 2027 budget law, currently before the Senate. The draft includes tax cuts on wage increases and an increase in the bonus for working mothers, while excluding domestic workers.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Italian Chamber of Deputies (Camera dei deputati) has approved the draft budget law for the year 2027 (legge di Bilancio 2027), which is currently awaiting the final vote in the Senate (Senato).",
+        "The draft law aims to protect the purchasing power of families and reduce the tax burden on workers' wages, in addition to providing employment incentives and increasing financial support."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Key decisions and proposed aid",
+       "paragraphs": [],
+       "bullets": [
+        "Application of a reduced tax rate of 5% on wage increases resulting from the renewal of collective bargaining agreements for private sector employees whose income did not exceed 33,000 euros in 2026.",
+        "Increasing the amount of the bonus for working mothers (bonus mamme) from 60 to 100 euros per month (reaching up to 1,200 euros annually). Eligible recipient mothers are employed or self-employed with two children (with an income under 40,000 euros per year until the second child turns 10) or with three or more children (with no income cap until the youngest child turns 18).",
+        "Continued exclusion of domestic workers (colf, badanti, and baby-sitter) from receiving the mother's bonus.",
+        "Tax reduction for young people under 30 years old upon obtaining their first permanent contract (tempo indeterminato) in 2026 or 2027 with an income under 40,000 euros (only 70% of the income will be subject to tax).",
+        "Tax reduction to 15% on compensation for night work, holidays, and shift work (up to a maximum of 1,500 euros per year), with special benefits for workers in the tourism, catering, and hospitality sectors."
+       ]
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Workers and employees in the private sector in Italy, including foreign workers who meet the conditions.",
+        "Working mothers who are employed or self-employed (excluding domestic workers and home caregivers).",
+        "Young people under 30 and 35 years old who are about to enter into permanent employment contracts."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "tax",
+   "countries": [
+    "IT"
+   ],
+   "status": "proposal",
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/bonus.jpg",
+   "priority": 2,
+   "date": "2026-12-26T17:47:29.307Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "3525b159fe71",
+   "title": "تغييرات جديدة فالتأمين الصحي فـ ألمانيا ابتداء من 2027: شنو غايتبدل فالمصاريف والتعويضات؟",
+   "summary": "حسب تقارير إعلامية، ألمانيا غاتعرف مجموعة ديال التغييرات فالتأمين الصحي الإجباري (gesetzliche Krankenversicherung) فـ 2027، كتشمل زيادة فالمساهمات المالية للأدوية والمستشفيات وتغييرات فتعويضات المرض.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، غاتعرف ألمانيا تغييرات جديدة فمنظومة التأمين الصحي الإجباري (gesetzliche Krankenversicherung) ابتداء من سنة 2027، بسبب خطة توفير اعتمدها التحالف الحكومي. هاد التغييرات كتمس مصاريف الأدوية، الإقامة بالمستشفيات، وتعويضات المرض."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو اللي غايتبدل فالمصاريف والعلاجات؟",
+     "paragraphs": [],
+     "bullets": [
+      "زيادة المساهمة الشخصية فالأدوية (Medikamente) والمستلزمات الطبية: غاتولي بين 7.50 يورو كحد أدنى و15 يورو كحد أقصى.",
+      "العلاج الطبيعي (Physiotherapie) والتدليك (Massagen): غاترتفع المساهمة الثابتة عن كل وصفة من 10 لـ 15 يورو، زائد 10% من تكلفة العلاج.",
+      "المستشفى وإعادة التأهيل (Reha): الواجب اليومي غايطلع من 10 لـ 15 يورو فاليوم (بحد أقصى 28 يوم فالسنة).",
+      "تركيب الأسنان (Zahnersatz): نسبة المساهمة الثابتة غاتنزل بلا كُنّاش البونوس (Bonusheft) من 60% لـ 50%، وللناس اللي عندهم الكُنّاش مأكّد لـ 5 سنوات غاتنزل من 70% لـ 60%. مع استمرار استفادة ذوي الدخل المحدود من نظام الحالات الخاصة (Härtefallregelung).",
+      "الطب البديل (Homöopathie): التأمين الصحي ماغابقاش يغطي العلاجات والأدوية ديالو نهائيا، والمؤمن غايخلصها كاملة من جيبو.",
+      "فحص سرطان الثدي (Mammografie): غايولي متاح ابتداء من سن 45 عام (بدل 50 عام سابقاً)، ومن المتوقع يبدأ هاد التغيير فـ غشت."
+     ]
+    },
+    {
+     "heading": "شنو اللي غايتبدل فتعويضات المرض والأطفال؟",
+     "paragraphs": [],
+     "bullets": [
+      "تعويض المرض (Krankengeld) عند فقدان العمل: فحال سالا عقد العمل وأنت فعطلة مرضية، غاينزل التعويض لـ 60% من صافي الراتب (أو 67% إلا كان عندك طفل).",
+      "أصحاب المهن الحرة والعمال لفترات قصيرة: غايتسناو فترة انتظار ديال 3 شهور، والتعويض يبدأ فقط ابتداء من الأسبوع السابع ديال العجز عن العمل.",
+      "أيام مرض الأطفال (Kinderkrankentage): غاترجع لـ 10 أيام عمل فالسنة لكل طرف من الوالدين (أو 20 يوم عمل للمستقلين برعاية أطفالهم Alone-parents).",
+      "حد حساب الاشتراكات (Beitragsbemessungsgrenze): غايطلع لـ 6.375 يورو شهريا.",
+      "مساهمات صناديق التأمين (Krankenkassenbeiträge): الصناديق الكبرى (TK, Barmer, DAK) أعلنات على استقرار واجباتها، فبينما صناديق أخرى غاتزيد فالمبلغ، كاينين صناديق كيطمعو يخفضوه فـ 1 يناير."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Nouveaux changements dans l'assurance maladie en Allemagne à partir de 2027 : Qu'est-ce qui va changer dans les dépenses et les indemnités ?",
+     "summary": "Selon des rapports médiatiques, l'Allemagne connaîtra une série de changements dans l'assurance maladie obligatoire (gesetzliche Krankenversicherung) en 2027, incluant une hausse des contributions personnelles pour les médicaments et les hôpitaux ainsi que des modifications des indemnités de maladie.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, l'Allemagne connaîtra de nouveaux changements dans son système d'assurance maladie obligatoire (gesetzliche Krankenversicherung) à partir de l'année 2027, en raison d'un plan d'économie adopté par la coalition gouvernementale. Ces changements touchent les frais de médicaments, les séjours hospitaliers et les indemnités de maladie."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qu'est-ce qui va changer dans les dépenses et les soins ?",
+       "paragraphs": [],
+       "bullets": [
+        "Augmentation de la contribution personnelle pour les médicaments (Medikamente) et le matériel médical : elle sera désormais comprise entre un minimum de 7,50 euros et un maximum de 15 euros.",
+        "Kinésithérapie (Physiotherapie) et massages (Massagen) : le forfait fixe par ordonnance passera de 10 à 15 euros, plus 10 % du coût du traitement.",
+        "Hôpital et réhabilitation (Reha) : la participation quotidienne passera de 10 à 15 euros par jour (pour un maximum de 28 jours par an).",
+        "Prothèses dentaires (Zahnersatz) : le taux de prise en charge fixe sans carnet de bonus (Bonusheft) passera de 60 % à 50 %, et pour les personnes ayant un carnet validé sur 5 ans, il passera de 70 % à 60 %. Les personnes à faibles revenus continuent de bénéficier du régime des cas particuliers (Härtefallregelung).",
+        "Médecine alternative (Homöopathie) : l'assurance maladie ne couvrira plus du tout ses traitements et médicaments, et l'assuré les payera entièrement de sa poche.",
+        "Dépistage du cancer du sein (Mammografie) : il deviendra accessible à partir de 45 ans (au lieu de 50 ans auparavant), et ce changement devrait prendre effet en août."
+       ]
+      },
+      {
+       "heading": "Qu'est-ce qui va changer dans les indemnités de maladie et pour enfants ?",
+       "paragraphs": [],
+       "bullets": [
+        "Indemnité de maladie (Krankengeld) en cas de perte d'emploi : si votre contrat de travail prend fin pendant que vous êtes en arrêt maladie, l'indemnité passera à 60 % du salaire net (ou 67 % si vous avez un enfant).",
+        "Indépendants et travailleurs de courte durée : ils devront observer une période de carence de 3 mois, et l'indemnisation ne commencera qu'à partir de la 7ème semaine d'incapacité de travail.",
+        "Jours de congé pour enfant malade (Kinderkrankentage) : ils repasseront à 10 jours ouvrables par an pour chaque parent (ou 20 jours ouvrables pour les parents isolés).",
+        "Plafond de calcul des cotisations (Beitragsbemessungsgrenze) : il augmentera pour atteindre 6 375 euros par mois.",
+        "Cotisations des caisses d'assurance (Krankenkassenbeiträge) : les grandes caisses (TK, Barmer, DAK) ont annoncé la stabilité de leurs cotisations, tandis que d'autres caisses vont augmenter leurs montants et que certaines espèrent les réduire au 1er janvier."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Nuevos cambios en el seguro de salud en Alemania a partir de 2027: ¿Qué cambiará en los gastos y las prestaciones?",
+     "summary": "Según informes de los medios, Alemania experimentará una serie de cambios en el seguro público de salud (gesetzliche Krankenversicherung) en 2027, que incluyen un aumento en los copagos de medicamentos u hospitales y cambios en las prestaciones por enfermedad.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según informes de los medios, Alemania experimentará nuevos cambios en el sistema de seguro público de salud (gesetzliche Krankenversicherung) a partir del año 2027, debido a un plan de ahorro adoptado por la coalición de gobierno. Estos cambios afectan los costes de medicamentos, estancias hospitalarias y prestaciones por enfermedad."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué cambiará en los gastos y tratamientos?",
+       "paragraphs": [],
+       "bullets": [
+        "Aumento de la aportación personal en medicamentos (Medikamente) y material médico: pasará a ser de entre un mínimo de 7,50 euros y un máximo de 15 euros.",
+        "Fisioterapia (Physiotherapie) y masajes (Massagen): la cuota fija por receta subirá de 10 a 15 euros, más el 10% del coste del tratamiento.",
+        "Hospital y rehabilitación (Reha): la aportación diaria subirá de 10 a 15 euros al día (durante un máximo de 28 días al año).",
+        "Prótesis dentales (Zahnersatz): la tasa fija de cobertura sin cartilla de bonificación (Bonusheft) bajará del 60% al 50%, y para las personas con cartilla confirmada durante 5 años bajará del 70% al 60%. Las personas con bajos ingresos seguirán beneficiándose del régimen de casos de especial dificultad (Härtefallregelung).",
+        "Medicina alternativa (Homöopathie): el seguro de salud dejará de cubrir por completo sus tratamientos y medicamentos, y el asegurado los pagará íntegramente de su bolsillo.",
+        "Mamografía (Mammografie): estará disponible a partir de los 45 años (en lugar de los 50 años anteriores), y se prevé que este cambio entre en vigor en agosto."
+       ]
+      },
+      {
+       "heading": "¿Qué cambiará en las prestaciones por enfermedad y para hijos?",
+       "paragraphs": [],
+       "bullets": [
+        "Subsidio de enfermedad (Krankengeld) al perder el empleo: si el contrato de trabajo finaliza mientras está de baja médica, la prestación bajará al 60% del salario neto (o al 67% si tiene un hijo).",
+        "Autónomos y trabajadores de corta duración: tendrán un periodo de espera de 3 meses, y la prestación comenzará solo a partir de la séptima semana de incapacidad laboral.",
+        "Días por enfermedad de hijos (Kinderkrankentage): volverán a ser 10 días laborables al año para cada progenitor (o 20 días laborables para familias monoparentales).",
+        "Límite de cálculo de cotizaciones (Beitragsbemessungsgrenze): aumentará a 6.375 euros al mes.",
+        "Cotizaciones a las cajas de seguro (Krankenkassenbeiträge): las grandes cajas (TK, Barmer, DAK) han anunciado la estabilidad de sus cuotas, mientras que otras cajas aumentarán el importe y algunas esperan reducirlo a partir del 1 de enero."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Nuovi cambiamenti nell'assicurazione sanitaria in Germania dal 2027: cosa cambierà nelle spese e nelle indennità?",
+     "summary": "Secondo quanto riportato dai media, la Germania vedrà una serie di cambiamenti nell'assicurazione sanitaria obbligatoria (gesetzliche Krankenversicherung) nel 2027, che includono un aumento dei copagamenti per farmaci e ricoveri ospedalieri e modifiche alle indennità di malattia.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, la Germania subirà nuovi cambiamenti nel sistema di assicurazione sanitaria obbligatoria (gesetzliche Krankenversicherung) a partire dal 2027, a causa di un piano di risparmio adottato dalla coalizione di governo. Questi cambiamenti riguardano i costi dei farmaci, i ricoveri ospedalieri e le indennità di malattia."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa cambierà nelle spese e nelle cure?",
+       "paragraphs": [],
+       "bullets": [
+        "Aumento del contributo personale per i farmaci (Medikamente) e i presidi medici: sarà compreso tra un minimo di 7,50 euro e un massimo di 15 euro.",
+        "Fisioterapia (Physiotherapie) e massaggi (Massagen): il contributo fisso per ricetta salirà da 10 a 15 euro, più il 10% del costo del trattamento.",
+        "Ospedale e riabilitazione (Reha): la quota giornaliera salirà da 10 a 15 euro al giorno (per un massimo di 28 giorni all'anno).",
+        "Protesi dentarie (Zahnersatz): l'aliquota di contributo fisso senza libretto bonus (Bonusheft) scenderà dal 60% al 50%, e per chi ha il libretto confermato per 5 anni scenderà dal 70% al 60%. Le persone a basso reddito continueranno a beneficiare del regime per i casi di disagio (Härtefallregelung).",
+        "Medicina alternativa (Homöopathie): l'assicurazione sanitaria non coprirà più in alcun modo i relativi trattamenti e farmaci, e l'assicurato li pagherà interamente di tasca propria.",
+        "Mammografia (Mammografie): sarà disponibile a partire dai 45 anni (invece dei 50 anni precedenti), e si prevede che questa modifica entri in vigore ad agosto."
+       ]
+      },
+      {
+       "heading": "Cosa cambierà nelle indennità di malattia e per i figli?",
+       "paragraphs": [],
+       "bullets": [
+        "Indennità di malattia (Krankengeld) in caso di perdita del lavoro: se il contratto di lavoro scade mentre si è in congedo per malattia, l'indennità scenderà al 60% dello stipendio netto (o al 67% se si ha un figlio).",
+        "Lavoratori autonomi e a tempo determinato: dovranno attendere un periodo di carenza di 3 mesi, e l'indennizzo inizierà solo a partire dalla settima settimana di incapacità lavorativa.",
+        "Giorni di malattia per i figli (Kinderkrankentage): torneranno a essere 10 giorni lavorativi all'anno per ciascun genitore (o 20 giorni lavorativi per i genitori single).",
+        "Tetto di calcolo dei contributi (Beitragsbemessungsgrenze): salirà a 6.375 euro al mese.",
+        "Contributi delle casse sanitarie (Krankenkassenbeiträge): le grandi casse (TK, Barmer, DAK) hanno annunciato la stabilità delle proprie quote, mentre altre casse aumenteranno l'importo e alcune sperano di ridurlo dal 1° gennaio."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Nieuwe veranderingen in de zorgverzekering in Duitsland vanaf 2027: wat verandert er in de kosten en uitkeringen?",
+     "summary": "Volgens mediarapporten krijgt Duitsland in 2027 te maken met een reeks veranderingen in de verplichte ziektekostenverzekering (gesetzliche Krankenversicherung), waaronder hogere eigen bijdragen voor medicijnen en ziekenhuizen en wijzigingen in de ziekteuitkeringen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediarapporten ondergaat Duitsland vanaf het jaar 2027 nieuwe veranderingen in het verplichte ziektekostenverzekeringsstelsel (gesetzliche Krankenversicherung), als gevolg van een bezuinigingsplan van de regeringscoalitie. Deze veranderingen hebben betrekking op de kosten van medicijnen, ziekenhuisverblijven en ziekteuitkeringen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat veranderd er in de kosten en behandelingen?",
+       "paragraphs": [],
+       "bullets": [
+        "Verhoging van de eigen bijdrage voor medicijnen (Medikamente) en medische hulpmiddelen: deze zal liggen tussen minimaal 7,50 euro en maximaal 15 euro.",
+        "Fysiotherapie (Physiotherapie) en massages (Massagen): de vaste bijdrage per recept stijgt van 10 naar 15 euro, plus 10% van de behandelingskosten.",
+        "Ziekenhuis en revalidatie (Reha): de dagelijkse eigen bijdrage stijgt van 10 naar 15 euro per dag (voor maximaal 28 dagen per jaar).",
+        "Tandprothesen (Zahnersatz): de vaste vergoeding zonder bonusboekje (Bonusheft) daalt van 60% naar 50%, en voor mensen met een boekje dat 5 jaar lang is afgestempeld daalt deze van 70% naar 60%. Mensen met een laag inkomen blijven gebruikmaken van de hardheidsregeling (Härtefallregelung).",
+        "Alternatieve geneeskunde (Homöopathie): de ziektekostenverzekering vergoedt de behandelingen en medicijnen hiervan helemaal niet meer, en de verzekerde betaalt deze volledig uit eigen zak.",
+        "Borstkankeronderzoek (Mammografie): wordt beschikbaar vanaf 45 jaar (in plaats van 50 jaar voorheen); naar verwachting gaat deze wijziging in augustus in."
+       ]
+      },
+      {
+       "heading": "Wat verandert er in de ziekteuitkeringen en voor kinderen?",
+       "paragraphs": [],
+       "bullets": [
+        "Ziekteuitkering (Krankengeld) bij baanverlies: als uw arbeidsovereenkomst afloopt terwijl u in de ziekte wet zit, daalt de uitkering naar 60% van het nettoloon (of 67% als u een kind heeft).",
+        "Zelfstandigen en kortetermijnwerkers: krijgen te maken met een wachttijd van 3 maanden, en de uitkering begint pas vanaf de 7e week van arbeidsongeschiktheid.",
+        "Ziekdedagen voor kinderen (Kinderkrankentage): keren terug naar 10 werkdagen per jaar per ouder (of 20 werkdagen voor alleenstaande ouders).",
+        "Premieberekeningsgrens (Beitragsbemessungsgrenze): stijgt naar 6.375 euro per maand.",
+        "Premies van ziekenfondsen (Krankenkassenbeiträge): de grote fondsen (TK, Barmer, DAK) hebben aangekondigd hun tarieven stabiel te houden, terwijl andere fondsen het bedrag verhogen en sommige hopen het op 1 januari te verlagen."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Neue Änderungen in der Krankenversicherung in Deutschland ab 2027: Was ändert sich bei den Kosten und Leistungen?",
+     "summary": "Medienberichten zufolge wird es in Deutschland ab 2027 eine Reihe von Änderungen in der gesetzlichen Krankenversicherung geben, darunter eine Erhöhung der Zuzahlungen für Medikamente und Krankenhausaufenthalte sowie Änderungen beim Krankengeld.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge stehen in Deutschland ab dem Jahr 2027 neue Änderungen im System der gesetzlichen Krankenversicherung an. Grund dafür ist ein Sparpaket der Regierungskoalition. Diese Änderungen betreffen die Kosten für Medikamente, Krankenhausaufenthalte und das Krankengeld."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was ändert sich bei den Kosten und Behandlungen?",
+       "paragraphs": [],
+       "bullets": [
+        "Erhöhung der persönlichen Zuzahlung bei Medikamenten und medizinischen Hilfsmitteln: Sie wird künftig zwischen mindestens 7,50 Euro und maximal 15 Euro liegen.",
+        "Physiotherapie und Massagen: Die Pauschale pro Rezept steigt von 10 auf 15 Euro, zuzüglich 10 % der Behandlungskosten.",
+        "Krankenhaus und Reha: Die tägliche Zuzahlung steigt von 10 auf 15 Euro pro Tag (für maximal 28 Tage pro Jahr).",
+        "Zahnersatz: Der Festzuschuss ohne Bonusheft sinkt von 60 % auf 50 %, und für Personen mit einem seit 5 Jahren geführten Bonusheft sinkt er von 70 % auf 60 %. Geringverdiener profitieren weiterhin von der Härtefallregelung.",
+        "Homöopathie: Die gesetzliche Krankenversicherung übernimmt die Kosten für Behandlungen und Medikamente überhaupt nicht mehr; der Versicherte zahlt sie vollständig aus eigener Tasche.",
+        "Mammografie (Brustkrebsvorsorge): Wird bereits ab dem Alter von 45 Jahren möglich sein (statt bisher ab 50 Jahren); diese Änderung tritt voraussichtlich im August in Kraft."
+       ]
+      },
+      {
+       "heading": "Was ändert sich beim Krankengeld und den Kinderkrankentagen?",
+       "paragraphs": [],
+       "bullets": [
+        "Krankengeld bei Arbeitslosigkeit/Jobverlust: Läuft der Arbeitsvertrag aus, während Sie krankgeschrieben sind, sinkt das Krankengeld auf 60 % des Nettogehalts (oder 67 %, wenn Sie ein Kind haben).",
+        "Freiberufler und Kurzzeitbeschäftigte: Müssten eine Wartezeit von 3 Monaten abwarten; die Leistung beginnt erst ab der 7. Woche der Arbeitsunfähigkeit.",
+        "Kinderkrankentage: Kehren auf 10 Arbeitstage pro Jahr pro Elternteil zurück (bzw. 20 Arbeitstage für Alleinerziehende).",
+        "Beitragsbemessungsgrenze: Steigt auf 6.375 Euro pro Monat.",
+        "Krankenkassenbeiträge: Die großen Kassen (TK, Barmer, DAK) haben angekündigt, ihre Zusatzbeiträge stabil zu halten, während andere Kassen ihre Beträge erhöhen und manche anstreben, sie zum 1. Januar zu senken."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "New changes in health insurance in Germany starting from 2027: What will change in costs and benefits?",
+     "summary": "According to media reports, Germany will undergo a series of changes in statutory health insurance (gesetzliche Krankenversicherung) in 2027, including an increase in co-payments for medications and hospitals, as well as changes to sick pay.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, Germany will experience new changes in its statutory health insurance system (gesetzliche Krankenversicherung) starting from 2027, due to a cost-cutting plan adopted by the governing coalition. These changes affect the costs of medications, hospital stays, and sick pay."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What will change in expenses and treatments?",
+       "paragraphs": [],
+       "bullets": [
+        "Increase in personal co-payment for medications (Medikamente) and medical supplies: it will now range between a minimum of 7.50 euros and a maximum of 15 euros.",
+        "Physical therapy (Physiotherapie) and massages (Massagen): the fixed fee per prescription will rise from 10 to 15 euros, plus 10% of the treatment cost.",
+        "Hospital and rehabilitation (Reha): the daily co-payment will rise from 10 to 15 euros per day (for a maximum of 28 days per year).",
+        "Dental prostheses (Zahnersatz): the fixed allowance rate without a bonus booklet (Bonusheft) will drop from 60% to 50%, and for people with a booklet confirmed for 5 years, it will drop from 70% to 60%. Low-income individuals continue to benefit from the hardship regulation (Härtefallregelung).",
+        "Alternative medicine (Homöopathie): health insurance will no longer cover its treatments and medications at all, and the insured person will pay for them entirely out of pocket.",
+        "Breast cancer screening (Mammografie): will become available starting at age 45 (instead of 50 previously), and this change is expected to take effect in August."
+       ]
+      },
+      {
+       "heading": "What will change in sick pay and child sick days?",
+       "paragraphs": [],
+       "bullets": [
+        "Sick pay (Krankengeld) upon job loss: if your employment contract ends while you are on sick leave, the allowance will decrease to 60% of the net salary (or 67% if you have a child).",
+        "Self-employed individuals and short-term workers: will face a waiting period of 3 months, and the benefit will only begin from the 7th week of incapacity for work.",
+        "Child sick days (Kinderkrankentage): will revert to 10 working days per year per parent (or 20 working days for single parents).",
+        "Contribution assessment ceiling (Beitragsbemessungsgrenze): will rise to 6,375 euros per month.",
+        "Health insurance fund contributions (Krankenkassenbeiträge): major funds (TK, Barmer, DAK) announced the stability of their rates, while other funds will increase their amounts, and some aim to lower them on January 1st."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "social",
+   "countries": [
+    "DE"
+   ],
+   "status": "media_only",
+   "image": "https://images.tagesschau.de/image/30145592-a6db-4f7b-b392-0ac253e9c540/AAABopjzLus/AAABnSSvrFg/16x9-big/arzt-messung-100.jpg?width=1280",
+   "priority": 1,
+   "date": "2026-12-26T17:48:55.500Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "21b33c944a69",
    "title": "ارتفاع الفيروسات التنفسية بأوروبا: شنو كتقول السلطات الصحية لـ الجالية؟",
