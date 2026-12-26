@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25T18:45:12.665Z",
+ "date": "2026-12-26T01:13:33.188Z",
  "sources": {
   "boe": {
    "total": 1,
@@ -81,7 +81,7 @@
   },
   "eldiario-sociedad": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   },
   "lemonde-immigration": {
    "total": 20,
@@ -105,23 +105,23 @@
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "ansa": {
-   "total": 72,
+   "total": 73,
    "kept": 0
   },
   "rtbf": {
    "total": 20,
-   "kept": 1
+   "kept": 0
   },
   "7sur7": {
    "total": 30,
-   "kept": 1
+   "kept": 0
   },
   "lalibre": {
    "total": 100,
-   "kept": 1
+   "kept": 0
   },
   "vrt": {
    "total": 50,
@@ -137,19 +137,19 @@
   },
   "cicnews": {
    "total": 10,
-   "kept": 3
+   "kept": 0
   },
   "dw-ar": {
-   "total": 49,
-   "kept": 0
+   "total": 46,
+   "kept": 1
   },
   "france24-ar": {
    "total": 24,
-   "kept": 4
+   "kept": 0
   },
   "hespress-mre": {
    "total": 12,
-   "kept": 2
+   "kept": 0
   },
   "hespress": {
    "total": 12,
@@ -157,7 +157,7 @@
   },
   "lakome2": {
    "total": 12,
-   "kept": 2
+   "kept": 0
   },
   "alayam24": {
    "total": 10,
@@ -172,10 +172,7 @@
    "kept": 0
   }
  },
- "candidates": 15,
- "published": [
-  "4eba08755894",
-  "007193a4ee12"
- ],
+ "candidates": 2,
+ "published": [],
  "errors": []
 }
