@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T17:48:55.917Z",
- "count": 54,
+ "updatedAt": "2026-12-26T21:56:11.154Z",
+ "count": 55,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,300 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "f8b50e27f98f",
+   "title": "دراسة فرنسية لبحث مخاطر الاستغلال وحماية العاملات الموسميات المغربيات",
+   "summary": "أطلقات الوكالة الفرنسية للخبرة التقنية الدولية استشارة لإنجاز دراسة حول الصعوبات ومخاطر الاستغلال اللي كيتعرضو ليها العاملات الموسميات المغربيات ففرنسا. هاد المبادرة تابعة لمشروع كيهدف لتحسين ظروف العمل والإقامة وتوفير الحماية القانونية والاجتماعية لهاد الفئة.",
+   "sections": [
+    {
+     "heading": "شنو واقع؟",
+     "paragraphs": [
+      "أعلنات الوكالة الفرنسية للخبرة التقنية الدولية (Expertise France) على طلب عروض لاختيار جهة تعد دراسة ميدانية حول المشاكل والمخاطر اللي كتواجه العاملات الموسميات القادمات من المغرب لفرنسا.",
+      "هاد الدراسة، الممولة بشراكة بين الاتحاد الأوروبي ووكالة التنمية الفرنسية ووزارة الشؤون الخارجية الفرنسية، كتسعى لتشخيص حالات الاستغلال، والتمييز، وصعوبات السكن والولوج للرعاية الصحية، مع تقديم حلول لتحسين تنقل النساء وتأطيرهن قانونيا واجتماعيا."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "العاملات الموسميات المغربيات ففرنسا، خصوصا فمجالات الفلاحة، الفندقة، والمطاعم.",
+      "النساء اللي كيواجهو صعوبات فالولوج للمعلومات وعروض العمل والتكوين قبل السفر.",
+      "المشتغلات اللي كيعانيو من العزلة الاجتماعية أو ضعف الوصول لآليات الشكايات والحماية القانونية."
+     ]
+    },
+    {
+     "heading": "المحاور اللي غتركز عليها الدراسة",
+     "paragraphs": [],
+     "bullets": [
+      "تقييم ظروف العمل والإيواء ومدى التعرض لممارسات غير قانونية أو استغلال.",
+      "رصد صعوبات الاستفادة من التغطية الصحية والخدمات الإدارية والمساعدة الاجتماعية.",
+      "تأثير العزلة اللغوية والأسرية على وضعية العاملات ففرنسا.",
+      "مواكبة العاملات بعد الرجوع للمغرب، وتسهيل إعادة إدماجهن اقتصاديا واستثمار مدخراتهن وتجاربهن."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "فترة إنجاز الدراسة محددة بين يناير ودجنبر 2027."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Une étude française pour analyser les risques d'exploitation et protéger les travailleuses saisonnières marocaines",
+     "summary": "L'agence Expertise France a lancé une consultation pour réaliser une étude sur les difficultés et les risques d'exploitation auxquels font face les travailleuses saisonnières marocaines en France. Cette initiative s'inscrit dans un projet visant à améliorer les conditions de travail et de séjour, ainsi qu'à garantir une protection juridique et sociale à cette catégorie de travailleuses.",
+     "sections": [
+      {
+       "heading": "Que se passe-t-il ?",
+       "paragraphs": [
+        "L'agence Expertise France a lancé un appel d'offres afin de sélectionner un prestataire pour réaliser une étude de terrain sur les difficultés et les risques rencontrés par les travailleuses saisonnières arrivant du Maroc en France.",
+        "Cette étude, cofinancée par l'Union européenne, l'Agence française de développement (AFD) et le ministère de l'Europe et des Affaires étrangères français, vise à identifier les situations d'exploitation, de discrimination, ainsi que les difficultés liées au logement et à l'accès aux soins de santé, tout en proposant des solutions pour améliorer la mobilité des femmes et leur accompagnement juridique et social."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les travailleuses saisonnières marocaines en France, en particulier dans les secteurs de l'agriculture, de l'hôtellerie et de la restauration.",
+        "Les femmes rencontrant des obstacles pour accéder à l'information, aux offres d'emploi et aux formations avant leur départ.",
+        "Les travailleuses confrontées à l'isolement social ou ayant un accès limité aux dispositifs de recours et de protection juridique."
+       ]
+      },
+      {
+       "heading": "Les axes principaux de l'étude",
+       "paragraphs": [],
+       "bullets": [
+        "Évaluer les conditions de travail et d'hébergement, ainsi que l'exposition aux pratiques illégales ou à l'exploitation.",
+        "Recenser les difficultés d'accès à la couverture maladie, aux démarches administratives et à l'aide sociale.",
+        "Analyser l'impact de l'isolement linguistique et familial sur le quotidien des travailleuses en France.",
+        "Accompagner les travailleuses après leur retour au Maroc, faciliter leur réinsertion économique et la valorisation de leur épargne et de leurs compétences."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "La période de réalisation de l'étude est fixée entre janvier et décembre 2027."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Un estudio francés investigará los riesgos de explotación y la protección de las trabajadoras temporeras marroquíes",
+     "summary": "La agencia Expertise France ha abierto una consulta para realizar un estudio sobre las dificultades y los riesgos de explotación que sufren las trabajadoras temporeras marroquíes en Francia. Esta iniciativa forma parte de un proyecto destinado a mejorar las condiciones laborales y de estancia, además de brindar protección legal y social a este colectivo.",
+     "sections": [
+      {
+       "heading": "¿Qué está pasando?",
+       "paragraphs": [
+        "La agencia Expertise France ha anunciado una licitación para seleccionar a una entidad encargada de elaborar un estudio de campo sobre los problemas y riesgos a los que se enfrentan las trabajadoras temporeras que viajan de Marruecos a Francia.",
+        "Este estudio, cofinanciado por la Unión Europea, la Agencia Francesa de Desarrollo y el Ministerio de Asuntos Exteriores de Francia, pretende identificar casos de explotación, discriminación y dificultades de alojamiento y acceso a la sanidad, ofreciendo soluciones para mejorar la movilidad de estas mujeres y su tutela jurídica y social."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién afecta?",
+       "paragraphs": [],
+       "bullets": [
+        "A las trabajadoras temporeras marroquíes en Francia, sobre todo en la agricultura, la hostelería y la restauración.",
+        "A las mujeres que encuentran trabas para acceder a información, ofertas de empleo y formación antes de viajar.",
+        "A las trabajadoras en situación de aislamiento social o con difícil acceso a mecanismos de denuncia y protección jurídica."
+       ]
+      },
+      {
+       "heading": "Ejes en los que se centrará el estudio",
+       "paragraphs": [],
+       "bullets": [
+        "Evaluación de las condiciones laborales y de alojamiento, y grado de exposición a prácticas ilegales o explotación.",
+        "Identificación de obstáculos para beneficiarse de la cobertura sanitaria, los trámites administrativos y la asistencia social.",
+        "El impacto del aislamiento lingüístico y familiar en la situación de las trabajadoras en Francia.",
+        "Acompañamiento a las trabajadoras tras regresar a Marruecos, facilitando su reintegración económica y la inversión de sus ahorros y experiencia acumulada."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "El plazo para realizar el estudio está fijado entre enero y diciembre de 2027."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Uno studio francese per esaminare i rischi di sfruttamento e proteggere le lavoratrici stagionali marocchine",
+     "summary": "L'agenzia Expertise France ha avviato una consultazione per realizzare uno studio sulle difficoltà e i rischi di sfruttamento affrontati dalle lavoratrici stagionali marocchine in Francia. Questa iniziativa fa parte di un progetto volto a migliorare le condizioni di lavoro e di soggiorno e a garantire protezione legale e sociale a questa categoria.",
+     "sections": [
+      {
+       "heading": "Cosa sta succedendo?",
+       "paragraphs": [
+        "L'agenzia Expertise France ha pubblicato un bando di gara per individuare il soggetto incaricato di realizzare uno studio sul campo sui problemi e i rischi affrontati dalle lavoratrici stagionali che si recano dal Marocco in Francia.",
+        "Lo studio, cofinanziato dall'Unione Europea, dall'Agenzia Francese di Sviluppo e dal Ministero degli Affari Esteri francese, si propone di individuare casi di sfruttamento, discriminazione, problemi di alloggio e accesso alle cure sanitarie, fornendo soluzioni per migliorare la mobilità delle donne e il loro supporto legale e sociale."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "Le lavoratrici stagionali marocchine in Francia, in particolare nei settori dell'agricoltura, dell'alberghiero e della ristorazione.",
+        "Le donne che incontrano ostacoli nell'accesso alle informazioni, alle offerte di lavoro e alla formazione prima della partenza.",
+        "Le lavoratrici che soffrono l'isolamento sociale o che hanno un accesso limitato ai canali di reclamo e tutela legale."
+       ]
+      },
+      {
+       "heading": "Gli assi principali dello studio",
+       "paragraphs": [],
+       "bullets": [
+        "Valutare le condizioni di lavoro e di alloggio e l'eventuale esposizione a pratiche illegali o forme di sfruttamento.",
+        "Rilevare le difficoltà di accesso alla copertura sanitaria, alle pratiche amministrative e all'assistenza sociale.",
+        "L'impatto dell'isolamento linguistico e familiare sulla situazione delle lavoratrici in Francia.",
+        "Accompagnare le lavoratrici dopo il rientro in Marocco, favorendone il reinserimento economico e la valorizzazione dei loro risparmi ed esperienze."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "Il periodo di realizzazione dello studio è fissato tra gennaio e dicembre 2027."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Frans onderzoek naar uitbuitingsrisico's en bescherming van Marokkaanse seizoensarbeidsters",
+     "summary": "Het Franse agentschap Expertise France heeft een aanbesteding uitgeschreven voor een onderzoek naar de problemen en risico's op uitbuiting waar Marokkaanse seizoensarbeidsters in Frankrijk mee te maken krijgen. Dit initiatief is onderdeel van een project om de arbeids- en verblijfsomstandigheden te verbeteren en wettelijke en sociale bescherming te bieden aan deze groep.",
+     "sections": [
+      {
+       "heading": "Wat is er aan de hand?",
+       "paragraphs": [
+        "Het Franse agentschap Expertise France heeft een openbare aanbesteding aangekondigd om een partij te selecteren voor een veldonderzoek naar de knelpunten en risico's voor seizoensarbeidsters die vanuit Marokko naar Frankrijk komen.",
+        "Dit onderzoek, medegefinancierd door de Europese Unie, het Franse Ontwikkelingsagentschap en het Franse ministerie van Buitenlandse Zaken, heeft als doel gevallen van uitbuiting, discriminatie, slechte huisvesting en gebrekkige toegang tot gezondheidszorg in kaart te brengen, en oplossingen aan te dragen om de mobiliteit en de juridische en sociale begeleiding van deze vrouwen te verbeteren."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokkaanse seizoensarbeidsters in Frankrijk, met name in de landbouw, de horeca en het hotelwezen.",
+        "Vrouwen die voorafgaand aan hun reis moeite hebben met het vinden van informatie, vacatures en scholing.",
+        "Werkneemsters die te maken hebben met een sociaal isolement of weinig toegang hebben tot klachtenprocedures en juridische hulp."
+       ]
+      },
+      {
+       "heading": "Waarop richt het onderzoek zich?",
+       "paragraphs": [],
+       "bullets": [
+        "Het beoordelen van de werk- en huisvestingsomstandigheden en de mate van blootstelling aan illegale praktijken of uitbuiting.",
+        "Het in kaart brengen van belemmeringen bij de toegang tot ziektekostenverzekeringen, administratieve diensten en sociale ondersteuning.",
+        "De impact van een taalbarrière en het gescheiden zijn van familie op de situatie van de werkneemsters in Frankrijk.",
+        "Begeleiding van arbeidsters na terugkeer naar Marokko, met aandacht voor economische re-integratie en het investeren van hun spaargeld en opgedane ervaring."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "De looptijd van het onderzoek is vastgesteld tussen januari en december 2027."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Französische Studie untersucht Ausbeutungsrisiken und den Schutz marokkanischer Saisonarbeiterinnen",
+     "summary": "Die französische Agentur Expertise France hat ein Konsultationsverfahren eingeleitet, um eine Studie über die Hürden und Ausbeutungsrisiken marokkanischer Saisonarbeiterinnen in Frankreich durchzuführen. Diese Initiative gehört zu einem Projekt, das die Arbeits- und Aufenthaltsbedingungen verbessern und den Frauen rechtlichen sowie sozialen Schutz bieten soll.",
+     "sections": [
+      {
+       "heading": "Worum geht es?",
+       "paragraphs": [
+        "Die Agentur Expertise France hat eine Ausschreibung veröffentlicht, um einen Partner für eine Feldstudie über die Probleme und Risiken marokkanischer Saisonarbeiterinnen in Frankreich auszuwählen.",
+        "Die Studie, kofinanziert von der Europäischen Union, der Französischen Entwicklungsagentur und dem französischen Außenministerium, soll Fälle von Ausbeutung, Diskriminierung sowie Mängel bei Unterbringung und medizinischer Versorgung erfassen und Lösungen erarbeiten, um die Mobilität der Frauen rechtlich und sozial besser zu begleiten."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokkanische Saisonarbeiterinnen in Frankreich, insbesondere in der Landwirtschaft, der Hotellerie und der Gastronomie.",
+        "Frauen, die vor der Abreise Hürden beim Zugang zu Informationen, Stellenangeboten und Schulungen haben.",
+        "Arbeiterinnen, die unter sozialer Isolation leiden oder kaum Zugang zu Beschwerdestellen und rechtlichem Beistand finden."
+       ]
+      },
+      {
+       "heading": "Schwerpunkte der Untersuchung",
+       "paragraphs": [],
+       "bullets": [
+        "Überprüfung der Arbeits- und Wohnbedingungen sowie das Ausmaß von Gesetzesverstößen oder Ausbeutung.",
+        "Erfassung von Schwierigkeiten beim Zugang zur Krankenversicherung, Behördendiensten und sozialer Hilfe.",
+        "Auswirkungen sprachlicher und familiärer Isolation auf die Situation der Arbeiterinnen in Frankreich.",
+        "Begleitung der Frauen nach der Rückkehr nach Marokko zur Erleichterung ihrer wirtschaftlichen Reintegration und der Nutzung von Ersparnissen und Erfahrungen."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "Der Durchführungszeitraum der Studie ist von Januar bis Dezember 2027 festgelegt."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "French Study to Examine Exploitation Risks and Protect Moroccan Seasonal Female Workers",
+     "summary": "The agency Expertise France has launched a consultation to carry out a study on the difficulties and risks of exploitation faced by Moroccan seasonal female workers in France. This initiative is part of a project that aims to improve working and living conditions and provide legal and social protection for these workers.",
+     "sections": [
+      {
+       "heading": "What is happening?",
+       "paragraphs": [
+        "The agency Expertise France has issued a call for tenders to select a body to conduct a field study on the problems and risks faced by seasonal female workers travelling from Morocco to France.",
+        "Financed jointly by the European Union, the French Development Agency, and the French Ministry of Foreign Affairs, this study aims to identify instances of exploitation, discrimination, and difficulties regarding housing and healthcare access, while offering solutions to improve women's mobility and their legal and social support."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Moroccan seasonal female workers in France, particularly in agriculture, hospitality, and catering.",
+        "Women facing difficulties accessing information, job opportunities, and training prior to departure.",
+        "Workers suffering from social isolation or limited access to grievance mechanisms and legal protection."
+       ]
+      },
+      {
+       "heading": "Key areas of the study",
+       "paragraphs": [],
+       "bullets": [
+        "Evaluating working and housing conditions, as well as the level of exposure to illegal practices or exploitation.",
+        "Tracking difficulties in accessing health coverage, public administrative services, and social assistance.",
+        "The impact of language barriers and separation from family on workers' daily lives in France.",
+        "Supporting workers after they return to Morocco, facilitating their economic reintegration and the investment of their savings and acquired experience."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "The period for conducting the study is set between January and December 2027."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "FR",
+    "MA"
+   ],
+   "status": "media_only",
+   "image": "https://i1.hespress.com/wp-content/overlay/2026/12/travailleurs-saisonniers.jpg",
+   "priority": 2,
+   "date": "2026-12-26T21:56:10.866Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "20abe3683ecb",
    "title": "القضاء الفرنسي ينصف مغاربة ويثبت أهمية الاندماج والأسرة للحصول على الإقامة",

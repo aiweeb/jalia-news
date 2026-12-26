@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26T17:42:01.270Z",
+ "date": "2026-12-26T21:53:33.184Z",
  "sources": {
   "boe": {
    "total": 4,
@@ -76,7 +76,7 @@
   },
   "lemonde-societe": {
    "total": 20,
-   "kept": 2
+   "kept": 1
   },
   "eldiario-sociedad": {
    "total": 20,
@@ -100,15 +100,15 @@
   },
   "europapress": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "ansa": {
    "total": 66,
-   "kept": 1
+   "kept": 0
   },
   "rtbf": {
    "total": 20,
@@ -116,11 +116,11 @@
   },
   "7sur7": {
    "total": 30,
-   "kept": 1
+   "kept": 0
   },
   "lalibre": {
    "total": 100,
-   "kept": 1
+   "kept": 0
   },
   "vrt": {
    "total": 50,
@@ -132,27 +132,27 @@
   },
   "tagesschau": {
    "total": 49,
-   "kept": 1
+   "kept": 0
   },
   "cicnews": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "dw-ar": {
-   "total": 50,
-   "kept": 0
+   "total": 51,
+   "kept": 2
   },
   "france24-ar": {
    "total": 24,
-   "kept": 1
+   "kept": 0
   },
   "hespress-mre": {
    "total": 12,
-   "kept": 3
+   "kept": 2
   },
   "hespress": {
    "total": 12,
-   "kept": 2
+   "kept": 0
   },
   "lakome2": {
    "total": 12,
@@ -160,22 +160,20 @@
   },
   "alayam24": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "hespress-fr": {
    "total": 10,
-   "kept": 2
+   "kept": 0
   },
   "al3omk": {
    "total": 20,
    "kept": 0
   }
  },
- "candidates": 16,
+ "candidates": 6,
  "published": [
-  "20abe3683ecb",
-  "bb30ebe04e64",
-  "3525b159fe71"
+  "f8b50e27f98f"
  ],
  "errors": []
 }
