@@ -1,8 +1,8 @@
 {
- "date": "2026-12-26T01:13:33.188Z",
+ "date": "2026-12-26T10:05:19.240Z",
  "sources": {
   "boe": {
-   "total": 1,
+   "total": 4,
    "kept": 0
   },
   "service-public": {
@@ -64,8 +64,7 @@
    "error": "HTTP 403"
   },
   "enar": {
-   "total": 10,
-   "kept": 0
+   "error": "fetch failed"
   },
   "picum": {
    "total": 10,
@@ -77,11 +76,11 @@
   },
   "lemonde-societe": {
    "total": 20,
-   "kept": 0
+   "kept": 2
   },
   "eldiario-sociedad": {
    "total": 20,
-   "kept": 1
+   "kept": 0
   },
   "lemonde-immigration": {
    "total": 20,
@@ -108,7 +107,7 @@
    "kept": 0
   },
   "ansa": {
-   "total": 73,
+   "total": 70,
    "kept": 0
   },
   "rtbf": {
@@ -140,8 +139,8 @@
    "kept": 0
   },
   "dw-ar": {
-   "total": 46,
-   "kept": 1
+   "total": 50,
+   "kept": 0
   },
   "france24-ar": {
    "total": 24,
@@ -149,11 +148,11 @@
   },
   "hespress-mre": {
    "total": 12,
-   "kept": 0
+   "kept": 1
   },
   "hespress": {
    "total": 12,
-   "kept": 0
+   "kept": 1
   },
   "lakome2": {
    "total": 12,
@@ -169,10 +168,12 @@
   },
   "al3omk": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   }
  },
- "candidates": 2,
- "published": [],
+ "candidates": 5,
+ "published": [
+  "21b33c944a69"
+ ],
  "errors": []
 }
