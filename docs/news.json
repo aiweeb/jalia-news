@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T05:52:06.072Z",
- "count": 55,
+ "updatedAt": "2026-12-27T13:28:17.996Z",
+ "count": 56,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,314 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "511b6cef9bcd",
+   "title": "هولندا تتجه لتعديل قانون التعويضات العائلية الدولية للأسر المغربية",
+   "summary": "أحالت الحكومة الهولندية مشروع قانون على البرلمان لتوضيح القواعد القانونية الخاصة بالتعويضات العائلية والمساعدات الدولية، وهو ما يهم الأسر المغربية المستفيدة من اتفاقية الضمان الاجتماعي لسنة 1972.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "أحيل مشروع القانون رقم 37087 على مجلس النواب الهولندي فبداية شهر دجنبر الجاري، بهدف ضبط وتوضيح الأساس القانوني لتدبير التعويضات العائلية والإعانات المرتبطة بالدخل فالحالات اللي كتداخل فيها أنظمة الضمان الاجتماعي بين أكتر من دولة.",
+      "هاد التعديل كيعني بشكل خاص الأسر المغربية اللي كتوصل بتعويضات على الأطفال المقيمين فالمغرب بناء على اتفاقية الضمان الاجتماعي الموقعة بين البلدين سنة 1972، وعقب قرارات قضائية صدرات فـ 2023 و2024."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو كينص عليه مشروع القانون؟",
+     "paragraphs": [],
+     "bullets": [
+      "وضع آليات لاسترداد التعويضات غير المستحقة وإجراء المقاصة بين بعض المبالغ.",
+      "إعفاء فئات من الآباء من الديون المرتبطة بممارسات إدارية سابقة.",
+      "إمكانية تقديم طلب لاسترجاع المبالغ بالنسبة للناس اللي سبق ليهم خلصوها كلياً أو جزئياً.",
+      "الإعفاء التلقائي بلا الحاجة لتقديم طلب جديد بالنسبة للناس اللي باقي الديون مسجلة فذمتهم.",
+      "استمرار مؤسسة التأمينات الاجتماعية الهولندية فأداء التعويض الأساسي عن الأطفال، وتولي إدارة الإعانات تحديد الاستحقاق المتعلق بالدعم المرتبط بدخل الأسرة وإعانة رعاية الأطفال."
+     ]
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الأسر المغربية اللي عندها حقوق مكتسبة فاستفادة الأطفال المقيمين بالمغرب قبل تاريخ توقف منح الحقوق الجديدة فـ 2 يناير 2021.",
+      "الآباء اللي عندهم مبالغ مؤداة بالزيادة أو ديون إدارية سابقة متعلقة بالتعويضات العائلية فهولندا."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "مطلع دجنبر: إحالة مشروع القانون رقم 37087 على مجلس النواب الهولندي.",
+      "20 يناير المقبل: الموعد المحدد لتلقي الملاحظات البرلمانية بشأن مشروع القانون.",
+      "2 يناير 2021: تاريخ توقف منح حقوق جديدة ف التعويضات عن الأطفال المقيمين بالمغرب."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Les Pays-Bas s'apprêtent à modifier la loi sur les allocations familiales internationales pour les familles marocaines",
+     "summary": "Le gouvernement néerlandais a transmis un projet de loi au Parlement visant à clarifier les règles juridiques relatives aux allocations familiales et aux aides internationales, une mesure qui concerne les familles marocaines bénéficiant de la convention de sécurité sociale de 1972.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le projet de loi n° 37087 a été transmis à la Chambre des représentants néerlandaise au début du mois de décembre courant, afin de encadrer et de clarifier le fondement juridique de la gestion des allocations familiales et des aides liées au revenu dans les cas où les régimes de sécurité sociale de plusieurs pays se chevauchent.",
+        "Cette modification concerne particulièrement les familles marocaines qui reçoivent des allocations pour des enfants résidant au Maroc sur la base de la convention de sécurité sociale signée entre les deux pays en 1972, à la suite de décisions de justice rendues en 2023 et 2024."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Que prévoit le projet de loi ?",
+       "paragraphs": [],
+       "bullets": [
+        "La mise en place de mécanismes de recouvrement des prestations indues et de compensation entre certains montants.",
+        "L'exonération de certaines catégories de parents des dettes liées à des pratiques administratives antérieures.",
+        "La possibilité de déposer une demande de remboursement des montants pour les personnes les ayant déjà remboursés totalement ou partiellement.",
+        "L'exonération automatique sans besoin d'introduire une nouvelle demande pour les personnes ayant encore des dettes enregistrées à leur charge.",
+        "Le maintien du versement de l'allocation de base pour enfants par la Banque d'assurance sociale néerlandaise (SVB), tandis que l'administration des prestations déterminera l'éligibilité au soutien lié au revenu familial et à l'aide à la garde d'enfants."
+       ]
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les familles marocaines disposant de droits acquis pour des enfants résidant au Maroc avant la date d'arrêt de l'octroi de nouveaux droits le 2 janvier 2021.",
+        "Les parents ayant des montants versés en trop ou des dettes administratives antérieures liées aux allocations familiales aux Pays-Bas."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Début décembre : transmission du projet de loi n° 37087 à la Chambre des représentants néerlandaise.",
+        "20 janvier prochain : date limite pour la réception des remarques parlementaires concernant le projet de loi.",
+        "2 janvier 2021 : date de l'arrêt de l'octroi de nouveaux droits aux allocations pour les enfants résidant au Maroc."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Países Bajos se dispone a modificar la ley de asignaciones familiares internacionales para familias marroquíes",
+     "summary": "El Gobierno neerlandés ha remetido un proyecto de ley al Parlamento para aclarar las normas legales relativas a las asignaciones familiares y las ayudas internacionales, lo que afecta a las familias marroquíes beneficiarias del convenio de seguridad social de 1972.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "El proyecto de ley n.º 37087 se remitión a la Cámara de Representantes neerlandesa a principios de este mes de diciembre, con el fin de regular y aclarar la base legal de la gestión de las asignaciones familiares y las ayudas vinculadas a los ingresos en los casos en que interfieren los sistemas de seguridad social de varios países.",
+        "Esta modificación afecta de forma especial a las familias marroquíes que reciben asignaciones por hijos residentes en Marruecos en virtud del convenio de seguridad social firmado entre ambos países en 1972, tras las resoluciones judiciales dictadas en 2023 y 2024."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué establece el proyecto de ley?",
+       "paragraphs": [],
+       "bullets": [
+        "Establecer mecanismos para la recuperación de prestaciones indebidas y la compensación entre determinados importes.",
+        "Eximir a categorías de padres de las deudas vinculadas a prácticas administrativas anteriores.",
+        "La posibilidad de presentar una solicitud de devolución de importes para quienes ya los abonaron total o parcialmente.",
+        "La exención automática sin necesidad de presentar una nueva solicitud para las personas que aún tengan deudas registradas a su nombre.",
+        "La continuidad del pago de la asignación básica por hijos por parte del Banco de Seguros Sociales neerlandés (SVB), mientras que la administración de prestaciones determinará el derecho al apoyo vinculado a los ingresos familiares y a la ayuda para el cuidado de niños."
+       ]
+      },
+      {
+       "heading": "¿Quiénes son los afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Las familias marroquíes con derechos adquiridos para hijos residentes en Marruecos antes de la fecha de suspensión de la concesión de nuevos derechos el 2 de enero de 2021.",
+        "Los padres con importes pagados en exceso o deudas administrativas anteriores relacionadas con las asignaciones familiares en Países Bajos."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "Principios de diciembre: remisión del proyecto de ley n.º 37087 a la Cámara de Representantes neerlandesa.",
+        "Próximo 20 de enero: fecha límite para la recepción de observaciones parlamentarias sobre el proyecto de ley.",
+        "2 de enero de 2021: fecha en que se dejó de conceder nuevos derechos a asignaciones por hijos residentes en Marruecos."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "I Paesi Bassi si avviano a modificare la legge sulle assegni familiari internazionali per le famiglie marocchine",
+     "summary": "Il governo olandese ha trasmesso un disegno di legge al Parlamento per chiarire le norme giuridiche relative agli assegni familiari e agli aiuti internazionali, un provvedimento che interessa le famiglie marocchine beneficiarie della convenzione di sicurezza sociale del 1972.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il disegno di legge n. 37087 è stato trasmesso alla Camera dei Rappresentanti olandese all'inizio di questo mese di dicembre, al fine di regolare e chiarire la base giuridica per la gestione degli assegni familiari e dei sussidi legati al reddito nei casi in cui si sovrappongono i sistemi di sicurezza sociale di più Paesi.",
+        "Questa modifica riguarda in modo particolare le famiglie marocchine che ricevono assegni per figli residenti in Marocco sulla base della convenzione di sicurezza sociale firmata tra i due Paesi nel 1972, a seguito delle decisioni giudiziarie emesse nel 2023 e nel 2024."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa prevede il disegno di legge?",
+       "paragraphs": [],
+       "bullets": [
+        "L'introduzione di meccanismi per il recupero delle prestazioni non dovute e la compensazione tra determinati importi.",
+        "L'esenzione di alcune categorie di genitori dai debiti legati a precedenti prassi amministrative.",
+        "La possibilità di presentare domanda di rimborso delle somme per le persone che le hanno già versate totalmente o parzialmente.",
+        "L'esenzione automatica senza la necessità di presentare una nuova domanda per le persone che hanno ancora debiti registrati a loro carico.",
+        "La prosecuzione del pagamento dell'assegno di base per i figli da parte della Banca delle Assicurazioni Sociali olandese (SVB), mentre l'amministrazione dei sussidi stabilirà il diritto al sostegno legato al reddito familiare e all'aiuto per la cura dei figli."
+       ]
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Le famiglie marocchine con diritti acquisiti per figli residenti in Marocco prima della data di interruzione della concessione di nuovi diritti, il 2 gennaio 2021.",
+        "I genitori con somme erogate in eccesso o debiti amministrativi precedenti relativi agli assegni familiari nei Paesi Bassi."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "Inizio dicembre: trasmissione del disegno di legge n. 37087 alla Camera dei Rappresentanti olandese.",
+        "20 gennaio prossimo: termine stabilito per la ricezione delle osservazioni parlamentari sul disegno di legge.",
+        "2 gennaio 2021: data di interruzione della concessione di nuovi diritti agli assegni per i figli residenti in Marocco."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Nederland past wetgeving inzake internationale kinderbijslag aan voor Marokkaanse gezinnen",
+     "summary": "De Nederlandse regering heeft een wetsvoorstel ingediend bij het parlement om de juridische regels omtrent kinderbijslag en kindgebonden regelingen in internationale situaties te verduidelijken, wat van belang is voor Marokkaanse gezinnen die gebruikmaken van het sociale zekerheidsverdrag uit 1972.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Wetsvoorstel 37087 is begin december ingediend bij de Tweede Kamer der Staten-Generaal, met als doel de wettelijke grondslag voor het beheer van de kinderbijslag en inkomensafhankelijke kindregelingen aan te scherpen en te verduidelijken in situaties waarin sociale zekerheidsstelsels van meerdere landen samenkomen.",
+        "Deze wetswijziging heeft in het bijzonder betrekking op Marokkaanse gezinnen die kinderbijslag ontvangen voor kinderen die in Marokko wonen op basis van het in 1972 ondertekende sociale zekerheidsverdrag tussen beide landen, in navolging van rechterlijke uitspraken uit 2023 en 2024."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat staat er in het wetsvoorstel?",
+       "paragraphs": [],
+       "bullets": [
+        "Het instellen van mechanismen voor de terugvordering van onverschuldigde uitkeringen en verrekening tussen bepaalde bedragen.",
+        "Kwijtschelding voor categorieën ouders van schulden die verband houden met eerdere administratieve praktijken.",
+        "De mogelijkheid om een aanvraag in te dienen voor terugbetaling van bedragen voor mensen die deze eerder geheel of gedeeltelijk hebben voldaan.",
+        "Automatische kwijtschelding zonder dat een nieuwe aanvraag nodig is voor mensen die nog openstaande schulden hebben staan.",
+        "Voortzetting van de betaling van de basiskinderbijslag door de Sociale Verzekeringsbank (SVB), terwijl de toeslagendienst de rechtmatigheid vaststelt met betrekking tot de inkomensafhankelijke kindgebonden ondersteuning en kinderopvangtoeslag."
+       ]
+      },
+      {
+       "heading": "Voor wie is dit van toepassing?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokkaanse gezinnen met verworven rechten voor kinderen die in Marokko wonen vóór de datum van stopzetting van het toekennen van nieuwe rechten op 2 januari 2021.",
+        "Ouders met te veel ontvangen bedragen of eerdere administratieve schulden met betrekking tot de kinderbijslag in Nederland."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "Begin december: indiening van wetsvoorstel 37087 bij de Tweede Kamer.",
+        "20 januari aanstaande: uiterste datum voor het ontvangen van parlementaire opmerkingen over het wetsvoorstel.",
+        "2 januari 2021: datum van stopzetting van het verlenen van nieuwe rechten op kinderbijslag voor kinderen die in Marokko wonen."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Niederlande wollen Gesetz über internationale Familienleistungen für marokkanische Familien anpassen",
+     "summary": "Die niederländische Regierung hat dem Parlament einen Gesetzentwurf vorgelegt, um die rechtlichen Regeln für Familienleistungen und internationale Hilfen zu klären. Dies betrifft marokkanische Familien, die vom Sozialversicherungsabkommen von 1972 profitieren.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Der Gesetzentwurf Nr. 37087 wurde Anfang Dezember dem niederländischen Repräsentantenhaus vorgelegt, um die Rechtsgrundlage für die Verwaltung von Familienleistungen und einkommensabhängigen Hilfen in Fällen zu regeln und zu klären, in denen sich die Sozialversicherungssysteme mehrerer Länder überschneiden.",
+        "Diese Änderung betrifft insbesondere marokkanische Familien, die auf der Grundlage des 1972 zwischen den beiden Ländern unterzeichneten Sozialversicherungsabkommens Leistungen für in Marokko lebende Kinder beziehen, im Nachgang zu Gerichtsentscheidungen aus den Jahren 2023 und 2024."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was sieht der Gesetzentwurf vor?",
+       "paragraphs": [],
+       "bullets": [
+        "Einführung von Mechanismen zur Rückforderung unberechtigter Leistungen und zur Verrechnung bestimmter Beträge.",
+        "Befreiung von Elternkategorien von Schulden, die mit früheren Verwaltungspraktiken zusammenhängen.",
+        "Möglichkeit der Antragstellung auf Rückerstattung von Beträgen für Personen, die diese bereits ganz oder teilweise gezahlt haben.",
+        "Automatische Befreiung ohne Notwendigkeit eines neuen Antrags für Personen, deren Schulden noch eingetragen sind.",
+        "Fortführung der Auszahlung des Basiskindergeldes durch die niederländische Sozialversicherungsanstalt (SVB), während die Leistungsverwaltung den Anspruch auf einkommensabhängige Familienunterstützung und Kinderbetreuungshilfe ermittelt."
+       ]
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokkanische Familien mit erworbenen Rechten für in Marokko lebende Kinder vor dem Stichtag für die Einstellung der Gewährung neuer Rechte am 2. Januar 2021.",
+        "Eltern mit zu viel gezahlten Beträgen oder früheren Verwaltungsschulden im Zusammenhang mit Familienleistungen in den Niederlanden."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "Anfang Dezember: Übermittlung des Gesetzentwurfs Nr. 37087 an das niederländische Repräsentantenhaus.",
+        "20. Januar: Frist für den Eingang parlamentarischer Anmerkungen zum Gesetzentwurf.",
+        "2. Januar 2021: Datum der Einstellung der Gewährung neuer Rechte auf Kinderleistungen für in Marokko lebende Kinder."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Netherlands Moves to Amend International Family Benefit Law for Moroccan Families",
+     "summary": "The Dutch government has submitted a draft law to parliament to clarify legal rules regarding family allowances and international assistance, affecting Moroccan families benefiting from the 1972 social security agreement.",
+     "sections": [
+      {
+       "heading": "What Happened?",
+       "paragraphs": [
+        "Draft Law No. 37087 was submitted to the Dutch House of Representatives at the beginning of December to regulate and clarify the legal basis for managing family benefits and income-related support in cases where social security systems of multiple countries overlap.",
+        "This amendment specifically concerns Moroccan families receiving allowances for children residing in Morocco based on the social security agreement signed between the two countries in 1972, following court rulings issued in 2023 and 2024."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What Does the Draft Law State?",
+       "paragraphs": [],
+       "bullets": [
+        "Establishing mechanisms for the recovery of undue benefits and offsetting between certain amounts.",
+        "Exempting categories of parents from debts linked to past administrative practices.",
+        "The possibility of submitting a request to recover amounts for people who previously paid them back fully or partially.",
+        "Automatic exemption without the need to submit a new application for people who still have debts registered against them.",
+        "Continued payment of the basic child benefit by the Dutch Social Insurance Bank (SVB), while the benefits administration determines eligibility for income-linked family support and childcare benefit."
+       ]
+      },
+      {
+       "heading": "Who is Concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Moroccan families with acquired rights for children residing in Morocco prior to the cutoff date for granting new rights on January 2, 2021.",
+        "Parents with overpaid amounts or past administrative debts related to family allowances in the Netherlands."
+       ]
+      },
+      {
+       "heading": "Important Dates",
+       "paragraphs": [],
+       "bullets": [
+        "Early December: Submission of Draft Law No. 37087 to the Dutch House of Representatives.",
+        "Upcoming January 20: Deadline for receiving parliamentary comments on the draft law.",
+        "January 2, 2021: Date of stopping the granting of new rights for benefits for children residing in Morocco."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "tax",
+   "countries": [
+    "NL",
+    "MA"
+   ],
+   "status": "proposal",
+   "image": "https://i1.hespress.com/wp-content/overlay/2026/12/parlement-5.jpg",
+   "priority": 3,
+   "date": "2026-12-27T13:28:17.613Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "f8b50e27f98f",
    "title": "دراسة فرنسية لبحث مخاطر الاستغلال وحماية العاملات الموسميات المغربيات",

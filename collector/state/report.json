@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27T05:49:57.163Z",
+ "date": "2026-12-27T13:23:51.653Z",
  "sources": {
   "boe": {
    "total": 4,
@@ -91,12 +91,12 @@
    "kept": 0
   },
   "eldiario-desalambre": {
-   "total": 28,
-   "kept": 0
+   "total": 29,
+   "kept": 1
   },
   "lavanguardia": {
    "total": 100,
-   "kept": 2
+   "kept": 0
   },
   "europapress": {
    "total": 10,
@@ -107,7 +107,7 @@
    "kept": 0
   },
   "ansa": {
-   "total": 66,
+   "total": 63,
    "kept": 0
   },
   "rtbf": {
@@ -136,10 +136,10 @@
   },
   "cicnews": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "dw-ar": {
-   "total": 50,
+   "total": 49,
    "kept": 0
   },
   "france24-ar": {
@@ -152,11 +152,11 @@
   },
   "hespress": {
    "total": 12,
-   "kept": 1
+   "kept": 0
   },
   "lakome2": {
    "total": 12,
-   "kept": 0
+   "kept": 1
   },
   "alayam24": {
    "total": 10,
@@ -168,10 +168,12 @@
   },
   "al3omk": {
    "total": 20,
-   "kept": 2
+   "kept": 0
   }
  },
- "candidates": 6,
- "published": [],
+ "candidates": 4,
+ "published": [
+  "511b6cef9bcd"
+ ],
  "errors": []
 }
