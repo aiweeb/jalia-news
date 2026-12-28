@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27T19:49:52.329Z",
+ "date": "2026-12-28T01:10:29.712Z",
  "sources": {
   "boe": {
    "total": 4,
@@ -64,7 +64,8 @@
    "error": "HTTP 403"
   },
   "enar": {
-   "error": "fetch failed"
+   "total": 10,
+   "kept": 0
   },
   "picum": {
    "total": 10,
@@ -92,7 +93,7 @@
   },
   "eldiario-desalambre": {
    "total": 29,
-   "kept": 0
+   "kept": 1
   },
   "lavanguardia": {
    "total": 100,
@@ -104,10 +105,10 @@
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "ansa": {
-   "total": 63,
+   "total": 65,
    "kept": 0
   },
   "rtbf": {
@@ -139,12 +140,12 @@
    "kept": 0
   },
   "dw-ar": {
-   "total": 49,
-   "kept": 1
+   "total": 48,
+   "kept": 0
   },
   "france24-ar": {
    "total": 24,
-   "kept": 1
+   "kept": 0
   },
   "hespress-mre": {
    "total": 12,
@@ -152,26 +153,26 @@
   },
   "hespress": {
    "total": 12,
-   "kept": 4
+   "kept": 2
   },
   "lakome2": {
    "total": 12,
-   "kept": 1
+   "kept": 0
   },
   "alayam24": {
    "total": 10,
-   "kept": 2
+   "kept": 0
   },
   "hespress-fr": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "al3omk": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   }
  },
- "candidates": 10,
+ "candidates": 5,
  "published": [],
  "errors": []
 }
