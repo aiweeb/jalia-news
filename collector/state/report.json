@@ -1,13 +1,12 @@
 {
- "date": "2026-12-28T01:10:29.712Z",
+ "date": "2026-12-28T11:36:55.085Z",
  "sources": {
   "boe": {
-   "total": 4,
+   "total": 2,
    "kept": 0
   },
   "service-public": {
-   "total": 23,
-   "kept": 0
+   "error": "fetch failed"
   },
   "ind": {
    "total": 8,
@@ -35,11 +34,11 @@
   },
   "ec-press": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "ec-news": {
    "total": 30,
-   "kept": 0
+   "kept": 1
   },
   "europarl": {
    "total": 20,
@@ -77,7 +76,7 @@
   },
   "lemonde-societe": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   },
   "eldiario-sociedad": {
    "total": 20,
@@ -88,12 +87,11 @@
    "kept": 0
   },
   "france24-immigration": {
-   "total": 24,
-   "kept": 0
+   "error": "HTTP 403"
   },
   "eldiario-desalambre": {
    "total": 29,
-   "kept": 1
+   "kept": 0
   },
   "lavanguardia": {
    "total": 100,
@@ -101,14 +99,14 @@
   },
   "europapress": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 0
+   "kept": 2
   },
   "ansa": {
-   "total": 65,
+   "total": 71,
    "kept": 0
   },
   "rtbf": {
@@ -117,14 +115,14 @@
   },
   "7sur7": {
    "total": 30,
-   "kept": 0
+   "kept": 1
   },
   "lalibre": {
    "total": 100,
    "kept": 0
   },
   "vrt": {
-   "total": 50,
+   "total": 49,
    "kept": 0
   },
   "nos": {
@@ -140,12 +138,12 @@
    "kept": 0
   },
   "dw-ar": {
-   "total": 48,
-   "kept": 0
+   "total": 49,
+   "kept": 1
   },
   "france24-ar": {
    "total": 24,
-   "kept": 0
+   "kept": 2
   },
   "hespress-mre": {
    "total": 12,
@@ -153,11 +151,11 @@
   },
   "hespress": {
    "total": 12,
-   "kept": 2
+   "kept": 0
   },
   "lakome2": {
    "total": 12,
-   "kept": 0
+   "kept": 2
   },
   "alayam24": {
    "total": 10,
@@ -172,7 +170,11 @@
    "kept": 1
   }
  },
- "candidates": 5,
- "published": [],
- "errors": []
+ "candidates": 14,
+ "published": [
+  "a25014355f9a"
+ ],
+ "errors": [
+  "AI رجع JSON غير صالح: {\n  \"title\": \"إيطاليا: أزمة في نظام حصص العمل (decreto flussi) وبزاف ديال الطلبات ماكيكملوش\",\n  \"s"
+ ]
 }
