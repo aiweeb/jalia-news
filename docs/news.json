@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T11:41:02.733Z",
- "count": 57,
+ "updatedAt": "2026-12-28T22:32:57.520Z",
+ "count": 58,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,306 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "4f9fb47d6444",
+   "title": "كيبيك: زيادة فـ رسوم طلبات الهجرة والإقامة ولمّ الشمل ابتداء من 2027",
+   "summary": "حكومة مقاطعة كيبيك فـ كندا غادي تزيد بنسبة 3.15% فـ مصاريف طلبات الهجرة الدائمة والمؤقتة ولمّ الشمل ابتداء من 1 يناير 2027. الزيادة غادي تشمل حتى معادلة الشواهد الأجنبية وشروط الدخل الأدنى للكفالة العائلية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، علنات وزارة الهجرة فـ مقاطعة كيبيك الكندية (MII) على زيادة بنسبة 3.15% فـ الرسوم الإدارية لمعالجة ملفات الهجرة الدائمة، والمؤقتة، ولمّ الشمل العائلي.",
+      "هاد النسبة تحددات حسب معدل التضخم فـ المقاطعة، وغادي تطبق حتى على معايير القدرة المالية، يعني الحد الأدنى ديال المدخول المطلوب للناس اللي باغين يديرو الكفالة العائلية (parrainage). فـ نفس الوقت، رسوم المعادلة والمقارنة ديال الشواهد الدراسية من خارج كيبيك (évaluation comparative des études) غادي ترتفع بنسبة 36%، من 141 إلى 192 دولار كندي."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "العمال المؤهلون (travailleurs qualifiés) الراغبون فـ شهادة الاختيار (CSQ): الرسوم غاتولي 970 دولار بلاصة 940 دولار، مع 207 دولار لكل فرد مرافق من العائلة.",
+      "الطلبة الأجانب للحصول على شهادة القبول فـ كيبيك (CAQ): الرسوم غاترتفع من 135 إلى 139 دولار.",
+      "العمال المؤقتون الأجانب: الرسوم غاتولي 240 دولار بلاصة 233 دولار.",
+      "الكفالة العائلية (لمّ الشمل): التكلفة غاترتفع للشخص الأول المكفول إلى 346 دولار (عوض 335)، ولكل شخص إضافي 139 دولار (عوض 135).",
+      "أصحاب الشواهد الأجنبية الراغبون فـ الحصول على التقييم المقارن لشواهدهم."
+     ]
+    },
+    {
+     "heading": "شنو خاصك تعرف؟",
+     "paragraphs": [],
+     "bullets": [
+      "هاد الرسوم خاصة فقط بحكومة كيبيك، ومفروقة على الرسوم الفيدرالية اللي كتخلصها لوزارة الهجرة الكندية (IRCC) بخصوص تصاريح العمل، الدراسة، أو الإقامة الدائمة.",
+      "البيان ما وضحش كيفاش غادي يتم التعامل مع الطلبات اللي تقدمات قبل 1 يناير 2027 ولكن المعالجة ديالها غاتدار من بعد هاد التاريخ."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "31 دجنبر 2026: آخر أجل لتطبيق الرسوم القديمة المعمول بها حالياً.",
+      "1 يناير 2027: بداية التطبيق الرسمي للأسعار والرسوم الجديدة."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Québec : hausse des frais pour les demandes d'immigration, de séjour et de regroupement familial à partir de 2027",
+     "summary": "Le gouvernement de la province de Québec, au Canada, augmentera de 3,15 % les frais liés aux demandes d'immigration permanente, temporaire et de regroupement familial à compter du 1er janvier 2027. Cette hausse touchera également l'évaluation comparative des diplômes étrangers et les critères de revenu minimum pour le parrainage familial.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, le ministère de l'Immigration de la province canadienne du Québec (MII) a annoncé une hausse de 3,15 % des frais administratifs pour le traitement des dossiers d'immigration permanente, temporaire et de regroupement familial.",
+        "Ce taux a été fixé en fonction de l'inflation dans la province et s'appliquera également aux critères de capacité financière, c'est-à-dire le revenu minimum exigé pour les personnes souhaitant effectuer un parrainage familial. Dans le même temps, les frais pour l'évaluation comparative des études effectuées hors du Québec vont augmenter de 36 %, passant de 141 à 192 dollars canadiens."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les travailleurs qualifiés demandant un certificat de sélection (CSQ) : les frais passeront à 970 dollars au lieu de 940 dollars, plus 207 dollars pour chaque membre de la famille qui accompagne.",
+        "Les étudiants étrangers pour l'obtention du certificat d'acceptation du Québec (CAQ) : les frais augmenteront de 135 à 139 dollars.",
+        "Les travailleurs temporaires étrangers : les frais seront de 240 dollars au lieu de 233 dollars.",
+        "Le parrainage familial (regroupement familial) : le coût augmentera à 346 dollars pour la première personne parrainée (au lieu de 335), et à 139 dollars pour chaque personne supplémentaire (au lieu de 135).",
+        "Les titulaires de diplômes étrangers souhaitant obtenir une évaluation comparative des études."
+       ]
+      },
+      {
+       "heading": "Ce qu'il faut savoir",
+       "paragraphs": [],
+       "bullets": [
+        "Ces frais s'appliquent uniquement au gouvernement du Québec et sont distincts des frais fédéraux versés à Immigration, Réfugiés et Citoyenneté Canada (IRCC) pour les permis de travail, d'études ou la résidence permanente.",
+        "Le communiqué n'a pas précisé comment seront traitées les demandes déposées avant le 1er janvier 2027 mais examinées après cette date."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 décembre 2026 : dernière date d'application des anciens tarifs actuellement en vigueur.",
+        "1er janvier 2027 : entrée en vigueur officielle des nouveaux tarifs et frais."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Quebec: aumento de las tarifas para solicitudes de inmigración, residencia y reagrupación familiar a partir de 2027",
+     "summary": "El gobierno de la provincia de Quebec, en Canadá, aumentará un 3,15% las tarifas de las solicitudes de inmigración permanente, temporal y reagrupación familiar a partir del 1 de enero de 2027. La subida afectará también a la homologación de títulos extranjeros y a los requisitos de ingresos mínimos para el patrocinio familiar.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de prensa, el Ministerio de Inmigración de la provincia canadiense de Quebec (MII) ha anunciado un incremento del 3,15% en las tasas administrativas para la tramitación de expedientes de inmigración permanente, temporal y reagrupación familiar.",
+        "Este porcentaje se ha determinado en función de la tasa de inflación en la provincia y se aplicará también a los criterios de capacidad financiera, es decir, los ingresos mínimos exigidos para quienes deseen tramitar un parrainage (patrocinio familiar). Al mismo tiempo, las tasas para la évaluation comparative des études (evaluación comparativa de estudios extranjeros) aumentarán un 36%, pasando de 141 a 192 dólares canadienses."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes se ven afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los trabajadores cualificados (travailleurs qualifiés) que soliciten el certificado de selección (CSQ): la tasa pasará a 970 dólares en lugar de 940 dólares, más 207 dólares por cada familiar acompañante.",
+        "Los estudiantes extranjeros para la obtención del certificado de aceptación de Quebec (CAQ): las tasas subirán de 135 a 139 dólares.",
+        "Los trabajadores extranjeros temporales: las tasas pasarán a 240 dólares en lugar de 233 dólares.",
+        "El patrocinio familiar (reagrupación familiar): el coste subirá a 346 dólares para la primera persona apadrinada (en lugar de 335) y a 139 dólares por cada persona adicional (en lugar de 135).",
+        "Los titulares de títulos extranjeros que soliciten la evaluación comparativa de sus estudios."
+       ]
+      },
+      {
+       "heading": "¿Qué debes saber?",
+       "paragraphs": [],
+       "bullets": [
+        "Estas tasas corresponden exclusivamente al gobierno de Quebec y son independientes de las tarifas federales que se abonan a Inmigración de Canadá (IRCC) para permisos de trabajo, estudios o residencia permanente.",
+        "El comunicado no aclaró cómo se gestionarán las solicitudes presentadas antes del 1 de enero de 2027 cuya tramitación se lleve a cabo después de esa fecha."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "31 de diciembre de 2026: último día de aplicación de las tarifas antiguas actualmente en vigor.",
+        "1 de enero de 2027: inicio oficial de la aplicación de los nuevos precios y tarifas."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Québec: aumento delle tariffe per domande di immigrazione, soggiorno e ricongiungimento familiare dal 2027",
+     "summary": "Il governo della provincia del Québec, in Canada, aumenterà del 3,15% le spese per le domande di immigrazione permanente, temporanea e di ricongiungimento familiare a partire dal 1° gennaio 2027. L'aumento riguarderà anche l'omologazione dei titoli di studio esteri e i requisiti di reddito minimo per la sponsorizzazione familiare.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, il Ministero dell'Immigrazione della provincia canadese del Québec (MII) ha annunciato un aumento del 3,15% delle spese amministrative per la gestione delle pratiche di immigrazione permanente, temporanea e di ricongiungimento familiare.",
+        "Tale percentuale è stata fissata in base al tasso di inflazione provinciale e si applicherà anche ai criteri di capacità finanziaria, ovvero il reddito minimo richiesto a chi intende avviare un parrainage (sponsorizzazione familiare). Allo stesso tempo, i costi per l'évaluation comparative des études (valutazione comparativa dei titoli di studio esteri) saliranno del 36%, passando da 141 a 192 dollari canadesi."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "I lavoratori qualificati (travailleurs qualifiés) che richiedono il certificato di selezione (CSQ): la tariffa salirà a 970 dollari invece di 940, con 207 dollari aggiuntivi per ogni familiare a carico al seguito.",
+        "Gli studenti stranieri per il rilascio del certificato di accettazione del Québec (CAQ): le spese aumenteranno da 135 a 139 dollari.",
+        "I lavoratori temporanei stranieri: la tassa sarà di 240 dollari invece di 233.",
+        "Il ricongiungimento familiare (parrainage): il costo aumenterà a 346 dollari per la prima persona sponsorizzata (invece di 335) e a 139 dollari per ogni persona aggiuntiva (invece di 135).",
+        "I possessori di titoli di studio esteri che desiderano ottenere la valutazione comparativa dei propri studi."
+       ]
+      },
+      {
+       "heading": "Cosa c'è da sapere?",
+       "paragraphs": [],
+       "bullets": [
+        "Queste tariffe riguardano esclusivamente il governo del Québec e sono separate dalle tasse federali corrisposte a IRCC per visti di lavoro, studio o residenza permanente.",
+        "Il comunicato non ha chiarito come verranno trattate le domande inviate prima del 1° gennaio 2027 ma elaborate successivamente a tale data."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "31 dicembre 2026: ultimo giorno di validità delle vecchie tariffe attualmente in vigore.",
+        "1° gennaio 2027: decorrenza ufficiale delle nuove tariffe e tariffe aggiornate."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Quebec: verhoging van kosten voor immigratie-, verblijfs- en gezinsherenigingsaanvragen vanaf 2027",
+     "summary": "De regering van de Canadese provincie Quebec verhoogt vanaf 1 januari 2027 de administratieve kosten voor permanente, tijdelijke en gezinsherenigingsaanvragen met 3,15%. De stijging geldt ook voor de diplomawaardering van buitenlandse diploma's en de minimale inkomenseisen voor gezinshereniging.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft het ministerie van Immigratie van de Canadese provincie Quebec (MII) een verhoging van 3,15% aangekondigd van de administratieve leges voor de verwerking van permanente, tijdelijke en gezinsherenigingsdossiers.",
+        "Dit percentage is gebaseerd op het inflatiepercentage in de provincie en zal ook gelden voor de financiële draagkrachtcriteria, oftewel het vereiste minimuminkomen voor wie een parrainage (gezinshereniging/sponsoring) wil doen. Tegelijkertijd stijgen de kosten voor de évaluation comparative des études (vergelijkende evaluatie van buitenlandse studies) met 36%, van 141 naar 192 Canadese dollar."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie heeft hiermee te maken?",
+       "paragraphs": [],
+       "bullets": [
+        "Geschoolde werknemers (travailleurs qualifiés) die een selectiecertificaat (CSQ) aanvragen: de kosten worden 970 dollar in plaats van 940 dollar, plus 207 dollar voor elk meereizend gezinslid.",
+        "Buitenlandse studenten voor het verkrijgen van het acceptatiecertificaat van Quebec (CAQ): de kosten stijgen van 135 naar 139 dollar.",
+        "Tijdelijke buitenlandse werknemers: de leges worden 240 dollar in plaats van 233 dollar.",
+        "Gezinssponsoring (parrainage): de kosten voor de eerste gesponsorde persoon stijgen naar 346 dollar (in plaats van 335), en naar 139 dollar voor elke extra persoon (in plaats van 135).",
+        "Houders van buitenlandse diploma's die een vergelijkende evaluatie van hun opleiding aanvragen."
+       ]
+      },
+      {
+       "heading": "Wat moet u weten?",
+       "paragraphs": [],
+       "bullets": [
+        "Deze tarieven gelden uitsluitend voor de regering van Quebec en staan los van de federale kosten die aan de Canadese immigratiedienst (IRCC) worden betaald voor werk-, studie- of permanente verblijfsvergunningen.",
+        "In de mededeling werd niet duidelijk gemaakt hoe zal worden omgegaan met aanvragen die vóór 1 januari 2027 zijn ingediend maar pas na die datum worden verwerkt."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "31 december 2026: laatste dag waarop de huidige oude tarieven van toepassing zijn.",
+        "1 januari 2027: officiële ingangsdatum van de nieuwe prijzen en tarieven."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Quebec: Erhöhung der Gebühren für Einwanderungs-, Aufenthalts- und Familienzusammenführungsanträge ab 2027",
+     "summary": "Die Regierung der kanadischen Provinz Quebec wird die Gebühren für Anträge auf Daueraufenthalt, befristeten Aufenthalt und Familienzusammenführung ab dem 1. Januar 2027 um 3,15 % anheben. Die Erhöhung umfasst auch die Anerkennung ausländischer Bildungsabschlüsse sowie die Mindesteinkommensanforderungen für das Familiensponsoring.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge hat das Einwanderungsministerium der kanadischen Provinz Quebec (MII) eine Erhöhung der Verwaltungsgebühren für die Bearbeitung von Anträgen auf Daueraufenthalt, befristeten Aufenthalt und Familienzusammenführung um 3,15 % angekündigt.",
+        "Dieser Satz orientiert sich an der Inflationsrate der Provinz und wird auch auf die Kriterien der finanziellen Leistungsfähigkeit angewandt, also auf das Mindesteinkommen für Personen, die ein parrainage (Familiensponsoring) beantragen. Gleichzeitig steigen die Gebühren für die évaluation comparative des études (vergleichende Bewertung ausländischer Bildungsabschlüsse) um 36 % von 141 auf 192 kanadische Dollar."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Qualifizierte Fachkräfte (travailleurs qualifiés), die ein Auswahlzertifikat (CSQ) beantragen: Die Gebühr steigt von 940 auf 970 Dollar, zuzüglich 207 Dollar für jedes begleitende Familienmitglied.",
+        "Ausländische Studierende für das Zulassungszertifikat von Quebec (CAQ): Die Gebühren steigen von 135 auf 139 Dollar.",
+        "Ausländische Zeitarbeitnehmer: Die Gebühr beträgt 240 Dollar statt bisher 233 Dollar.",
+        "Familienzusammenführung (parrainage): Die Kosten steigen für die erste gesponserte Person auf 346 Dollar (statt 335) und für jede weitere Person auf 139 Dollar (statt 135).",
+        "Inhaber ausländischer Abschlüsse, die eine vergleichende Bewertung ihrer Bildungsabschlüsse anstreben."
+       ]
+      },
+      {
+       "heading": "Was Sie wissen müssen",
+       "paragraphs": [],
+       "bullets": [
+        "Diese Gebühren gelten ausschließlich für die Regierung von Quebec und sind unabhängig von den Bundesgebühren, die an die kanadische Einwanderungsbehörde (IRCC) für Arbeits-, Studien- oder Daueraufenthaltserlaubnisse gezahlt werden.",
+        "Aus der Mitteilung ging nicht hervor, wie Anträge gehandhabt werden, die vor dem 1. Januar 2027 eingereicht, aber erst danach bearbeitet werden."
+       ]
+      },
+      {
+       "heading": "Wichtige Daten",
+       "paragraphs": [],
+       "bullets": [
+        "31. Dezember 2026: Letzter Tag für die Gültigkeit der derzeitigen alten Gebühren.",
+        "1. Januar 2027: Offizieller Beginn der Anwendung der neuen Preise und Gebühren."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Quebec: Increase in immigration, residency, and family reunification fees starting in 2027",
+     "summary": "The government of the province of Quebec in Canada will increase fees for permanent, temporary, and family reunification immigration applications by 3.15% starting January 1, 2027. The increase will also apply to the comparative evaluation of foreign credentials and the minimum income requirements for family sponsorship.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the Ministry of Immigration of the Canadian province of Quebec (MII) announced a 3.15% increase in administrative processing fees for permanent, temporary, and family reunification immigration files.",
+        "This rate was set based on the provincial inflation rate and will also apply to financial capacity criteria, meaning the minimum income required for individuals wishing to sponsor relatives (parrainage). At the same time, fees for the comparative evaluation of studies completed outside Quebec (évaluation comparative des études) will jump by 36%, rising from 141 to 192 Canadian dollars."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is affected?",
+       "paragraphs": [],
+       "bullets": [
+        "Skilled workers (travailleurs qualifiés) applying for a selection certificate (CSQ): fees will increase to $970 instead of $940, plus $207 for each accompanying family member.",
+        "International students applying for the Quebec acceptance certificate (CAQ): fees will rise from $135 to $139.",
+        "Temporary foreign workers: fees will be $240 instead of $233.",
+        "Family sponsorship (parrainage): the cost will rise to $346 for the first sponsored person (up from $335), and to $139 for each additional person (up from $135).",
+        "Holders of foreign diplomas applying for a comparative evaluation of their studies."
+       ]
+      },
+      {
+       "heading": "What you need to know",
+       "paragraphs": [],
+       "bullets": [
+        "These fees are specific only to the Government of Quebec and are separate from federal fees paid to Immigration, Refugees and Citizenship Canada (IRCC) for work permits, study permits, or permanent residency.",
+        "The announcement did not clarify how applications submitted before January 1, 2027, but processed after that date, will be handled."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 31, 2026: Last day the current old fee schedule applies.",
+        "January 1, 2027: Official entry into force of the new prices and fees."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Quebec-fee-increases-2027.jpg",
+   "priority": 2,
+   "date": "2026-12-28T22:32:57.238Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "a25014355f9a",
    "title": "بطاقة التغطية الصحية الأوروبية (EHIC): كيفاش تستفيد من العلاج مجاناً ولا بتعويض أثناء السفر فـ أوروبا؟",
