@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T22:32:57.520Z",
- "count": 58,
+ "updatedAt": "2026-12-29T07:15:05.305Z",
+ "count": 59,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,237 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "c8a742652e3b",
+   "title": "جدل فرنسي حول تشديد مراقبة الإعانات الاجتماعية ومعاشات التقاعد بالمغرب",
+   "summary": "طالب سيناتور فرنسي الحكومة بتشديد مراقبة شروط الإقامة للاستفادة من إعانة التضامن ومعاشات التقاعد خارج فرنسا، بما في ذلك المغرب. المقترحات ما زالت في إطار سؤال برلماني وبدون تغييرات قانونية حالية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "دعا سيناتور فرنسي الحكومة إلى تشديد مراقبة شروط الاستفادة من بعض الإعانات الاجتماعية ومعاشات التقاعد المؤداة خارج البلاد، مستحضرا المغرب ضمن البلدان المعنية.",
+      "البرلماني أثار مسألة استمرار بعض الأشخاص المقيمين بالمغرب في الحصول على إعانة التضامن النشط (RSA) رغم أنها تشترط الإقامة الفعلية بفرنسا. كما أشار إلى تقارير سابقة تحدثت عن حالات تتعلق باستمرار صرف معاشات التقاعد بعد الوفاة.",
+      "حسب تقارير إعلامية، وباقي ماتأكدش رسميا، هذه المطالب عبارة عن سؤال برلماني موجه للحكومة، ومازال ماكاين حتى قرار رسمي أو تغيير في القوانين الجارية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المستفيدون من إعانة التضامن النشط (RSA) المقيمون خارج فرنسا.",
+      "المتقاعدون المقيمون بالمغرب ويستفيدون من صناديق التقاعد الفرنسية."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "الشيء الذي لم يتغير: القواعد القانونية الحالية للاستفادة من المعاشات والإعانات ما زالت كما هي.",
+      "الاستمرار في احترام الإجراءات المعمول بها حاليا لدى مصالح التقاعد وإثبات استمرار الحياة عند الطلب."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Débat en France sur le renforcement du contrôle des aides sociales et des pensions de retraite au Maroc",
+     "summary": "Un sénateur français a demandé au gouvernement de durcir le contrôle des conditions de résidence pour bénéficier de l'allocation de solidarité et des pensions de retraite hors de France, y compris au Maroc. Les propositions restent dans le cadre d'une question parlementaire et sans changements juridiques actuels.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Un sénateur français a appelé le gouvernement à renforcer le contrôle des conditions d'éligibilité à certaines aides sociales et pensions de retraite versées à l'étranger, citant le Maroc parmi les pays concernés.",
+        "Le parlementaire a soulevé la question de personnes résidant au Maroc qui continuent de percevoir le revenu de solidarité active (RSA) bien que celui-ci exige une résidence effective en France. Il a également évoqué des rapports antérieurs faisant état de cas de versement de pensions de retraite après le décès.",
+        "Selon des rapports médiatiques, et cela n'a pas encore été officiellement confirmé, ces demandes prennent la forme d'une question parlementaire adressée au gouvernement, et il n'y a pour l'instant aucune décision officielle ni modification des lois en vigueur."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les bénéficiaires du revenu de solidarité active (RSA) résidant hors de France.",
+        "Les retraités résidant au Maroc et bénéficiant des caisses de retraite françaises."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Ce qui n'a pas changé : les règles juridiques actuelles pour bénéficier des pensions et des aides restent inchangées.",
+        "Continuer à respecter les procédures actuellement en vigueur auprès des services de retraite et fournir un justificatif d'existence à la demande."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Debate en Francia sobre el endurecimiento del control de las ayudas sociales y las pensiones de jubilación en Marruecos",
+     "summary": "Un senador francés ha pedido al Gobierno que endurezca el control de los requisitos de residencia para beneficiarse de la ayuda de solidaridad y de las pensiones de jubilación fuera de Francia, incluido Marruecos. Las propuestas siguen en el marco de una pregunta parlamentaria y sin cambios legales actuales.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Un senador francés ha pedido al Gobierno que refuerce el control de las condiciones para recibir ciertas ayudas sociales y pensiones de jubilación pagadas en el extranjero, mencionando a Marruecos entre los países afectados.",
+        "El parlamentario planteó la cuestión de personas residentes en Marruecos que siguen recibiendo la renta de solidaridad activa (RSA) a pesar de que esta exige la residencia efectiva en Francia. También señaló informes anteriores que hablaban de casos relacionados con la continuidad del pago de pensiones de jubilación tras el fallecimiento.",
+        "Según informes de prensa, y aún no se ha confirmado oficialmente, estas demandas consisten en una pregunta parlamentaria dirigida al Gobierno, y todavía no hay ninguna decisión oficial ni modificación en las leyes vigentes."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quién está afectado?",
+       "paragraphs": [],
+       "bullets": [
+        "Los beneficiarios de la renta de solidaridad activa (RSA) que residen fuera de Francia.",
+        "Los pensionistas residentes en Marruecos que se benefician de las cajas de pensiones francesas."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Lo que no ha cambiado: las normas legales actuales para beneficiarse de las pensiones y ayudas siguen siendo las mismas.",
+        "Continuar respetando los procedimientos vigentes actualmente ante los servicios de pensiones y presentar la fe de vida cuando se solicite."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Dibattito in Francia sul rafforzamento del controllo delle prestazioni sociali e delle pensioni di vecchiaia in Marocco",
+     "summary": "Un senatore francese ha chiesto al governo di rafforzare il controllo dei requisiti di residenza per beneficiare dell'assegno di solidarietà e delle pensioni di vecchiaia al di fuori della Francia, compreso il Marocco. Le proposte rimangono nell'ambito di un'interrogazione parlamentare e senza attuali modifiche legislative.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Un senatore francese ha invitato il governo a rafforzare il controllo delle condizioni per beneficiare di alcune prestazioni sociali e pensioni di vecchiaia erogate all'estero, menzionando il Marocco tra i Paesi interessati.",
+        "Il parlamentare ha sollevato la questione di persone residenti in Marocco che continuano a percepire il reddito di solidarietà attiva (RSA) nonostante questo richieda una residenza effettiva in Francia. Ha inoltre fatto riferimento a precedenti rapporti che parlavano di casi relativi alla continua erogazione delle pensioni dopo il decesso.",
+        "Secondo i rapporti dei media, e non è stato ancora confermato ufficialmente, queste richieste sono sotto forma di un'interrogazione parlamentare rivolta al governo, e non vi è ancora alcuna decisione ufficiale o modifica delle leggi in vigore."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è coinvolto?",
+       "paragraphs": [],
+       "bullets": [
+        "I beneficiari del reddito di solidarietà attiva (RSA) residenti al di fuori della Francia.",
+        "I pensionati residenti in Marocco che beneficiano delle casse pensioni francesi."
+       ]
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Ciò che non è cambiato: le attuali regole giuridiche per beneficiare di pensioni e sussidi rimangono invariate.",
+        "Continuare a rispettare le procedure attualmente in vigore presso gli enti previdenziali e dimostrare l'esistenza in vita su richiesta."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Frans debat over strengere controle op sociale uitkeringen en pensioenen in Marokko",
+     "summary": "Een Franse senator heeft de regering verzocht de controle op de verblijfsvoorwaarden voor het ontvangen van solidariteitsuitkeringen en pensioenen buiten Frankrijk, inclusief Marokko, aan te scherpen. De voorstellen vallen nog onder een parlementaire vraag en er zijn momenteel geen wetswijzigingen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Een Franse senator heeft de regering opgeroepen om de controle op de voorwaarden voor het ontvangen van bepaalde sociale uitkeringen en pensioenen die in het buitenland worden uitbetaald, aan te scherpen, waarbij Marokko als een van de betrokken landen werd genoemd.",
+        "Het parlementslid kaartte de kwestie aan dat sommige personen die in Marokko verblijven, de actieve solidariteitsuitkering (RSA) blijven ontvangen, ondanks dat hiervoor daadwerkelijk verblijf in Frankrijk is vereist. Hij verwees ook naar eerdere rapporten over gevallen waarin pensioenen na het overlijden blequen worden uitbetaald.",
+        "Volgens mediaberichten – en dit is nog niet officieel bevestigd – hebben deze eisen de vorm van een parlementaire vraag aan de regering, en is er vooralsnog geen sprake van een officieel besluit of een wijziging van de geldende wetgeving."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie is erbij betrokken?",
+       "paragraphs": [],
+       "bullets": [
+        "Ontvangers van de actieve solidariteitsuitkering (RSA) die buiten Frankrijk verblijven.",
+        "Gepensioneerden die in Marokko wonen en een uitkering ontvangen van Franse pensioenfondsen."
+       ]
+      },
+      {
+       "heading": "Wat moet je doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Wat niet is veranderd: de huidige wettelijke regels om in aanmerking te komen voor pensioenen en uitkeringen blijven hetzelfde.",
+        "Blijf de huidige procedures bij de pensioendiensten naleven en toon op verzoek aan dat u in leven bent (attestatie van leven)."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Französische Debatte über verschärfte Kontrollen von Sozialleistungen und Renten in Marokko",
+     "summary": "Ein französischer Senator hat die Regierung aufgefordert, die Überprüfung der Wohnsitzvoraussetzungen für den Bezug von Solidaritätsleistungen und Renten außerhalb Frankreichs, einschließlich Marokkos, zu verschärfen. Die Vorschläge befinden sich im Rahmen einer parlamentarischen Anfrage und es gibt derzeit keine Gesetzesänderungen.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Ein französischer Senator hat die Regierung aufgefordert, die Kontrolle der Bedingungen für den Bezug bestimmter im Ausland ausgezahlter Sozialleistungen und Renten zu verschärfen, und dabei Marokko als eines der betroffenen Länder genannt.",
+        "Der Parlamentarier warf die Frage auf, dass einige in Marokko lebende Personen weiterhin das aktive Solidaritätseinkommen (RSA) beziehen, obwohl dies einen tatsächlichen Wohnsitz in Frankreich voraussetzt. Er verwies auch auf frühere Berichte über Fälle, in denen Rentenzahlungen nach dem Tod fortgesetzt wurden.",
+        "Berichten zufolge – und dies wurde noch nicht offiziell bestätigt – handelt es sich bei diesen Forderungen um eine an die Regierung gerichtete parlamentarische Anfrage, und es gibt bislang weder einen offiziellen Beschluss noch eine Änderung der geltenden Gesetze."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Empfänger des aktiven Solidaritätseinkommens (RSA), die außerhalb Frankreichs leben.",
+        "In Marokko lebende Rentner, die Leistungen aus französischen Rentenkassen beziehen."
+       ]
+      },
+      {
+       "heading": "Was musst du tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Was sich nicht geändert hat: Die geltenden gesetzlichen Bestimmungen für den Bezug von Renten und Beihilfen bleiben unverändert.",
+        "Die derzeit bei den Rentenämtern üblichen Verfahren weiterhin einhalten und auf Verlangen eine Lebensbescheinigung vorlegen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "French debate on tightening control over social benefits and retirement pensions in Morocco",
+     "summary": "A French senator has asked the government to tighten the residency condition controls for receiving solidarity benefits and retirement pensions outside of France, including Morocco. The proposals remain within the framework of a parliamentary question and without current legal changes.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "A French senator called on the government to tighten the monitoring of the conditions for receiving certain social benefits and retirement pensions paid abroad, mentioning Morocco among the countries concerned.",
+        "The parliamentarian raised the issue of some individuals residing in Morocco continuing to receive the active solidarity income (RSA) despite the fact that it requires actual residency in France. He also pointed to previous reports concerning cases of retirement pensions continuing to be paid after death.",
+        "According to media reports—and this has not been officially confirmed yet—these demands take the form of a parliamentary question addressed to the government, and there is still no official decision or change in the current laws."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Recipients of the active solidarity income (RSA) residing outside of France.",
+        "Retirees residing in Morocco who benefit from French pension funds."
+       ]
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [],
+       "bullets": [
+        "What hasn't changed: The current legal rules for receiving pensions and benefits remain the same.",
+        "Continue to comply with the procedures currently in force with the pension departments and provide proof of life upon request."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "tax",
+   "countries": [
+    "FR",
+    "MA"
+   ],
+   "status": "proposal",
+   "image": "https://i1.hespress.com/wp-content/overlay/2023/06/retraites-france-maroc-chibanis.jpg",
+   "priority": 2,
+   "date": "2026-12-29T07:15:04.926Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "4f9fb47d6444",
    "title": "كيبيك: زيادة فـ رسوم طلبات الهجرة والإقامة ولمّ الشمل ابتداء من 2027",
