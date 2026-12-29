@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T17:23:21.322Z",
- "count": 61,
+ "updatedAt": "2026-12-29T23:48:56.172Z",
+ "count": 63,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,545 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "bb4406e7267a",
+   "title": "كندا: كيفاش تقدر تاخد الجنسية عن طريق الجدود والنسب العائلي؟",
+   "summary": "تقارير إعلامية كتوضح تفاصيل الحصول على إثبات الجنسية الكندية بالنسب للأشخاص اللي عندهم جدود كنديين. هاد الإجراء كيرجع لقانون حيد شرط حصر الجنسية فالجيل الأول المزداد خارج كندا.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، كندا كتسمح للأشخاص اللي عندهم جد أو جدة (أو أسلاف أقدم) كندي الجنسية باش يطالبو بإثبات الجنسية الكندية (proof of citizenship) عن طريق النسب، حتى وإلا تزادو خارج كندا وعمرهم ما عاشو فيها.",
+      "هاد التغيير جا بعدما كان القانون كيحبس انتقال الجنسية عند الجيل الأول فقط اللي تولد برا كندا، ولكن قانون (Bill C-3) لغى هاد القيد بالنسبة للناس اللي تزادو قبل تاريخ 15 دجنبر 2025."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "أي شخص تزاد برا كندا وعندو جد أو جدة تزدادو فكندا ولا خداو الجنسية قبل ولادة الوالدين ديالو.",
+      "الأشخاص اللي كينتاميو لسلسلة عائلية مباشرة وما مقطوعاش كتربطهم بالشخص الكندي.",
+      "الناس اللي تزادو قبل 15 دجنبر 2025، حيث القانون ما كيحددش عدد الأجيال للوراء فهاد الحالة."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "ما كتقدمش طلب للتجنيس من الصفر، ولكن كتدفع طلب للحصول على وثيقة إثبات أنك أصلا مواطن كندي.",
+      "خاصك تجمع وثائق رسمية وسلسلة متصلة من عقود الازدياد (birth certificates) اللي كتبين العلاقة بين الوالدين والجدود.",
+      "تقديم وثائق أساسية أصلية مثل شواهد الازدياد أو شواهد الجنسية الكندية للجد أو الجدة، وعقود الزواج إلا كان تغيير فالكنية."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "15 دجنبر 2025: تاريخ إلغاء حد الجيل الأول للأشخاص المزدادين قبله؛ أما اللي كيتزادوا من بعد هاد التاريخ فكيخضعوا لشروط إضافية."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Canada : Comment obtenir la nationalité par filiation et par les grands-parents ?",
+     "summary": "Des rapports médiatiques expliquent les détails de l'obtention d'une preuve de citoyenneté canadienne (proof of citizenship) par filiation pour les personnes ayant des ancêtres canadiens. Cette mesure découle d'une loi qui a supprimé la limite de transmission de la nationalité à la première génération née à l'étranger.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, le Canada permet aux personnes ayant un grand-père ou une grand-mère (ou des ancêtres plus lointains) de nationalité canadienne de demander une preuve de citoyenneté (proof of citizenship) par filiation, même si elles sont nées à l'étranger et n'y ont jamais vécu.",
+        "Ce changement intervient après que la loi limitait la transmission de la nationalité uniquement à la première génération née hors du Canada, mais la loi (Bill C-3) a supprimé cette restriction pour les personnes nées avant le 15 décembre 2025."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Toute personne née hors du Canada ayant un grand-père ou une grand-mère né(e) au Canada ou ayant obtenu la nationalité avant la naissance de ses parents.",
+        "Les personnes appartenant à une ligne familiale directe et continue les liant à l'ancêtre canadien.",
+        "Les personnes nées avant le 15 décembre 2025, car la loi ne limite pas le nombre de générations précédentes dans ce cas."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Vous ne déposez pas une demande de naturalisation à partir de zéro, mais vous formulez une demande pour obtenir un document prouvant que vous êtes déjà citoyen canadien.",
+        "Vous devez rassembler des documents officiels et une chaîne continue d'actes de naissance (birth certificates) établissant le lien entre les parents et les grands-parents.",
+        "Soumettre des documents originaux essentiels tels que des actes de naissance ou des certificats de citoyenneté canadienne du grand-père ou de la grand-mère, ainsi que des actes de mariage en cas de changement de nom."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "15 décembre 2025 : Date d'annulation de la limite de la première génération pour les personnes nées avant cette date ; quant à celles qui naîtront après cette date, elles seront soumises à des conditions supplémentaires."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: ¿Cómo obtener la ciudadanía por descendencia y ascendencia familiar?",
+     "summary": "Informes de prensa detallan el procedimiento para obtener la prueba de ciudadanía canadiense (proof of citizenship) por descendencia para personas con antecedentes familiares canadienses. Esta medida se debe a una ley que eliminó el límite de transmisión de la ciudadanía a la primera generación nacida fuera de Canadá.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según informes de prensa, Canadá permite a las personas que tienen un abuelo o abuela (o antepasados más lejanos) con ciudadanía canadiense solicitar la prueba de ciudadanía (proof of citizenship) por descendencia, incluso si nacieron fuera de Canadá y nunca han vivido allí.",
+        "Este cambio se produce después de que la ley limitara la transmisión de la ciudadanía únicamente a la primera generación nacida fuera de Canadá; sin embargo, el proyecto de ley (Bill C-3) eliminó esta restricción para las personas nacidas antes del 15 de diciembre de 2025."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están concernidos?",
+       "paragraphs": [],
+       "bullets": [
+        "Cualquier persona nacida fuera de Canadá cuyo abuelo o abuela haya nacido en Canadá o haya obtenido la ciudadanía antes del nacimiento de sus padres.",
+        "Las personas que pertenecen a una línea familiar directa e ininterrumpida que las conecta con el familiar canadiense.",
+        "Las personas nacidas antes del 15 de diciembre de 2025, ya que la ley no limita el número de generaciones pasadas en este caso."
+       ]
+      },
+      {
+       "heading": "¿Qué se debe hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "No se presenta una solicitud de naturalización desde cero, sino que se solicita un documento que demuestre que ya se es ciudadano canadiense.",
+        "Debe reunir documentos oficiales y una cadena continua de certificados de nacimiento (birth certificates) que demuestren la relación entre padres y abuelos.",
+        "Presentar documentos originales básicos como certificados de nacimiento o certificados de ciudadanía canadiense del abuelo o abuela, y certificados de matrimonio en caso de cambio de apellido."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "15 de diciembre de 2025: Fecha de eliminación del límite de la primera generación para las personas nacidas antes de este día; quienes nazcan después de esta fecha estarán sujetos a condiciones adicionales."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: come ottenere la cittadinanza tramite i nonni e la discendenza familiare?",
+     "summary": "I media spiegano i dettagli per ottenere la prova di cittadinanza canadese (proof of citizenship) per discendenza per le persone con antenati canadesi. Questo provvedimento deriva da una legge che ha rimosso il limite di trasmissione della cittadinanza alla sola prima generazione nata all'estero.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, il Canada consente alle persone che hanno un nonno o una nonna (o antenati precedenti) di cittadinanza canadese di richiedere la prova di cittadinanza (proof of citizenship) per discendenza, anche se sono nate fuori dal Canada e non vi hanno mai vissuto.",
+        "Questo cambiamento arriva dopo che la legge limitava il trasferimento della cittadinanza alla sola prima generazione nata fuori dal Canada, ma la legge (Bill C-3) ha eliminato questa restrizione per le persone nate prima del 15 dicembre 2025."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Chiunque sia nato fuori dal Canada e abbia un nonno o una nonna nati in Canada o che abbiano ottenuto la cittadinanza prima della nascita dei propri genitori.",
+        "Le persone che appartengono a una linea familiare diretta e ininterrotta che le lega all'antenato canadese.",
+        "Le persone nate prima del 15 dicembre 2025, poiché in questo caso la legge non limita il numero di generazioni precedenti."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Non si presenta una domanda di naturalizzazione da zero, ma si richiede un documento che attesti che si è già cittadini canadesi.",
+        "È necessario raccogliere documenti ufficiali e una catena ininterrotta di certificati di nascita (birth certificates) che dimostrino il legame tra genitori e nonni.",
+        "Presentare documenti originali essenziali come estratti di nascita o certificati di cittadinanza canadese del nonno o della nonna, ed eventuali atti di matrimonio in caso di cambio di cognome."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "15 dicembre 2025: Data di abolizione del limite della prima generazione per le persone nate prima di tale termine; chi nascerà dopo questa data sarà soggetto a requisiti aggiuntivi."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Hoe kun je het staatsburgerschap verkrijgen via grootouders en afstamming?",
+     "summary": "Mediaberichten lichten de details toe over het verkrijgen van een bewijs van Canadees staatsburgerschap (proof of citizenship) door afstamming voor mensen met Canadese voorouders. Deze maatregel vloeit voort uit een wet die de beperking van het staatsburgerschap tot de eerste buiten Canada geboren generatie heeft opgeheven.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten staat Canada mensen met een Canadese grootvader of grootmoeder (of oudere voorouders) toe om een bewijs van staatsburgerschap (proof of citizenship) aan te vragen via afstamming, zelfs als ze buiten Canada zijn geboren en er nooit hebben gewoond.",
+        "Deze verandering komt nadat de wet de overdracht van het staatsburgerschap beperkte tot alleen de eerste generatie die buiten Canada was geboren, maar de wet (Bill C-3) heeft deze beperking opgeheven voor mensen die vóór 15 december 2025 zijn geboren."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt in aanmerking?",
+       "paragraphs": [],
+       "bullets": [
+        "Iedereen die buiten Canada is geboren en van wie een grootvader of grootmoeder in Canada is geboren of het staatsburgerschap heeft verkregen vóór de geboorte van de ouders.",
+        "Mensen die behoren tot een directe en ononderbroken familielijn die hen verbindt met de Canadese voorouder.",
+        "Mensen die vóór 15 december 2025 zijn geboren, aangezien de wet in dit geval het aantal vorige generaties niet beperkt."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "U dient geen aanvraag voor naturalisatie vanaf nul in, maar u vraagt een document aan dat bewijst dat u al Canadees staatsburger bent.",
+        "U moet officiële documenten en een ononderbroken reeks geboorteakten (birth certificates) verzamelen die de relatie tussen ouders en grootouders aantonen.",
+        "Het indienen van essentiële originele documenten zoals geboorteakten of certificaten van Canadees staatsburgerschap van de grootvader of grootmoeder, en huwelijksakten bij een naamsverandering."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "15 december 2025: Datum waarop de beperking tot de eerste generatie vervalt voor personen die vóór deze datum zijn geboren; wie na deze datum wordt geboren, krijgt te maken met aanvullende voorwaarden."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Wie Sie die Staatsbürgerschaft über Großeltern und Abstammung erhalten können",
+     "summary": "Medienberichte erläutern die Details zur Erlangung eines Nachweises der kanadischen Staatsbürgerschaft (proof of citizenship) durch Abstammung für Personen mit kanadischen Vorfahren. Diese Regelung geht auf ein Gesetz zurück, das die Beschränkung der Staatsbürgerschaft auf die erste im Ausland geborene Generation aufgehoben hat.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Laut Medienberichten erlaubt Kanada Personen, die einen kanadischen Großvater oder eine kanadische Großmutter (oder ältere Vorfahren) haben, einen Nachweis der Staatsbürgerschaft (proof of citizenship) durch Abstammung zu beantragen, selbst wenn sie im Ausland geboren wurden und nie dort gelebt haben.",
+        "Diese Änderung erfolgt, nachdem das Gesetz die Weitergabe der Staatsbürgerschaft nur auf die erste im Ausland geborene Generation beschränkte, das Gesetz (Bill C-3) diese Beschränkung jedoch für Personen aufhob, die vor dem 15. Dezember 2025 geboren wurden."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Jede im Ausland geborene Person, deren Großvater oder Großmutter in Kanada geboren wurde oder die Staatsbürgerschaft vor der Geburt der Eltern erworben hat.",
+        "Personen, die zu einer direkten und ununterbrochenen Familienlinie gehören, die sie mit der kanadischen Person verbindet.",
+        "Personen, die vor dem 15. Dezember 2025 geboren wurden, da das Gesetz in diesem Fall die Anzahl der zurückliegenden Generationen nicht begrenzt."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Sie stellen keinen Einbürgerungsantrag von Grund auf, sondern beantragen ein Dokument zum Nachweis, dass Sie bereits kanadischer Staatsbürger sind.",
+        "Sie müssen offizielle Dokumente und eine lückenlose Kette von Geburtsurkunden (birth certificates) sammeln, die die Verbindung zwischen Eltern und Großeltern belegen.",
+        "Einreichung wichtiger Originaldokumente wie Geburtsurkunden oder Nachweise der kanadischen Staatsbürgerschaft des Großvaters oder der Großmutter sowie Heiratsurkunden im Falle einer Namensänderung."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "15. Dezember 2025: Datum der Aufhebung der Erstgenerationen-Beschränkung für Personen, die vor diesem Datum geboren wurden; für diejenigen, die nach diesem Datum geboren werden, gelten zusätzliche Bedingungen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: How to obtain citizenship through grandparents and family descent",
+     "summary": "Media reports outline the details of obtaining proof of Canadian citizenship (proof of citizenship) by descent for individuals with Canadian ancestors. This procedure follows a law that removed the first-generation limit on passing citizenship to children born outside Canada.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, Canada allows individuals with a Canadian grandfather or grandmother (or older ancestors) to apply for proof of citizenship (proof of citizenship) by descent, even if they were born outside Canada and never lived there.",
+        "This change comes after the law previously limited citizenship transmission strictly to the first generation born outside Canada, but the legislation (Bill C-3) removed this restriction for people born before December 15, 2025."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible?",
+       "paragraphs": [],
+       "bullets": [
+        "Anyone born outside Canada who has a grandfather or grandmother born in Canada or who obtained citizenship before their parents' birth.",
+        "Individuals belonging to a direct, unbroken family line connecting them to the Canadian ancestor.",
+        "People born before December 15, 2025, as the law does not limit the number of past generations in this case."
+       ]
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [],
+       "bullets": [
+        "You do not apply for naturalization from scratch, but submit an application for a document proving that you are already a Canadian citizen.",
+        "You must gather official documents and an unbroken chain of birth certificates establishing the relationship between parents and grandparents.",
+        "Submit essential original documents such as birth certificates or proof of Canadian citizenship of the grandfather or grandmother, and marriage certificates in case of a name change."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 15, 2025: The date of removal of the first-generation limit for individuals born before this date; those born after this date will be subject to additional conditions."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "nationality",
+   "countries": [
+    "CA",
+    "US"
+   ],
+   "status": "media_only",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/Cit_by_descent_grandparent_2027_1.jpg",
+   "priority": 2,
+   "date": "2026-12-29T23:47:19.584Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "e017b8d78e7c",
+   "title": "إسبانيا تمدد عمل مراكز استقبال المهاجرين فسبتة حتى لـ 28 فبراير",
+   "summary": "قررات الحكومة الإسبانية تمديد خدمة مراكز الاستقبال المؤقتة للمهاجرين فمدينة سبتة حتى لـ 28 فبراير المقبل. وهاد القرار كيجيو بالتزامن مع نهاية نظام القيادة الموحدة فـ 31 دجنبر والانتقال للتنسيق الإداري العادي.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "قررات الحكومة الإسبانية تخلي مراكز الاستقبال المؤقتة للمهاجرين فسبتة خدامة حتى لـ 28 فبراير المقبل، بالاعتماد على حالة الطوارئ المعلنة من وزارة الإدماج والضمان الاجتماعي والهجرة.",
+      "هاد التمديد كيجيو فالوقت اللي غادي يسالي فيه نظام القيادة الموحدة (commandement unifié) نهار 31 دجنبر، بعدما أعلنات السلطات الإسبانية أنها حققات حوالي 85% من الأهداف الاستثنائية اللي كانت حدداتها ورجعات السيطرة على الحدود الأرضية والبحرية.",
+      "ابتداء من 1 يناير، غادي يرجع تسيير الملف للتنسيق الإداري العادي تحت إشراف مندوبية الحكومة. وأكدات السلطات بلي نهاية نظام القيادة الموحدة ماشي معنتها سدان مراكز الإيواء ولا توقيف خدمات المساعدة.",
+      "وحسب أرقام 20 دجنبر، باقي 3.572 شخص كيتلقاو الرعاية فمراكز الإيواء (منهم 3.152 بالغين وعائلات، و420 قاصر غير مصحوب فمراكز الدولة)، بالإضافة لـ 3.985 قاصر غير مصحوب تحت نظام الحماية التابع للمدينة.",
+      "فالوقت نفسه، كتقوم السلطات الإسبانية بتطوير وتمديد الحواجز والصدادات البحرية فنقاط الحدود فـ تاراجال (Tarajal) وبنيونش (Benzú) بميزانية كتوصل لـ 5 مليون يورو."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المهاجرون المتواجدون فمراكز الإيواء والاستقبال المؤقتة فمدينة سبتة.",
+      "القاصرون غير المصحوبين فمراكز الرعاية التابعة للدولة وللمدينة."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "31 دجنبر: نهاية العمل بنظام القيادة الموحدة وحالة الطوارئ الخاصة بالسلامة الوطنية فسبتة.",
+      "1 يناير: بداية تسيير مراكز الإيواء والملف عبر نظام التنسيق الإداري العادي.",
+      "28 فبراير: الأجل المحدد لتمديد عمل مراكز الاستقبال المؤقتة للمهاجرين."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "L'Espagne prolonge le fonctionnement des centres d'accueil pour migrants à Ceuta jusqu'au 28 février",
+     "summary": "Le gouvernement espagnol a décidé de prolonger le service des centres d'accueil temporaire pour migrants dans la ville de Ceuta jusqu'au 28 février prochain. Cette décision coïncide avec la fin du système de commandement unifié le 31 décembre et la transition vers une coordination administrative ordinaire.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le gouvernement espagnol a décidé de maintenir les centres d'accueil temporaire pour migrants à Ceuta en activité jusqu'au 28 février prochain, en s'appuyant sur l'état d'urgence déclaré par le ministère de l'Inclusion, de la Sécurité sociale et des Migrations.",
+        "Cette prolongation intervient au moment où le système de commandement unifié (commandement unifié) prendra fin le 31 décembre, après que les autorités espagnoles ont annoncé avoir atteint environ 85 % des objectifs exceptionnels fixés et avoir repris le contrôle des frontières terrestres et maritimes.",
+        "À partir du 1er janvier, la gestion du dossier reviendra à une coordination administrative ordinaire sous la supervision de la délégation du gouvernement. Les autorités ont souligné que la fin du système de commandement unifié ne signifie ni la fermeture des centres d'hébergement ni l'arrêt des services d'aide.",
+        "Selon les chiffres du 20 décembre, 3 572 personnes continuent de recevoir des soins dans les centres d'hébergement (dont 3 152 adultes et familles, et 420 mineurs non accompagnés dans les centres de l'État), en plus de 3 985 mineurs non accompagnés placés sous le régime de protection de la ville.",
+        "En même temps, les autorités espagnoles développent et étendent les barrières et les obstacles maritimes aux points frontaliers de Tarajal (Tarajal) et Benzú (Benzú) pour un budget atteignant 5 millions d'euros."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les migrants présents dans les centres d'hébergement et d'accueil temporaire dans la ville de Ceuta.",
+        "Les mineurs non accompagnés dans les centres de soins relevant de l'État et de la ville."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 décembre : Fin du système de commandement unifié et de l'état d'urgence pour la sécurité nationale à Ceuta.",
+        "1er janvier : Début de la gestion des centres d'hébergement et du dossier via le système de coordination administrative ordinaire.",
+        "28 février : Échéance fixée pour la prolongation du fonctionnement des centres d'accueil temporaire pour migrants."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "España prolonga el funcionamiento de los centros de acogida de inmigrantes en Ceuta hasta el 28 de febrero",
+     "summary": "El Gobierno español ha decidido prorrogar el servicio de los centros de acogida temporal de inmigrantes en la ciudad de Ceuta hasta el próximo 28 de febrero. Esta decisión coincide con el fin del sistema de mando unificado el 31 de diciembre y la transición hacia la coordinación administrativa ordinaria.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Gobierno español ha decidido mantener en funcionamiento los centros de acogida temporal de inmigrantes en Ceuta hasta el próximo 28 de febrero, basándose en el estado de emergencia declarado por el Ministerio de Inclusión, Seguridad Social y Migraciones.",
+        "Esta prórroga se produce en el momento en que finalizará el sistema de mando unificado (commandement unifié) el 31 de diciembre, después de que las autoridades españolas anunciaran haber alcanzado alrededor del 85% de los objetivos excepcionales fijados y haber recuperado el control de las fronteras terrestres y marítimas.",
+        "A partir del 1 de enero, la gestión del expediente volverá a la coordinación administrativa ordinaria bajo la supervisión de la Delegación del Gobierno. Las autoridades subrayaron que el fin del sistema de mando unificado no significa el cierre de los centros de alojamiento ni la suspensión de los servicios de asistencia.",
+        "Según las cifras del 20 diciembre, 3.572 personas siguen recibiendo atención en los centros de alojamiento (de los cuales 3.152 son adultos y familias, y 420 menores no acompañados en los centros del Estado), además de 3.985 menores no acompañados bajo el régimen de protección de la ciudad.",
+        "Al mismo tiempo, las autoridades españolas están desarrollando y ampliando las barreras y los obstáculos marítimos en los puntos fronterizos de Tarajal (Tarajal) y Benzú (Benzú) con un presupuesto que alcanza los 5 millones de euros."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quién está afectado?",
+       "paragraphs": [],
+       "bullets": [
+        "Los inmigrantes que se encuentran en los centros de alojamiento y acogida temporal en la ciudad de Ceuta.",
+        "Los menores no acompañados en los centros de atención dependientes del Estado y de la ciudad."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 de diciembre: Fin de la vigencia del sistema de mando unificado y del estado de emergencia de seguridad nacional en Ceuta.",
+        "1 de enero: Inicio de la gestión de los centros de alojamiento y del expediente a través del sistema de coordinación administrativa ordinaria.",
+        "28 de febrero: Plazo fijado para la prórroga del funcionamiento de los centros de acogida temporal de inmigrantes."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "La Spagna proroga il funzionamento dei centri di accoglienza per migranti a Ceuta fino al 28 febbraio",
+     "summary": "Il governo spagnolo ha deciso di prorogare il servizio dei centri di accoglienza temporanea per migranti nella città di Ceuta fino al prossimo 28 febbraio. Questa decisione coincide con la fine del sistema di comando unificato il 31 dicembre e il passaggio al coordinamento amministrativo ordinario.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il governo spagnolo ha deciso di mantenere in funzione i centri di accoglienza temporanea per migranti a Ceuta fino al prossimo 28 febbraio, basandosi sullo stato di emergenza dichiarato dal Ministero dell'Inclusione, della Sicurezza Sociale e delle Migrazioni.",
+        "Questa proroga arriva nel momento in cui terminerà il sistema di comando unificato (commandement unifié) il 31 dicembre, dopo che le autorità spagnole hanno annunciato di aver raggiunto circa l'85% degli obiettivi eccezionali fissati e di aver ripreso il controllo delle frontiere terrestri e marittime.",
+        "A partire dal 1° gennaio, la gestione della pratica tornerà al normale coordinamento amministrativo sotto la supervisione della Delegazione del Governo. Le autorità hanno sottolineato che la fine del sistema di comando unificato non significa la chiusura dei centri di accoglienza né l'interruzione dei servizi di assistenza.",
+        "Secondo i dati del 20 dicembre, 3.572 persone ricevono ancora assistenza nei centri di accoglienza (di cui 3.152 adulti e famiglie, e 420 minori non accompagnati nei centri statali), oltre a 3.985 minori non accompagnati sotto il regime di protezione della città.",
+        "Allo stesso tempo, le autorità spagnole stanno sviluppando ed estendendo le barriere e gli ostacoli marittimi nei punti di frontiera di Tarajal (Tarajal) e Benzú (Benzú) con un budget che raggiunge i 5 milioni di euro."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "I migranti presenti nei centri di alloggio e accoglienza temporanea nella città di Ceuta.",
+        "I minori non accompagnati nei centri di cura dipendenti dallo Stato e dalla città."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "31 dicembre: Fine del sistema di comando unificato e dello stato di emergenza per la sicurezza nazionale a Ceuta.",
+        "1° gennaio: Inizio della gestione dei centri di alloggio e della pratica tramite il sistema di coordinamento amministrativo ordinario.",
+        "28 febbraio: Termine stabilito per la proroga del funzionamento dei centri di accoglienza temporanea per migranti."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Spanje verlengt de werking van opvangcentra voor migranten in Ceuta tot 28 februari",
+     "summary": "De Spaanse regering heeft besloten om de dienstverlening van de tijdelijke opvangcentra voor migranten in de stad Ceuta te verlengen tot 28 februari a.s. Dit besluit valt samen met het einde van het verenigde commando-systeem op 31 december અને de overgang naar de gewone administratieve coördinatie.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Spaanse regering heeft besloten om de tijdelijke opvangcentra voor migranten in Ceuta open te houden tot 28 februari a.s., op basis van de noodtoestand die is uitgeroepen door het Ministerie van Inclusie, Sociale Zekerheid en Migratie.",
+        "Deze verlenging komt op het moment dat het verenigde commando-systeem (commandement unifié) op 31 december ten einde loopt, nadat de Spaanse autoriteiten hadden aangekondigd dat ze ongeveer 85% van de gestelde buitengewone doelen hadden bereikt en de controle over de land- en zeegrenzen hadden hersteld.",
+        "Vanaf 1 januari keert het beheer van het dossier terug naar de reguliere administratieve coördinatie onder toezicht van de regeringdelegatie. De autoriteiten benadrukten dat het einde van het verenigde commando-systeem niet betekent dat de opvangcentra sluiten of dat de hulpdiensten worden gestopt.",
+        "Volgens cijfers van 20 december ontvangen nog steeds 3.572 personen zorg in de opvangcentra (waarvan 3.152 volwassenen en gezinnen, en 420 niet-begeleide minderjarigen in staatscentra), naast 3.985 niet-begeleide minderjarigen onder het beschermingsregime van de stad.",
+        "Tegelijkertijd ontwikkelen en breiden de Spaanse autoriteiten de barrières en maritieme obstakels bij de grenspunten in Tarajal (Tarajal) en Benzú (Benzú) uit met een budget dat oploopt tot 5 miljoen euro."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie is erbij betrokken?",
+       "paragraphs": [],
+       "bullets": [
+        "Migranten die verblijven in de tijdelijke opvang- en huisvestingscentra in de stad Ceuta.",
+        "Niet-begeleide minderjarigen in de zorgcentra van de staat en de stad."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "31 december: Einde van het verenigde commando-systeem en de noodtoestand voor nationale veiligheid in Ceuta.",
+        "1 januari: Start van het beheer van de opvangcentra en het dossier via het reguliere administratieve coördinatiesysteem.",
+        "28 februari: Vastgestelde deadline voor de verlenging van de werking van de tijdelijke opvangcentra voor migranten."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Spanien verlängert den Betrieb der Migranten-Aufnahmezentren in Ceuta bis zum 28. Februar",
+     "summary": "Die spanische Regierung hat beschlossen, den Dienst der temporären Aufnahmezentren für Migranten in der Stadt Ceuta bis zum kommenden 28. Februar zu verlängern. Diese Entscheidung fällt mit dem Ende des einheitlichen Kommandosystems am 31. Dezember und dem Übergang zur regulären administrativen Koordinierung zusammen.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Die spanische Regierung hat beschlossen, die temporären Aufnahmezentren für Migranten in Ceuta bis zum kommenden 28. Februar in Betrieb zu lassen, gestützt auf den vom Ministerium für Inklusion, soziale Sicherheit und Migration erklärten Notstand.",
+        "Diese Verlängerung erfolgt zu dem Zeitpunkt, an dem das einheitliche Kommandosystem (commandement unifié) am 31. Dezember endet, nachdem die spanischen Behörden bekannt gegeben hatten, dass sie etwa 85 % der festgelegten außerordentlichen Ziele erreicht und die Kontrolle über die Land- und Seegrenzen wiederhergestellt haben.",
+        "Ab dem 1. Januar geht die Aktenbearbeitung wieder in die reguläre administrative Koordinierung unter der Aufsicht der Regierungsdelegation über. Die Behörden betonten, dass das Ende des einheitlichen Kommandosystems weder die Schließung der Unterbringungszentren noch die Einstellung der Hilfsdienste bedeutet.",
+        "Nach Zahlen vom 20. Dezember erhalten weiterhin 3.572 Personen Betreuung in den Unterbringungszentren (darunter 3.152 Erwachsene und Familien sowie 420 unbegleitete Minderjährige in staatlichen Zentren), hinzu kommen 3.985 unbegleitete Minderjährige unter dem Schutzregime der Stadt.",
+        "Gleichzeitig entwickeln und erweitern die spanischen Behörden die Barrieren und Seehindernisse an den Grenzpunkten in Tarajal (Tarajal) und Benzú (Benzú) mit einem Budget von bis zu 5 Millionen Euro."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Die Migranten, die sich in den Unterbringungs- und temporären Aufnahmezentren in der Stadt Ceuta befinden.",
+        "Unbegleitete Minderjährige in den Betreuungszentren des Staates und der Stadt."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "31. Dezember: Ende des einheitlichen Kommandosystems und des Notstands der nationalen Sicherheit in Ceuta.",
+        "1. Januar: Beginn der Verwaltung der Unterbringungszentren und der Akte über das reguläre administrative Koordinierungssystem.",
+        "28. Februar: Festgelegte Frist für die Verlängerung des Betriebs der temporären Aufnahmezentren für Migranten."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Spain extends the operation of migrant reception centers in Ceuta until February 28",
+     "summary": "The Spanish government has decided to extend the service of temporary migrant reception centers in the city of Ceuta until next February 28. This decision coincides with the end of the unified command system on December 31 and the transition to ordinary administrative coordination.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Spanish government has decided to keep the temporary migrant reception centers in Ceuta operating until next February 28, relying on the state of emergency declared by the Ministry of Inclusion, Social Security, and Migration.",
+        "This extension comes at a time when the unified command system (commandement unifié) will end on December 31, after the Spanish authorities announced they had achieved about 85% of the exceptional objectives set and regained control of the land and maritime borders.",
+        "Starting January 1, the management of the file will return to ordinary administrative coordination under the supervision of the Government Delegation. The authorities emphasized that the end of the unified command system does not mean the closure of the shelter centers or the cessation of assistance services.",
+        "According to figures from December 20, 3,572 people are still receiving care in the shelter centers (including 3,152 adults and families, and 420 unaccompanied minors in state centers), in addition to 3,985 unaccompanied minors under the protection regime of the city.",
+        "At the same time, the Spanish authorities are developing and extending the barriers and maritime obstacles at the border points in Tarajal (Tarajal) and Benzú (Benzú) with a budget reaching 5 million euros."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Migrants located in the temporary shelter and reception centers in the city of Ceuta.",
+        "Unaccompanied minors in care centers belonging to the state and the city."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "December 31: End of the unified command system and the national security state of emergency in Ceuta.",
+        "January 1: Beginning of the management of the shelter centers and the file through the ordinary administrative coordination system.",
+        "February 28: The deadline set for extending the operation of the temporary migrant reception centers."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "borders",
+   "countries": [
+    "ES",
+    "MA"
+   ],
+   "status": "official",
+   "image": "https://f2.hespress.com/wp-content/overlay/2026/12/sebta_centres_accueil.jpg?v2",
+   "priority": 2,
+   "date": "2026-12-29T23:48:55.854Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "61b00ad09b57",
    "title": "قانون المالية 2027 فإيطاليا: أبرز التغييرات اللي كتمس العمال والمهاجرين",
