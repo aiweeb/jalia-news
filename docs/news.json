@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T07:15:05.305Z",
- "count": 59,
+ "updatedAt": "2026-12-29T17:23:21.322Z",
+ "count": 61,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,627 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "61b00ad09b57",
+   "title": "قانون المالية 2027 فإيطاليا: أبرز التغييرات اللي كتمس العمال والمهاجرين",
+   "summary": "وافق مجلس الشيوخ الإيطالي بشكل نهائي على قانون المالية لسنة 2027، اللي كيتضمن قواعد جديدة كتمس اقتطاعات أطباء الأسنان خارج أوروبا، طريقة الدفع فالأجور، ومساعدات الأمهات.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "صادق مجلس الشيوخ الإيطالي على قانون المالية لسنة 2027 (legge di Bilancio 2027). القرار كينتظر التوقيع ديال رئيس الجمهورية والنشر فالمجلة الرسمية باش يبدا التطبيق ديالو ابتداء من 1 يناير 2027، حسب تقارير إعلامية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "أبرز التغييرات اللي كتمس المقيمين",
+     "paragraphs": [],
+     "bullets": [
+      "مصاريف طبيب الأسنان خارج أوروبا: ابتداء من 1 يناير 2027، المصاريف العلاجية عند طبيب الأسنان فبلدان خارج الاتحاد الأوروبي والمجال الاقتصادي الأوروبي مابقاتش كتعطي الحق فالخصم الضريبي (Irpef) ديال 19%. المصاريف المؤداة قبل 31 دجنبر 2026 مازال يمكن التصريح بيها.",
+      "خلاص الأجر فالحساب البنكي: ابتداء من 1 يوليوز 2027، المشغلين فالقطاع الخاص ملزمين يحولو الراتب غير لحساب بنكي (IBAN) باسم العامل بوحدو. هاد القاعدة كاستثنى منها العمالة المنزلية والقطاع العام.",
+      "إعفاء من ضريبة السيارات (bollo): إعفاء شخص واحد من ضريبة سيارة واحدة (بنزين أو ديزل أو هجين) ما تتجاوزش قوتها 80 كيلوواط (حوالي 109 أحصنة)، بشرط تكون مأمنة.",
+      "منحة الأمهات العاملات: الرفع من قيمة الدعم للأمهات العاملات اللي عندهم جوج أطفال أو أكثر لـ 100 يورو فالشهر من طرف الضمان الاجتماعي (INPS)، مع استثناء العاملات المنزليات (colf وbadanti).",
+      "دعم الأطفال الجدد: تخصيص 100 يورو سنوياً لكل طفل مزاد من 1 يناير 2027 حتى يوصل 18 عام، كتحط فحساب تقاعدي كتفتحو مؤسسة (INPS)."
+     ]
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "العمال فالقطاع الخاص اللي كيتوصلو بالراتب عبر التحويل البنكي.",
+      "الأمهات العاملات فإيطاليا اللي عندهم طفلين أو أكثر (من غير العاملات المنزليات).",
+      "الناس اللي كيديرو علاجات الأسنان خارج دول الاتحاد الأوروبي.",
+      "أصحاب السيارات اللي القوة ديالها قل من 80 كيلوواط."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "بالنسبة للمساعدات والمنح الجديدة، خاص الانتظار حتى تنشر مؤسسة (INPS) الشروط والإرشادات الرسمية لطريقة تقديم الطلب.",
+      "توجد الهوية الرقمية (SPID) أو بطاقة الهوية الإلكترونية (CIE) اللي كيحتاجها الشخص باش يدخل للموقع ديال (INPS).",
+      "احتفاظ بالفواتير ووصولات الدفع ديال علاجات الأسنان اللي تخلصات قبل 31 دجنبر 2026 باش تستافد من الخصم الضريبي فالتصريح القادم."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Loi de finances 2027 en Italie : les principaux changements pour les travailleurs et les immigrants",
+     "summary": "Le Sénat italien a donné son feu vert définitif à la loi de finances pour l'année 2027, qui comprend de nouvelles règles concernant les déductions pour soins dentaires hors d'Europe, le mode de paiement des salaires et les aides aux mères.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le Sénat italien a approuvé la loi de finances pour l'année 2027 (legge di Bilancio 2027). Selon des informations de presse, la décision attend la signature du président de la République et la publication au Journal officiel pour être appliquée à partir du 1er janvier 2027."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Principaux changements concernant les résidents",
+       "paragraphs": [],
+       "bullets": [
+        "Frais de dentiste hors d'Europe : à partir du 1er janvier 2027, les soins dentaires dispensés dans des pays hors de l'Union européenne et de l'Espace économique européen ne donneront plus droit à la déduction fiscale (Irpef) de 19 %. Les dépenses réglées avant le 31 décembre 2026 peuvent toujours être déclarées.",
+        "Paiement du salaire sur compte bancaire : à partir du 1er juillet 2027, les employeurs du secteur privé sont tenus de verser les salaires uniquement sur un compte bancaire (IBAN) au nom exclusif du travailleur. Les employés de maison et le secteur public sont exclus de cette règle.",
+        "Exonération de la taxe automobile (bollo) : exonération pour une personne sur un seul véhicule (essence, diesel ou hybride) d'une puissance maximale de 80 kW (environ 109 chevaux), à condition qu'il soit assuré.",
+        "Allocation pour les mères travailleuses : augmentation de l'aide pour les mères travailleuses ayant deux enfants ou plus à 100 euros par mois versée par la sécurité sociale (INPS), à l'exclusion des travailleuses domestiques (colf et badanti).",
+        "Aide aux nouveau-nés : attribution de 100 euros par an pour chaque enfant né à partir du 1er janvier 2027 jusqu'à ses 18 ans, versés sur un compte de retraite ouvert par l'organisme (INPS)."
+       ]
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les travailleurs du secteur privé percevant leur salaire par virement bancaire.",
+        "Les mères travailleuses en Italie ayant deux enfants ou plus (hors travailleuses domestiques).",
+        "Les personnes effectuant des soins dentaires en dehors des pays de l'Union européenne.",
+        "Les propriétaires de voitures d'une puissance inférieure à 80 kW."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Concernant les nouvelles aides et allocations, il convient d'attendre que l'organisme (INPS) publie les conditions et instructions officielles pour l'envoi des demandes.",
+        "Préparer l'identité numérique (SPID) ou la carte d'identité électronique (CIE) requise pour accéder au site de l'INPS.",
+        "Conserver les factures et reçus de paiement des soins dentaires réglés avant le 31 décembre 2026 afin de bénéficier de la déduction fiscale lors de la prochaine déclaration."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Ley de presupuestos 2027 en Italia: principales cambios que afectan a los trabajadores e inmigrantes",
+     "summary": "El Senado italiano ha aprobado definitivamente la ley de presupuestos para el año 2027, que incluye nuevas reglas sobre las deducciones por dentistas fuera de Europa, el modo de pago de los salarios y las ayudas a las madres.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Senado italiano ha aprobado la ley de presupuestos para el año 2027 (legge di Bilancio 2027). La decisión está a la espera de la firma del Presidente de la República y de su publicación en el Boletín Oficial para entrar en vigor a partir del 1 de enero de 2027, según informes de los medios."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Principales cambios que afectan a los residentes",
+       "paragraphs": [],
+       "bullets": [
+        "Gastos de dentista fuera de Europa: a partir del 1 de enero de 2027, los gastos médicos dentales en países fuera de la Unión Europea y del Espacio Económico Europeo ya no darán derecho a la deducción fiscal (Irpef) del 19 %. Los gastos pagados antes del 31 de diciembre de 2026 aún se podrán declarar.",
+        "Pago del salario en cuenta bancaria: a partir del 1 de julio de 2027, los empleadores del sector privado están obligados a transferir el salario únicamente a una cuenta bancaria (IBAN) a nombre exclusivo del trabajador. Quedan excluidos de esta regla los empleados del hogar y el sector público.",
+        "Exención del impuesto sobre vehículos (bollo): exención para una persona sobre un solo coche (gasolina, diésel o híbrido) que no supere los 80 kW de potencia (unos 109 CV), siempre que esté asegurado.",
+        "Subsidio para madres trabajadoras: incremento de la ayuda para madres trabajadoras con dos o más hijos a 100 euros al mes por parte de la seguridad social (INPS), con la excepción de las trabajadoras del hogar (colf y badanti).",
+        "Apoyo a recién nacidos: asignación de 100 euros al año por cada hijo nacido a partir del 1 de enero de 2027 hasta que cumpla 18 años, que se ingresarán en una cuenta de pensiones abierta por el organismo (INPS)."
+       ]
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Los trabajadores del sector privado que reciben su salario por transferencia bancaria.",
+        "Las madres trabajadoras en Italia con dos o más hijos (excepto las trabajadoras del hogar).",
+        "Las personas que realicen tratamientos dentales fuera de los países de la Unión Europea.",
+        "Los propietarios de vehículos con una potencia inferior a 80 kW."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Para las nuevas ayudas y subsidios, hay que esperar a que el organismo (INPS) publique las condiciones e instrucciones oficiales sobre cómo presentar la solicitud.",
+        "Preparar la identidad digital (SPID) o el documento de identidad electrónico (CIE), necesarios para acceder a la página web del (INPS).",
+        "Guardar las facturas y justificantes de pago de los tratamientos dentales abonados antes del 31 de diciembre de 2026 para aprovechar la deducción fiscal en la próxima declaración."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Legge di Bilancio 2027 in Italia: le principali novità per lavoratori e immigrati",
+     "summary": "Il Senato italiano ha approvato in via definitiva la legge di Bilancio per il 2027, che include nuove norme relative alle detrazioni per le spese odontoiatriche fuori dall'Europa, alle modalità di pagamento degli stipendi e agli aiuti per le madri.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il Senato italiano ha approvato la legge di Bilancio per il 2027 (legge di Bilancio 2027). La misura attende ora la firma del Presidente della Repubblica e la pubblicazione in Gazzetta Ufficiale per entrare in vigore dal 1° gennaio 2027, secondo quanto riportato dai media."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Le principali novità per i residenti",
+       "paragraphs": [],
+       "bullets": [
+        "Spese odontoiatriche fuori dall'Europa: dal 1° gennaio 2027, le spese per le cure dentistiche sostenute in Paesi extra UE ed EEE non daranno più diritto alla detrazione fiscale (Irpef) del 19%. Le spese saldate entro il 31 dicembre 2026 potranno ancora essere dichiarate.",
+        "Pagamento dello stipendio su conto corrente: dal 1° luglio 2027, i datori di lavoro del settore privato avranno l'obbligo di versare lo stipendio esclusivamente su un conto bancario (IBAN) intestato unicamente al lavoratore. Sono esclusi da questa regola i lavoratori domestici e il settore pubblico.",
+        "Esenzione dal bollo auto: esenzione per una sola persona su un solo veicolo (benzina, diesel o ibrido) di potenza non superiore a 80 kW (circa 109 CV), a condizione che sia assicurato.",
+        "Bonus madri lavoratrici: aumento dell'assegno per le madri lavoratrici con due o più figli a 100 euro al mese da parte dell'INPS, con l'esclusione delle lavoratrici domestiche (colf e badanti).",
+        "Sostegno ai nuovi nati: destinazione di 100 euro all'anno per ogni bambino nato dal 1° gennaio 2027 fino al compimento dei 18 anni, che verranno depositati in un conto previdenziale aperto dall'INPS."
+       ]
+      },
+      {
+       "heading": "Chi riguarda?",
+       "paragraphs": [],
+       "bullets": [
+        "I lavoratori del settore privato che ricevono lo stipendio tramite bonifico bancario.",
+        "Le madri lavoratrici in Italia con due o più figli (escluse le lavoratrici domestiche).",
+        "Le persone che effettuano cure dentistiche al di fuori dei Paesi dell'Unione Europea.",
+        "I proprietari di autoveicoli con potenza inferiore a 80 kW."
+       ]
+      },
+      {
+       "heading": "Cosa occorre fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Per i nuovi aiuti e contributi, occorre attendere che l'INPS pubblichi le condizioni e le istruzioni ufficiali per l'invio delle domande.",
+        "Preparare l'identità digitale (SPID) o la Carta d'Identità Elettronica (CIE), necessarie per accedere al portale dell'INPS.",
+        "Conservare fatture e ricevute di pagamento delle cure dentistiche saldate prima del 31 dicembre 2026 per usufruire della detrazione fiscale nella prossima dichiarazione."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Begrotingswet 2027 in Italië: de belangrijkste wijzigingen voor werknemers en migranten",
+     "summary": "De Italiaanse Senaat heeft definitief goedkeuring gegeven aan de begrotingswet voor 2027. Deze bevat nieuwe regels voor de aftrek van tandartskosten buiten Europa, de wijze van salarisbetaling en hulp voor moeders.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "De Italiaanse Senaat heeft de begrotingswet voor het jaar 2027 (legge di Bilancio 2027) goedgekeurd. Volgens mediarapporten wacht het besluit op de ondertekening door de President van de Republiek en publicatie in het Staatsblad om vanaf 1 januari 2027 in werking te treden."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Belangrijkste wijzigingen voor inwoners",
+       "paragraphs": [],
+       "bullets": [
+        "Tandartskosten buiten Europa: vanaf 1 januari 2027 geven medische kosten bij de tandarts in landen buiten de Europese Unie en de Europese Economische Ruimte geen recht meer op de belastingaftrek (Irpef) van 19%. Kosten die vóór 31 december 2026 zijn betaald, kunnen nog wel worden aangegeven.",
+        "Salarisbetaling op bankrekening: vanaf 1 juli 2027 zijn werkgevers in de private sector verplicht om het salaris uitsluitend over te maken naar een bankrekening (IBAN) op naam van alleen de werknemer. Huishoudelijk personeel en de publieke sector zijn uitgezonderd van deze regel.",
+        "Vrijstelling van motorrijtuigenbelasting (bollo): vrijstelling voor één persoon voor één auto (benzine, diesel of hybride) met een vermogen van maximaal 80 kW (ongeveer 109 pk), mits deze verzekerd is.",
+        "Uitkering voor werkende moeders: verhoging van de ondersteuning voor werkende moeders met twee of meer kinderen naar 100 euro per maand door de sociale zekerheid (INPS), met uitzondering van huishoudelijk personeel (colf en badanti).",
+        "Ondersteuning voor pasgeborenen: toekenning van 100 euro per jaar voor elk kind dat vanaf 1 januari 2027 wordt geboren tot het 18 jaar wordt, te storten op een pensioenrekening die wordt geopend door de instantie (INPS)."
+       ]
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Werknemers in de private sector die hun salaris via bankoverschrijving ontvangen.",
+        "Werkende moeders in Italië met twee of meer kinderen (uitgezonderd huishoudelijk personeel).",
+        "Mensen die tandheelkundige behandelingen ondergaan buiten de landen van de Europese Unie.",
+        "Autobezitters van voertuigen met een vermogen van minder dan 80 kW."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Wat betreft de nieuwe hulp en vergoedingen moet u wachten tot de instantie (INPS) de officiële voorwaarden en instructies voor het indienen van aanvragen publiceert.",
+        "Bereid uw digitale identiteit (SPID) of elektronische identiteitskaart (CIE) voor, die nodig is om toegang te krijgen tot de website van de (INPS).",
+        "Bewaar facturen en betalingsbewijzen van tandheelkundige behandelingen die vóór 31 december 2026 zijn betaald om te profiteren van de belastingaftrek bij de volgende aangifte."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Haushaltsgesetz 2027 in Italien: Die wichtigsten Änderungen für Arbeitnehmer und Migranten",
+     "summary": "Der italienische Senat hat das Haushaltsgesetz für 2027 endgültig gebilligt. Es enthält neue Regeln für Zahnarztsteuerabzüge außerhalb Europas, die Art der Gehaltszahlung und Hilfen für Mütter.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Der italienische Senat hat das Haushaltsgesetz für das Jahr 2027 (legge di Bilancio 2027) verabschiedet. Medienberichten zufolge wartet die Entscheidung noch auf die Unterzeichnung durch den Präsidenten der Republik und die Veröffentlichung im Gesetzblatt, um ab dem 1. Januar 2027 in Kraft zu treten."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wichtigste Änderungen für Einwohner",
+       "paragraphs": [],
+       "bullets": [
+        "Zahnarztkosten außerhalb Europas: Ab dem 1. Januar 2027 berechtigen Behandlungskosten beim Zahnarzt in Ländern außerhalb der Europäischen Union und des Europäischen Wirtschaftsraums nicht mehr zum Steuerabzug (Irpef) von 19 %. Vor dem 31. Dezember 2026 bezahlte Kosten können weiterhin angegeben werden.",
+        "Gehaltszahlung auf das Bankkonto: Ab dem 1. Juli 2027 sind Arbeitgeber im privaten Sektor verpflichtet, das Gehalt ausschließlich auf ein Bankkonto (IBAN) zu überweisen, das allein auf den Namen des Arbeitnehmers läuft. Hausangestellte und der öffentliche Sektor sind von dieser Regel ausgenommen.",
+        "Befreiung von der Kfz-Steuer (bollo): Befreiung für eine Person für ein einzelnes Fahrzeug (Benzin, Diesel oder Hybrid) mit einer Leistung von maximal 80 kW (ca. 109 PS), sofern es versichert ist.",
+        "Zuschuss für erwerbstätige Mütter: Erhöhung der Unterstützung für erwerbstätige Mütter mit zwei oder mehr Kindern auf 100 Euro pro Monat durch die Sozialversicherung (INPS), ausgenommen Hausangestellte (colf und badanti).",
+        "Unterstützung für Neugeborene: Zuweisung von 100 Euro pro Jahr für jedes ab dem 1. Januar 2027 geborene Kind bis zum 18. Lebensjahr, die auf ein von der Stelle (INPS) eröffnetes Rentenkonto eingezahlt werden."
+       ]
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Arbeitnehmer im privaten Sektor, die ihr Gehalt per Banküberweisung erhalten.",
+        "Erwerbstätige Mütter in Italien mit zwei oder mehr Kindern (ausgenommen Hausangestellte).",
+        "Personen, die Zahnbehandlungen außerhalb der Länder der Europäischen Union durchführen lassen.",
+        "Fahrzeugeigentümer mit einer Motorleistung von unter 80 kW."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Bezüglich der neuen Hilfen und Zuschüsse muss gewartet werden, bis die Stelle (INPS) die offiziellen Bedingungen und Anleitungen zur Antragstellung veröffentlicht.",
+        "Halten Sie Ihre digitale Identität (SPID) oder Ihren elektronischen Personalausweis (CIE) bereit, die für den Zugriff auf die Website der (INPS) benötigt werden.",
+        "Bewahren Sie Rechnungen und Zahlungsbelege für vor dem 31. Dezember 2026 bezahlte Zahnbehandlungen auf, um bei der nächsten Steuererklärung vom Steuerabzug zu profitieren."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "2027 Budget Law in Italy: Key changes affecting workers and immigrants",
+     "summary": "The Italian Senate has given final approval to the 2027 Budget Law, which includes new rules concerning dentist deductions outside Europe, wage payment methods, and assistance for mothers.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Italian Senate approved the Budget Law for the year 2027 (legge di Bilancio 2027). According to media reports, the decision awaits the signature of the President of the Republic and publication in the Official Gazette to take effect starting January 1, 2027."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Key changes affecting residents",
+       "paragraphs": [],
+       "bullets": [
+        "Dentist expenses outside Europe: Starting January 1, 2027, medical expenses at dentists in countries outside the European Union and the European Economic Area will no longer qualify for the 19% tax deduction (Irpef). Expenses paid before December 31, 2026 can still be declared.",
+        "Wage payment to bank account: Starting July 1, 2027, private sector employers are required to transfer salaries exclusively to a bank account (IBAN) held solely in the employee's name. Domestic workers and the public sector are exempt from this rule.",
+        "Car tax exemption (bollo): Exemption for one person on a single car (petrol, diesel, or hybrid) not exceeding a power of 80 kW (about 109 hp), provided it is insured.",
+        "Working mothers' allowance: Increase in support for working mothers with two or more children to 100 euros per month from social security (INPS), excluding domestic workers (colf and badanti).",
+        "Support for newborns: Allocation of 100 euros per year for every child born from January 1, 2027 until they reach age 18, deposited into a pension account opened by (INPS)."
+       ]
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "Private sector workers receiving their salary via bank transfer.",
+        "Working mothers in Italy with two or more children (excluding domestic workers).",
+        "People receiving dental treatments outside European Union countries.",
+        "Car owners with a vehicle power under 80 kW."
+       ]
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [],
+       "bullets": [
+        "Regarding the new benefits and allowances, wait until (INPS) publishes the official terms and guidelines for submitting applications.",
+        "Prepare your digital identity (SPID) or electronic identity card (CIE), which are required to access the (INPS) website.",
+        "Keep invoices and payment receipts for dental treatments paid before December 31, 2026 to benefit from the tax deduction in the upcoming declaration."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "tax",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/manovra-2027-legge-stranieri.jpg",
+   "priority": 3,
+   "date": "2026-12-29T17:21:16.204Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "d982b16290ef",
+   "title": "تمديد استخدام بطاقة الهوية الورقية فإيطاليا حتى لآخر 2027.. شنو خاص المهاجرين يديرو؟",
+   "summary": "حسب تقارير إعلامية، وافق مجلس الوزراء الإيطالي على تمديد صلاحية بطاقة الهوية الورقية داخل البلاد حتى لـ 31 دجنبر 2027، لكنها ما بقاتش كتقبل لتفعيل الهوية الرقمية الجديدة (SPID). القرار باقي ما تنشرش فالمجلة الرسمية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، وافق مجلس الوزراء الإيطالي على مرسوم (Milleproroghe) اللي كيمدد مهلة استعمال بطاقة الهوية الورقية (carta d’identità di carta) غير المنتهية الصلاحية داخل إيطاليا حتى لـ 31 دجنبر 2027، بعدما كانت محددة فـ 31 يناير.",
+      "هاد القرار باقي ما تنشرش فالمجلة الرسمية (Gazzetta Ufficiale)، وكيعني هادشي أن التاريخ القانوني النافذ حاليا باقي هو 31 يناير حتى يتم النشر الرسمي.",
+      "بالنسبة للهوية الرقمية (SPID)، البطاقة الورقية ما بقاتش كتمكن من تفعيل حساب جديد ابتداء من 3 غشت 2026. لكن اللي كاين عندو حساب قديم كيبقى خدام بيه حتى تتسالى الصلاحية ديال البطاقة اللي خرجو بيها."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "فين كتقبل وفين ما كتقبلش؟",
+     "paragraphs": [],
+     "bullets": [
+      "فين كتقبل: المكاتب العمومية، المستشفيات والأطباء، المعاملات البنكية وفي البريد، وصرف معاشات التقاعد والمساعدات الاجتماعية.",
+      "فين ما كتقبلش: السفر للخارج (الأجانب خاصهم ديما جواز السفر)، وتفعيل حساب جديد فـ (SPID)."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "بطاقة الإقامة (permesso di soggiorno) بوحدها ما ككفيش باش تطلب (SPID)، خاص ضروري وثيقة هوية إيطالية.",
+      "خاصك تسجل فـ سجل السكان بالبلدية (anagrafe) فين ساكن.",
+      "طلب بطاقة الهوية الإلكترونية (CIE) من البلدية، الكلفة ديالها 16.79 يورو زائد رسوم البلدية، وتوصلك فظرف 6 أيام عمل.",
+      "يمكن حتى للناس اللي كيتسناو تجديد بطاقة الإقامة وعندهم التوصل (ricevuta)، أو طالبي اللجوء، يطلبو البطاقة الإلكترونية (CIE).",
+      "من الأفضل تاخد موعد فالبلدية من دابا باش تبدل البطاقة الورقية بالكتونية وما تنتظرش لآخر سنة 2027."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "31 دجنبر 2027: الموعد الجديد المقترح لتمديد البطاقة الورقية (فانتظار النشر فالمجلة الرسمية).",
+      "31 يناير: الموعد الحالي المعمول بيه قانونيا حتى يتنشر المرسوم رسميا."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Prolongation de l'utilisation de la carte d'identité papier en Italie jusqu'à fin 2027 : que doivent faire les immigrants ?",
+     "summary": "Selon des informations de presse, le Conseil des ministres italien a approuvé la prolongation de la validité de la carte d'identité papier à l'intérieur du pays jusqu'au 31 décembre 2027, mais elle n'est plus acceptée pour l'activation de la nouvelle identité numérique (SPID). La décision n'a pas encore été publiée au Journal officiel.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des informations de presse, le Conseil des ministres italien a approuvé le décret (Milleproroghe) qui prolonge la période d'utilisation de la carte d'identité papier (carta d’identità di carta) non expirée à l'intérieur de l'Italie jusqu'au 31 décembre 2027, alors qu'elle était fixée au 31 janvier.",
+        "Cette décision n'a pas encore été publiée au Journal officiel (Gazzetta Ufficiale), ce qui signifie que la date légale actuellement en vigueur reste le 31 janvier jusqu'à la publication officielle.",
+        "Concernant l'identité numérique (SPID), la carte papier ne permet plus d'activer un nouveau compte à partir du 3 août 2026. Cependant, les personnes possédant un ancien compte peuvent continuer à l'utiliser jusqu'à l'expiration de la carte avec laquelle il a été créé."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Où est-elle acceptée et où ne l'est-elle pas ?",
+       "paragraphs": [],
+       "bullets": [
+        "Où elle est acceptée : bureaux publics, hôpitaux et médecins, opérations bancaires et postales, versement des pensions de retraite et aides sociales.",
+        "Où elle n'est pas acceptée : voyages à l'étranger (les étrangers doivent toujours avoir leur passeport) et activation d'un nouveau compte (SPID)."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Le titre de séjour (permesso di soggiorno) seul ne suffit pas pour demander un (SPID) ; une pièce d'identité italienne est obligatoirement requise.",
+        "Vous devez vous inscrire au registre de la population de la mairie (anagrafe) de votre lieu de résidence.",
+        "Demander la carte d'identité électronique (CIE) auprès de la mairie, qui coûte 16,79 euros plus les frais municipaux, et vous la recevrez dans un délai de 6 jours ouvrables.",
+        "Même les personnes en attente de renouvellement de leur titre de séjour munies d'un récépissé (ricevuta), ou les demandeurs d'asile, peuvent demander la carte électronique (CIE).",
+        "Il est préférable de prendre rendez-vous dès maintenant à la mairie pour remplacer la carte papier par une carte électronique et ne pas attendre la fin de l'année 2027."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 décembre 2027 : Nouvelle date proposée pour la prolongation de la carte papier (en attente de publication au Journal officiel).",
+        "31 janvier : Date actuellement en vigueur sur le plan juridique jusqu'à la publication officielle du décret."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Prórroga del uso del documento de identidad en papel en Italia hasta finales de 2027: ¿qué deben hacer los inmigrantes?",
+     "summary": "Según informes de prensa, el Consejo de Ministros italiano ha aprobado la prórroga de la validez del documento de identidad en papel dentro del país hasta el 31 de diciembre de 2027, pero ya no se acepta para activar la nueva identidad digital (SPID). La decisión aún no se ha publicado en el Boletín Oficial.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según informes de prensa, el Consejo de Ministros italiano ha aprobado el decreto (Milleproroghe) que extiende el plazo de uso del documento de identidad en papel (carta d’identità di carta) no caducado dentro de Italia hasta el 31 de diciembre de 2027, después de que estuviera fijado para el 31 de enero.",
+        "Esta decisión aún no se ha publicado en el Boletín Oficial (Gazzetta Ufficiale), lo que significa que la fecha legal actualmente en vigor sigue siendo el 31 de enero hasta su publicación oficial.",
+        "En cuanto a la identidad digital (SPID), el documento en papel ya no permite activar una nueva cuenta a partir del 3 de agosto de 2026. Sin embargo, quienes tengan una cuenta antigua pueden seguir utilizándola hasta que caduque el documento con el que se emitió."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Dónde se acepta y dónde no?",
+       "paragraphs": [],
+       "bullets": [
+        "Dónde se acepta: oficinas públicas, hospitales y médicos, transacciones bancarias y en correos, pago de pensiones de jubilación y ayudas sociales.",
+        "Dónde no se acepta: viajar al extranjero (los extranjeros siempre necesitan pasaporte) y activar una nueva cuenta en (SPID)."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "El permiso de residencia (permesso di soggiorno) por sí solo no basta para solicitar (SPID); es obligatorio un documento de identidad italiano.",
+        "Debes inscribirte en el registro de habitantes del ayuntamiento (anagrafe) de tu lugar de residencia.",
+        "Solicitar el documento de identidad electrónico (CIE) en el ayuntamiento, que cuesta 16,79 euros más las tasas municipales, y lo recibirás en un plazo de 6 días laborables.",
+        "Incluso las personas que están esperando la renovación del permiso de residencia y tienen el resguardo (ricevuta), o los solicitantes de asilo, pueden solicitar el documento electrónico (CIE).",
+        "Es mejor pedir cita en el ayuntamiento desde ahora para cambiar la tarjeta de papel por la electrónica y no esperar hasta finales de 2027."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "31 de diciembre de 2027: Nueva fecha propuesta para la prórroga del documento en papel (a la espera de publicación en el Boletín Oficial).",
+        "31 de enero: Fecha actualmente vigente a nivel legal hasta que se publique oficialmente el decreto."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Proroga dell'uso della carta d'identità cartacea in Italia fino a fine 2027: cosa devono fare gli immigrati?",
+     "summary": "Secondo notizie di stampa, il Consiglio dei Ministri italiano ha approvato la proroga della validità della carta d'identità cartacea all'interno del Paese fino al 31 dicembre 2027, ma non è più accettata per l'attivazione della nuova identità digitale (SPID). La decisione non è ancora stata pubblicata in Gazzetta Ufficiale.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo notizie di stampa, il Consiglio dei Ministri italiano ha approvato il decreto (Milleproroghe) che proroga il termine per l'uso della carta d'identità cartacea (carta d’identità di carta) in corso di validità all'interno dell'Italia fino al 31 dicembre 2027, mentre prima era fissato al 31 gennaio.",
+        "Questa decisione non è ancora stata pubblicata in Gazzetta Ufficiale (Gazzetta Ufficiale), il che significa che la data legale attualmente in vigore rimane il 31 gennaio fino alla pubblicazione ufficiale.",
+        "Per quanto riguarda l'identità digitale (SPID), la carta cartacea non consente più di attivare un nuovo account a partire dal 3 agosto 2026. Tuttavia, chi possiede già un vecchio account può continuare a usarlo fino alla scadenza del documento con cui è stato creato."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Dove è accettata e dove no?",
+       "paragraphs": [],
+       "bullets": [
+        "Dove è accettata: uffici pubblici, ospedali e medici, operazioni bancarie e postali, pagamento di pensioni e aiuti sociali.",
+        "Dove non è accettata: viaggi all'estero (gli stranieri hanno sempre bisogno del passaporto) e attivazione di un nuovo account (SPID)."
+       ]
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Il permesso di soggiorno (permesso di soggiorno) da solo non basta per richiedere lo (SPID); è obbligatorio un documento d'identità italiano.",
+        "Devi iscriverti all'anagrafe della popolazione del comune (anagrafe) in cui risiedi.",
+        "Richiedere la carta d'identità elettronica (CIE) al comune, che costa 16,79 euro più i diritti comunali, e la riceverai entro 6 giorni lavorativi.",
+        "Anche le persone in attesa di rinnovo del permesso di soggiorno in possesso della ricevuta (ricevuta), o i richiedenti asilo, possono richiedere la carta elettronica (CIE).",
+        "È consigliabile prendere appuntamento in comune fin da ora per sostituire la carta cartacea con quella elettronica e non aspettare la fine del 2027."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "31 dicembre 2027: Nuova data proposta per la proroga della carta cartacea (in attesa di pubblicazione in Gazzetta Ufficiale).",
+        "31 gennaio: Data attualmente in vigore a livello legale fino alla pubblicazione ufficiale del decreto."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Verlenging van het gebruik van de papieren identiteitskaart in Italië tot eind 2027: wat moeten immigranten doen?",
+     "summary": "Volgens mediameldingen heeft de Italiaanse ministerraad ingestemd met het verlengen van de geldigheid van de papieren identiteitskaart binnen het land tot 31 december 2027, maar deze wordt niet langer geaccepteerd voor het activeren van de nieuwe digitale identiteit (SPID). Het besluit is nog niet gepubliceerd in het Staatsblad.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediameldingen heeft de Italiaanse ministerraad het decreet (Milleproroghe) goedgekeurd dat de termijn voor het gebruik van de niet-vervallen papieren identiteitskaart (carta d’identità di carta) binnen Italië verlengt tot 31 december 2027, nadat deze eerder op 31 januari was vastgesteld.",
+        "Dit besluit is nog niet gepubliceerd in het Staatsblad (Gazzetta Ufficiale), wat betekent dat de wettelijk van kracht zijnde datum momenteel 31 januari blijft totdat de officiële publicatie plaatsvindt.",
+        "Wat betreft de digitale identiteit (SPID), maakt de papieren kaart het vanaf 3 augustus 2026 niet meer mogelijk om een nieuw account te activeren. Personen met een bestaand account kunnen dit echter blijven gebruiken totdat het document waarmee het is aangemaakt verloopt."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Waar wordt hij geaccepteerd en waar niet?",
+       "paragraphs": [],
+       "bullets": [
+        "Waar geaccepteerd: overheidsinstanties, ziekenhuizen en artsen, bank- en posttransacties, en het uitbetalen van pensioenen en sociale bijstand.",
+        "Waar niet geaccepteerd: reizen naar het buitenland (buitenlanders hebben altijd een paspoort nodig) en het activeren van een nieuw account bij (SPID)."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "De verblijfsvergunning (permesso di soggiorno) alleen is niet voldoende om (SPID) aan te vragen; een Italiaans identiteitsbewijs is verplicht.",
+        "U moet zich inschrijven in het bevolkingsregister van de gemeente (anagrafe) waar u woont.",
+        "Vraag de elektronische identiteitskaart (CIE) aan bij de gemeente; deze kost 16,79 euro plus gemeentelijke kosten en wordt binnen 6 werkdagen geleverd.",
+        "Zelfs mensen die wachten op de verlenging van hun verblijfsvergunning en in het bezit zijn van een ontvangstbewijs (ricevuta), of asielzoekers, kunnen de elektronische kaart (CIE) aanvragen.",
+        "Het is het beste om nu al een afspraak te maken bij de gemeente om de papieren kaart te vervangen door een elektronische en niet te wachten tot eind 2027."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "31 december 2027: Voorgestelde nieuwe datum voor de verlenging van de papieren kaart (in afwachting van publicatie in het Staatsblad).",
+        "31 januari: Huidige wettelijk geldende datum totdat het decreet officieel wordt gepubliceerd."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Verlängerung der Nutzung des papiernen Personalausweises in Italien bis Ende 2027: Was müssen Migranten tun?",
+     "summary": "Medienberichten zufolge hat der italienische Ministerrat der Verlängerung der Gültigkeit des papiernen Personalausweises im Land bis zum 31. Dezember 2027 zugestimmt, dieser wird jedoch nicht mehr zur Aktivierung der neuen digitalen Identität (SPID) akzeptiert. Die Entscheidung wurde noch nicht im Amtsblatt veröffentlicht.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Medienberichten zufolge hat der italienische Ministerrat das Dekret (Milleproroghe) gebilligt, das die Frist für die Nutzung des nicht abgelaufenen papiernen Personalausweises (carta d’identità di carta) innerhalb Italiens bis zum 31. Dezember 2027 verlängert, nachdem sie zuvor auf den 31. Januar festgelegt war.",
+        "Diese Entscheidung wurde noch nicht im Amtsblatt (Gazzetta Ufficiale) veröffentlicht, was bedeutet, dass das aktuell rechtsgültige Datum bis zur offiziellen Veröffentlichung weiterhin der 31. Januar bleibt.",
+        "Was die digitale Identität (SPID) betrifft, ermöglicht der Papierausweis ab dem 3. August 2026 keine Aktivierung eines neuen Kontos mehr. Wer jedoch bereits ein bestehendes Konto hat, kann dieses weiter nutzen, bis das Dokument abläuft, mit dem es erstellt wurde."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wo wird er akzeptiert und wo nicht?",
+       "paragraphs": [],
+       "bullets": [
+        "Wo er akzeptiert wird: Behörden, Krankenhäuser und Ärzte, Bank- und Postgeschäfte, Auszahlung von Altersrenten und Sozialhilfen.",
+        "Wo er nicht akzeptiert wird: Reisen ins Ausland (Ausländer benötigen immer einen Reisepass) und Aktivierung eines neuen Kontos bei (SPID)."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Die Aufenthaltserlaubnis (permesso di soggiorno) allein reicht nicht aus, um (SPID) zu beantragen; ein italienisches Ausweisdokument ist zwingend erforderlich.",
+        "Sie müssen sich im Melderegister der Gemeinde (anagrafe) Ihres Wohnsitzes anmelden.",
+        "Beantragen Sie den elektronischen Personalausweis (CIE) bei der Gemeinde. Er kostet 16,79 Euro zuzüglich Gemeindebühren und wird Ihnen innerhalb von 6 Werktagen zugestellt.",
+        "Auch Personen, die auf die Verlängerung ihrer Aufenthaltserlaubnis warten und eine Bestätigung (ricevuta) besitzen, oder Asylbewerber können den elektronischen Ausweis (CIE) beantragen.",
+        "Es ist am besten, schon jetzt einen Termin bei der Gemeinde zu vereinbaren, um den Papierausweis durch einen elektronischen zu ersetzen, und nicht bis Ende 2027 zu warten."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "31. Dezember 2027: Vorgeschlagenes neues Datum für die Verlängerung des Papierausweises (vorbehaltlich der Veröffentlichung im Amtsblatt).",
+        "31. Januar: Derzeit rechtlich geltendes Datum bis zur offiziellen Veröffentlichung des Dekrets."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Extension of paper ID card usage in Italy until end of 2027: What must immigrants do?",
+     "summary": "According to media reports, the Italian Council of Ministers approved extending the validity of the paper identity card within the country until 31 December 2027, but it is no longer accepted for activating the new digital identity (SPID). The decision has not yet been published in the Official Gazette.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to media reports, the Italian Council of Ministers approved the (Milleproroghe) decree extending the deadline for using unexpired paper identity cards (carta d’identità di carta) inside Italy until 31 December 2027, after it had been set for 31 January.",
+        "This decision has not yet been published in the Official Gazette (Gazzetta Ufficiale), which means the legally binding date currently remains 31 January until official publication.",
+        "Regarding the digital identity (SPID), the paper card no longer allows the activation of a new account starting from 3 August 2026. However, those who have an existing account can continue using it until the validity of the document used to issue it expires."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Where is it accepted and where is it not?",
+       "paragraphs": [],
+       "bullets": [
+        "Where accepted: public offices, hospitals and doctors, banking and post office transactions, payment of retirement pensions and social welfare.",
+        "Where not accepted: travel abroad (foreigners always need a passport), and activating a new account on (SPID)."
+       ]
+      },
+      {
+       "heading": "What should you do?",
+       "paragraphs": [],
+       "bullets": [
+        "The residence permit (permesso di soggiorno) alone is not enough to request (SPID); an Italian identity document is required.",
+        "You must register in the population register at the municipality (anagrafe) where you reside.",
+        "Request the electronic identity card (CIE) from the municipality, which costs 16.79 euros plus municipal fees, and it will reach you within 6 working days.",
+        "Even people waiting for the renewal of their residence permit who hold a receipt (ricevuta), or asylum seekers, can request the electronic card (CIE).",
+        "It is best to book an appointment at the municipality now to replace the paper card with an electronic one and not wait until the end of 2027."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "31 December 2027: Proposed new date for paper card extension (pending publication in the Official Gazette).",
+        "31 January: Current legally effective date until the decree is officially published."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/carta-identita-cartacea-cie-spid.jpg",
+   "priority": 2,
+   "date": "2026-12-29T17:23:20.974Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "c8a742652e3b",
    "title": "جدل فرنسي حول تشديد مراقبة الإعانات الاجتماعية ومعاشات التقاعد بالمغرب",

@@ -1,8 +1,9 @@
 {
- "date": "2026-12-29T07:12:57.591Z",
+ "date": "2026-12-29T17:18:02.832Z",
  "sources": {
   "boe": {
-   "error": "fetch failed"
+   "total": 7,
+   "kept": 0
   },
   "service-public": {
    "total": 23,
@@ -46,7 +47,7 @@
   },
   "eurlex": {
    "total": 100,
-   "kept": 0
+   "kept": 1
   },
   "eu-court": {
    "total": 10,
@@ -92,23 +93,23 @@
   },
   "eldiario-desalambre": {
    "total": 29,
-   "kept": 0
+   "kept": 1
   },
   "lavanguardia": {
    "total": 100,
-   "kept": 0
+   "kept": 3
   },
   "europapress": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 0
+   "kept": 2
   },
   "ansa": {
-   "total": 84,
-   "kept": 0
+   "total": 89,
+   "kept": 2
   },
   "rtbf": {
    "total": 20,
@@ -116,7 +117,7 @@
   },
   "7sur7": {
    "total": 30,
-   "kept": 0
+   "kept": 1
   },
   "lalibre": {
    "total": 100,
@@ -139,23 +140,24 @@
    "kept": 0
   },
   "dw-ar": {
-   "total": 50,
-   "kept": 1
+   "total": 46,
+   "kept": 0
   },
   "france24-ar": {
-   "error": "HTTP 403"
+   "total": 24,
+   "kept": 3
   },
   "hespress-mre": {
    "total": 12,
-   "kept": 2
+   "kept": 1
   },
   "hespress": {
    "total": 12,
-   "kept": 0
+   "kept": 2
   },
   "lakome2": {
    "total": 12,
-   "kept": 0
+   "kept": 3
   },
   "alayam24": {
    "total": 10,
@@ -170,9 +172,10 @@
    "kept": 0
   }
  },
- "candidates": 5,
+ "candidates": 22,
  "published": [
-  "c8a742652e3b"
+  "61b00ad09b57",
+  "d982b16290ef"
  ],
  "errors": []
 }
