@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30T17:02:47.525Z",
+ "date": "2026-12-30T23:39:27.377Z",
  "sources": {
   "boe": {
    "total": 7,
@@ -27,7 +27,7 @@
   },
   "federal-register": {
    "total": 42,
-   "kept": 26
+   "kept": 0
   },
   "eu-home": {
    "total": 30,
@@ -35,11 +35,11 @@
   },
   "ec-press": {
    "total": 10,
-   "kept": 2
+   "kept": 0
   },
   "ec-news": {
    "total": 30,
-   "kept": 1
+   "kept": 0
   },
   "europarl": {
    "total": 20,
@@ -77,11 +77,11 @@
   },
   "lemonde-societe": {
    "total": 20,
-   "kept": 2
+   "kept": 1
   },
   "eldiario-sociedad": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   },
   "lemonde-immigration": {
    "total": 20,
@@ -101,14 +101,14 @@
   },
   "europapress": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 2
+   "kept": 0
   },
   "ansa": {
-   "total": 104,
+   "total": 107,
    "kept": 1
   },
   "rtbf": {
@@ -121,7 +121,7 @@
   },
   "lalibre": {
    "total": 100,
-   "kept": 1
+   "kept": 0
   },
   "vrt": {
    "total": 50,
@@ -133,15 +133,15 @@
   },
   "tagesschau": {
    "total": 49,
-   "kept": 1
+   "kept": 0
   },
   "cicnews": {
    "total": 10,
-   "kept": 0
+   "kept": 3
   },
   "dw-ar": {
-   "total": 47,
-   "kept": 0
+   "total": 48,
+   "kept": 1
   },
   "france24-ar": {
    "total": 24,
@@ -149,7 +149,7 @@
   },
   "hespress-mre": {
    "total": 12,
-   "kept": 1
+   "kept": 0
   },
   "hespress": {
    "total": 12,
@@ -161,7 +161,7 @@
   },
   "alayam24": {
    "total": 10,
-   "kept": 0
+   "kept": 1
   },
   "hespress-fr": {
    "total": 10,
@@ -169,14 +169,12 @@
   },
   "al3omk": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   }
  },
- "candidates": 39,
+ "candidates": 10,
  "published": [
-  "51afd539a479",
-  "61adee51e0c0",
-  "497c098ad8dc"
+  "1d48b713a8b3"
  ],
  "errors": []
 }
