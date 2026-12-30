@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T06:37:36.310Z",
- "count": 63,
+ "updatedAt": "2026-12-30T17:09:43.914Z",
+ "count": 66,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,788 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "51afd539a479",
+   "title": "حقوق المسافرين فالإتحاد الأوروبي: شنو دير إلا تلغات الرحلة ديالك ولا تعطلات؟",
+   "summary": "الاتحاد الأوروبي فكر بلي القوانين الأوروبية كتحمي المسافرين فاش كيتعرضو لمشاكل بحال إلغاء الرحلات، التأخير، ولا ضياع الأمتعة. هاد القواعد كتحمي حقوقك فجميع وسائل النقل وكتمكنك من المطالبة بالتعويض والرعاية.",
+   "sections": [
+    {
+     "heading": "شنو هي الحقوق اللي كيحميها القانون الأوروبي؟",
+     "paragraphs": [
+      "القوانين ديال الاتحاد الأوروبي كتحمي المسافرين سواء كنتي مسافر داخل دول الاتحاد، ولا جاي ليها، ولا طالع منها. هاد الحماية كتشمل السفر بالطيارة، القطار، الحافلات، ولا الباخرة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو كيوقع فحال الإلغاء ولا التأخير؟",
+     "paragraphs": [],
+     "bullets": [
+      "عندك الحق فالمطالبة بحقوقك إلا تلغات الرحلة ولا تعطلات، ولا ترفض ليك الركوب بسبب الاكتظاظ (overbooking)، ولا فاتت عليك الطيارة الثانية (connecting flight).",
+      "عندك الحق فالمطالبة فحال ضياع ولا تلف الأمتعة (luggage) ديالك فالسفر.",
+      "فحالة كان التأخير ولا الإلغاء بسبب سوء الأحوال الجوية (مثل الثلج ولا العواصف)، هادشي كيتعتبر ظرف استثنائي ومتقدرش تطلب تعويض مالي، ولكن شركة النقل ملزمة توفر ليك الوجبات والمشروبات، والإقامة فالمبيت إلا اضطريتي تبات، والتخيير بين تغيير اتجاه الرحلة (rerouting) ولا ترجيع فلوس التيكيت (refund).",
+      "الأشخاص من ذوي الإعاقة ولا اللي عندهم حركية محدودة عندهم الحق فمساعدة مجانية (free assistance) فالمحطات وداخل وسائل النقل وحق السفر بحال جميع الناس."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير باش تطالب بحقوقك؟",
+     "paragraphs": [],
+     "bullets": [
+      "اتصل بالشركة اللي شريتي منها التيكيت وادفع شكاية باستعمال استمارة الشكاوى (complaint form) ديالهم.",
+      "تسنى الوقت القانوني للرد: شهر واحد لشركات القطار، شهرين لشركات الطيران والسفن، و3 أشهر لشركات الحافلات.",
+      "إلا ما جاوبوكش ولا ما عجبكش الحل، تقدر ترفع شكاية للسلطة الوطنية المختصة (national authority) فالدولة اللي وقع فيها المشكل.",
+      "تقدر تواصل مع المركز الأوروبي للمستهلك (European Consumer Centre) للحصول على النصيحة والمساعدة.",
+      "كاين خيار تسوية النزاعات خارج المحاكم (Alternative Dispute Resolution) وهو متاح للمقيمين فالإتحاد الأوروبي.",
+      "تقدر تنزل تطبيق (Your Passenger Rights) فالتليفون ديالك باش تلقى كامل التفاصيل والمعلومات."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Droits des passagers dans l'Union européenne : que faire si votre voyage est annulé ou retardé ?",
+     "summary": "L'Union européenne rappelle que la législation européenne protège les voyageurs lorsqu'ils rencontrent des problèmes tels que des annulations de voyage, des retards ou la perte de bagages. Ces règles protègent vos droits dans tous les modes de transport et vous permettent de demander une indemnisation et une prise en charge.",
+     "sections": [
+      {
+       "heading": "Quels sont les droits protégés par la loi européenne ?",
+       "paragraphs": [
+        "Les lois de l'Union européenne protègent les voyageurs, que vous voyagiez au sein des pays de l'UE, à destination de l'UE ou au départ de celle-ci. Cette protection couvre les déplacements en avion, en train, en bus ou en bateau."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Que se passe-t-il en cas d'annulation ou de retard ?",
+       "paragraphs": [],
+       "bullets": [
+        "Vous avez le droit de faire valoir vos droits si votre voyage est annulé ou retardé, si l'embarquement vous est refusé en raison d'un surembarquement (overbooking), ou si vous manquez votre correspondance (connecting flight).",
+        "Vous avez le droit de faire une réclamation en cas de perte ou d'endommagement de vos bagages (luggage) pendant le voyage.",
+        "Si le retard ou l'annulation est dû à de mauvaises conditions météorologiques (comme la neige ou des tempêtes), cela est considéré comme une circonstance exceptionnelle et vous ne pouvez pas demander d'indemnisation financière. Cependant, la compagnie de transport est tenue de vous fournir des repas et des rafraîchissements, un hébergement si vous devez passer la nuit sur place, ainsi que le choix entre le réacheminement (rerouting) ou le remboursement de votre billet (refund).",
+        "Les personnes en situation de handicap ou à mobilité réduite ont droit à une assistance gratuite (free assistance) dans les gares et à bord des moyens de transport, ainsi qu'au droit de voyager comme tout le monde."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire pour réclamer vos droits ?",
+       "paragraphs": [],
+       "bullets": [
+        "Contactez la compagnie auprès de laquelle vous avez acheté le billet et déposez une réclamation en utilisant leur formulaire de réclamation (complaint form).",
+        "Attendez le délai légal de réponse : 1 mois pour les compagnies ferroviaires, 2 mois pour les compagnies aériennes et maritimes, et 3 mois pour les compagnies de bus.",
+        "Si vous ne recevez pas de réponse ou si la solution ne vous satisfait pas, vous pouvez déposer une plainte auprès de l'autorité nationale compétente (national authority) dans le pays où le problème est survenu.",
+        "Vous pouvez contacter le Centre européen des consommateurs (European Consumer Centre) pour obtenir des conseils et de l'assistance.",
+        "Il existe une option de règlement extrajudiciaire des litiges (Alternative Dispute Resolution) disponible pour les résidents de l'Union européenne.",
+        "Vous pouvez télécharger l'application (Your Passenger Rights) sur votre téléphone pour consulter l'ensemble des détails et des informations."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Derechos de los pasajeros en la Unión Europea: ¿qué hacer si su viaje se cancela o se retrasa?",
+     "summary": "La Unión Europea ha recordado que las leyes europeas protegen a los viajeros cuando se enfrentan a problemas como cancelaciones de viajes, retrasos o pérdida de equipaje. Estas normas protegen sus derechos en todos los medios de transporte y le permiten solicitar indemnización y asistencia.",
+     "sections": [
+      {
+       "heading": "¿Qué derechos protege la ley europea?",
+       "paragraphs": [
+        "Las leyes de la Unión Europea protegen a los viajeros tanto si viaja dentro de los países de la UE, como si llega a ellos o sale de ellos. Esta protección incluye los viajes en avión, tren, autobús o barco."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué ocurre en caso de cancelación o retraso?",
+       "paragraphs": [],
+       "bullets": [
+        "Tiene derecho a reclamar sus derechos si su viaje se cancela o se retrasa, si se le deniega el embarque por sobreventa (overbooking) o si pierde un vuelo de conexión (connecting flight).",
+        "Tiene derecho a reclamar en caso de pérdida o daño de su equipaje (luggage) durante el viaje.",
+        "En caso de que el retraso o la cancelación se deba a malas condiciones meteorológicas (como nieve o tormentas), esto se considera una circunstancia excepcional y no podrá solicitar una indemnización económica. Sin embargo, la empresa de transporte está obligada a ofrecerle comida y bebida, alojamiento si tiene que pasar la noche, y la opción de elegir entre el cambio de ruta (rerouting) o el reembolso del billete (refund).",
+        "Las personas con discapacidad o movilidad reducida tienen derecho a asistencia gratuita (free assistance) en las estaciones y a bordo de los medios de transporte, así como al derecho a viajar como cualquier otra persona."
+       ]
+      },
+      {
+       "heading": "¿Qué debe hacer para reclamar sus derechos?",
+       "paragraphs": [],
+       "bullets": [
+        "Póngase en contacto con la empresa a la que compró el billete y presente una reclamación utilizando su formulario de reclamaciones (complaint form).",
+        "Espere el plazo legal de respuesta: 1 mes para las compañías de tren, 2 meses para las compañías aéreas y marítimas, y 3 meses para las compañías de autobús.",
+        "Si no le responden o no está satisfecho con la solución, puede presentar una denuncia ante la autoridad nacional competente (national authority) del país donde ocurrió el problema.",
+        "Puede ponerse en contacto con el Centro Europeo del Consumidor (European Consumer Centre) para obtener asesoramiento y asistencia.",
+        "Existe la opción de resolución alternativa de litigios (Alternative Dispute Resolution), disponible para los residentes en la Unión Europea.",
+        "Puede descargar la aplicación (Your Passenger Rights) en su teléfono para obtener todos los detalles e información."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Diritti dei passeggeri nell'Unione Europea: cosa fare se il viaggio viene cancellato o ritardato?",
+     "summary": "L'Unione Europea ha ricordato che le leggi europee proteggono i viaggiatori quando riscontrano problemi come cancellazioni di viaggi, ritardi o smarrimento del bagaglio. Queste regole tutelano i vostri diritti su tutti i mezzi di trasporto e vi consentono di richiedere un risarcimento e assistenza.",
+     "sections": [
+      {
+       "heading": "Quali sono i diritti tutelati dalla legge europea?",
+       "paragraphs": [
+        "Le leggi dell'Unione Europea tutelano i viaggiatori sia che si viaggi all'interno dei paesi dell'UE, sia in arrivo o in partenza da essi. Questa protezione copre i viaggi in aereo, treno, autobus o nave."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa succede in caso di cancellazione o ritardo?",
+       "paragraphs": [],
+       "bullets": [
+        "Avete il diritto di far valere i vostri diritti se il viaggio viene cancellato o ritardato, se vi viene negato l'imbarco a causa di sovrapprenotazione (overbooking), o se perdete una coincidenza (connecting flight).",
+        "Avete il diritto di sporgere reclamo in caso di smarrimento o danneggiamento del vostro bagaglio (luggage) durante il viaggio.",
+        "Se il ritardo o la cancellazione sono dovuti a cattive condizioni meteorologiche (come neve o tempeste), ciò è considerato una circostanza eccezionale e non potrete richiedere un risarcimento finanziario. Tuttavia, la compagnia di trasporto è tenuta a fornirvi pasti e bevande, alloggio nel caso sia necessario pernottare, e la scelta tra il reindirizzamento del viaggio (rerouting) o il rimborso del biglietto (refund).",
+        "Le persone con disabilità o a mobilità ridotta hanno diritto all'assistenza gratuita (free assistance) nelle stazioni e a bordo dei mezzi di trasporto, oltre al diritto di viaggiare come tutti gli altri."
+       ]
+      },
+      {
+       "heading": "Cosa dovete fare per richiedere i vostri diritti?",
+       "paragraphs": [],
+       "bullets": [
+        "Contattate la compagnia da cui avete acquistato il biglietto e inviate un reclamo utilizzando il loro modulo di reclamo (complaint form).",
+        "Attendete il termine legale di risposta: 1 mese per le compagnie ferroviarie, 2 mesi per le compagnie aeree e marittime, e 3 mesi per le compagnie di autobus.",
+        "Se non ricevete risposta o la soluzione non vi soddisfa, potete presentare un reclamo all'autorità nazionale competente (national authority) del paese in cui si è verificato il problema.",
+        "Potete contattare il Centro Europeo Consumatori (European Consumer Centre) per ricevere consulenza e assistenza.",
+        "È disponibile l'opzione di risoluzione alternativa delle controversie (Alternative Dispute Resolution) per i residenti nell'Unione Europea.",
+        "Potete scaricare l'applicazione (Your Passenger Rights) sul vostro telefono per trovare tutti i dettagli e le informazioni."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Passagiersrechten in de Europese Unie: wat te doen als je reis wordt geannuleerd of vertraagd?",
+     "summary": "De Europese Unie heeft eraan herinnerd dat de Europese wetgeving reizigers beschermt wanneer zij te maken krijgen met problemen zoals geannuleerde reizen, vertragingen of verloren bagage. Deze regels beschermen je rechten in alle vervoersmiddelen en stellen je in staat om compensatie en verzorging te eisen.",
+     "sections": [
+      {
+       "heading": "Welke rechten worden beschermd door het Europees recht?",
+       "paragraphs": [
+        "De wetten van de Europese Unie beschermen reizigers, of je nu reist binnen EU-landen, naar de EU reist of vanuit de EU vertrekt. Deze bescherming geldt voor reizen per vliegtuig, trein, bus of boot."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat gebeurt er bij annulering of vertraging?",
+       "paragraphs": [],
+       "bullets": [
+        "Je hebt het recht om je rechten op te eisen als je reis wordt geannuleerd of vertraagd, als je wordt geweigerd wegens overboeking (overbooking), of als je een aansluitende vlucht (connecting flight) mist.",
+        "Je hebt het recht om een claim in te dienen in geval van verlies of beschadiging van je bagage (luggage) tijdens de reis.",
+        "Als de vertraging of annulering te wijten is aan slechte weersomstandigheden (zoals sneeuw of storm), wordt dit beschouwd als een buitengewone omstandigheid en kun je geen financiële compensatie vragen. De vervoersmaatschappij is echter wel verplicht om te zorgen voor maaltijden en verfrissingen, accommodatie als je moet overnachten, en de keuze tussen een alternatieve route (rerouting) of terugbetaling van het ticket (refund).",
+        "Personen met een handicap of beperkte mobiliteit hebben recht op gratis assistentie (free assistance) op stations en in de vervoersmiddelen, evenals het recht om net als iedereen te reizen."
+       ]
+      },
+      {
+       "heading": "Wat moet je doen om je rechten op te eisen?",
+       "paragraphs": [],
+       "bullets": [
+        "Neem contact op met het bedrijf waar je het ticket hebt gekocht en dien een klacht in via hun klachtenformulier (complaint form).",
+        "Wacht de wettelijke reactietermijn af: 1 maand voor spoorwegondernemingen, 2 maanden voor luchtvaart- en scheepvaartmaatschappijen, en 3 maanden voor busondernemingen.",
+        "Als je geen antwoord krijgt of niet tevreden bent met de oplossing, kun je een klacht indienen bij de bevoegde nationale autoriteit (national authority) in het land waar het probleem zich heeft voorgedaan.",
+        "Je kunt contact opnemen met het Europees Consumentencentrum (European Consumer Centre) voor advies en hulp.",
+        "Er is een mogelijkheid voor alternatieve geschillenbeslechting (Alternative Dispute Resolution) beschikbaar voor inwoners van de Europese Unie.",
+        "Je kunt de applicatie (Your Passenger Rights) op je telefoon downloaden om alle details en informatie te bekijken."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Passagierrechte in der Europäischen Union: Was tun, wenn Ihre Reise abgesagt oder verspätet ist?",
+     "summary": "Die Europäische Union hat daran erinnert, dass das europäische Recht Reisende schützt, wenn sie von Problemen wie Reiseannullierungen, Verspätungen oder Gepäckverlust betroffen sind. Diese Regeln schützen Ihre Rechte in allen Verkehrsmitteln und ermöglichen es Ihnen, Entschädigung und Betreuung einzufordern.",
+     "sections": [
+      {
+       "heading": "Welche Rechte werden durch europäisches Recht geschützt?",
+       "paragraphs": [
+        "Die Gesetze der Europäischen Union schützen Reisende, egal ob Sie innerhalb von EU-Ländern reisen, in die EU einreisen oder aus der EU ausreisen. Dieser Schutz gilt für Reisen mit dem Flugzeug, der Bahn, dem Bus oder dem Schiff."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was passiert im Falle einer Annullierung oder Verspätung?",
+       "paragraphs": [],
+       "bullets": [
+        "Sie haben das Recht, Ihre Rechte einzufordern, wenn Ihre Reise annulliert wird oder sich verspätet, wenn Ihnen das Boarding wegen Überbuchung (overbooking) verweigert wird oder Sie einen Anschlussflug (connecting flight) verpassen.",
+        "Sie haben das Recht, im Falle von Verlust oder Beschädigung Ihres Gepäcks (luggage) während der Reise eine Entschädigung zu verlangen.",
+        "Wenn die Verspätung oder Annullierung auf schlechte Wetterbedingungen (wie Schnee oder Sturm) zurückzuführen ist, gilt dies als außergewöhnlicher Umstand und Sie können keine finanzielle Entschädigung verlangen. Das Transportunternehmen ist jedoch verpflichtet, Verpflegung und Erfrischungen, eine Unterkunft bei notwendiger Übernachtung sowie die Wahl zwischen einer anderweitigen Beförderung (rerouting) oder der Ticketrückerstattung (refund) anzubieten.",
+        "Menschen mit Behinderungen oder eingeschränkter Mobilität haben Anspruch auf kostenlose Hilfe (free assistance) an Bahnhöfen/Stationen und in den Verkehrsmitteln sowie das Recht, wie alle anderen Menschen zu reisen."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun, um Ihre Rechte einzufordern?",
+       "paragraphs": [],
+       "bullets": [
+        "Kontaktieren Sie das Unternehmen, bei dem Sie das Ticket gekauft haben, und reichen Sie eine Beschwerde über deren Beschwerdeformular (complaint form) ein.",
+        "Warten Sie die gesetzliche Antwortfrist ab: 1 Monat für Eisenbahnunternehmen, 2 Monate für Flug- und Schifffahrtsgesellschaften und 3 Monate für Busunternehmen.",
+        "Wenn Sie keine Antwort erhalten oder mit der Lösung nicht zufrieden sind, können Sie eine Beschwerde bei der zuständigen nationalen Behörde (national authority) in dem Land einreichen, in dem das Problem aufgetreten ist.",
+        "Sie können sich an das Europäische Verbraucherzentrum (European Consumer Centre) wenden, um Beratung und Unterstützung zu erhalten.",
+        "Für Bewohner der Europäischen Union steht die Möglichkeit der alternativen Streitbeilegung (Alternative Dispute Resolution) zur Verfügung.",
+        "Sie können die App (Your Passenger Rights) auf Ihr Telefon herunterladen, um alle Details und Informationen abzurufen."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Passenger Rights in the European Union: What to do if your trip is cancelled or delayed?",
+     "summary": "The European Union recalled that European laws protect passengers when they face issues such as trip cancellations, delays, or lost luggage. These rules protect your rights across all modes of transport and allow you to claim compensation and assistance.",
+     "sections": [
+      {
+       "heading": "What rights are protected by European law?",
+       "paragraphs": [
+        "European Union laws protect travelers whether you are traveling within EU countries, arriving in them, or departing from them. This protection covers travel by plane, train, bus, or boat."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What happens in case of cancellation or delay?",
+       "paragraphs": [],
+       "bullets": [
+        "You have the right to claim your rights if your trip is cancelled or delayed, if you are denied boarding due to overbooking, or if you miss a connecting flight.",
+        "You have the right to file a claim in case of loss or damage to your luggage during travel.",
+        "If the delay or cancellation is due to severe weather conditions (such as snow or storms), this is considered an extraordinary circumstance and you cannot request financial compensation. However, the transport company is obliged to provide meals and refreshments, overnight accommodation if required, and a choice between rerouting or a ticket refund.",
+        "Persons with disabilities or reduced mobility have the right to free assistance at stations and on board transport vehicles, as well as the right to travel like everyone else."
+       ]
+      },
+      {
+       "heading": "What should you do to claim your rights?",
+       "paragraphs": [],
+       "bullets": [
+        "Contact the company from which you purchased the ticket and submit a complaint using their complaint form.",
+        "Wait for the legal response timeframe: 1 month for train companies, 2 months for airlines and shipping companies, and 3 months for bus companies.",
+        "If you do not receive a response or are not satisfied with the solution, you can lodge a complaint with the competent national authority in the country where the problem occurred.",
+        "You can contact the European Consumer Centre for advice and assistance.",
+        "An Alternative Dispute Resolution option is available for residents of the European Union.",
+        "You can download the application (Your Passenger Rights) on your phone to find all the details and information."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "eulaw",
+   "countries": [
+    "EU"
+   ],
+   "status": "official",
+   "image": null,
+   "priority": 2,
+   "date": "2026-12-30T17:05:56.774Z",
+   "officialUrl": "https://commission.europa.eu/news-and-media/news/know-your-eu-passenger-rights-you-travel-2026-12-30_en",
+   "videoId": null
+  },
+  {
+   "id": "61adee51e0c0",
+   "title": "زيادة فـ الأجور الأدنى ديال العمال المنزليين فـ إيطاليا ابتداء من يناير 2027",
+   "summary": "غادي تعرف أجور العمال والعاملات فـ مجال النظافة ورعاية المسنين والأطفال فـ إيطاليا زيادة جديدة ابتداء من فاتح يناير 2027. هاد الزيادة كترجع للاتفاقية الجماعية للعمل والتكييف مع نسبة التضخم.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "ابتداء من 1 يناير 2027، غادي يرتفع الحد الأدنى للأجور ديال عمال وعاملات النظافة ورعاية المسنين والأطفال (colf, badanti, baby sitter) فـ إيطاليا.",
+      "هاد الارتفاع راجع لدمج جوج ديال الزيادات: الأولى محددة فـ عقد العمل الجماعي الوطني (contratto nazionale del lavoro domestico)، والثانية هي التكيف السنوي مع نسبة التضخم اللي حددها معهد الإحصاء (Istat) فـ 5.2%.",
+      "حسب تقارير إعلامية، وباقي ما تأكداتش الأرقام النهائية رسميا، حيث الجداول الرسمية ديال المبالغ غادي تصدر بعد اجتماع فـ وزارة العمل (Ministero del Lavoro). وفي حالة تأخر صدور الجداول، كيكون للعمال الحق فـ استرجاع الفارق فـ الأشهر الموالية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "جميع العائلات والعمال المنزليين اللي كيطبقو عقد العمل الجماعي الوطني للعمل المنزلي فـ إيطاليا.",
+      "العمال اللي كيتخلصو بالحد الأدنى للأجور (minimo)."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "عادة مراجعة عقد العمل ورؤية البنود ديال ورقة الأجرة (busta paga) ديال شهر يناير.",
+      "إلا كانت العائلة كتعطيك مسبقا مبلغ إضافي فوق الحد الأدنى يسمى (superminimo)، كيمكن ليها تدخل هاد الزيادة فيه، إلا إلا كان فـ العقد شرط كيمحضر هادشي.",
+      "بالنسبة لأرباب العمل اللي باغين يجيبو عمال من الخارج عبر مرسوم التدفقات (Decreto Flussi)، تقديم الطلب كيديرو صاحب العمل ماشي العامل."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "1 يناير 2027: تاريخ بداية تطبيق الزيادة فـ الأجور الأدنى.",
+      "18 فبراير 2027: انطلاق يوم تقديم الطلبات (click day) لاستقدام العمال فـ مجال المساعدة العائلية عبر (Decreto Flussi)."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Augmentation des salaires minimums des travailleurs ménagers en Italie à partir de janvier 2027",
+     "summary": "Les salaires des travailleurs et travailleuses du nettoyage, de la prise en charge des personnes âgées et des enfants en Italie connaîtront une nouvelle hausse à partir du 1er janvier 2027. Cette augmentation est due à la convention collective de travail et à l'ajustement au taux d'inflation.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "À partir du 1er janvier 2027, le salaire minimum des travailleurs et travailleuses du nettoyage, de la prise en charge des personnes âgées et des enfants (colf, badanti, baby sitter) augmentera en Italie.",
+        "Cette hausse découle de la combinaison de deux augmentations : la première fixée par la convention collective nationale de travail (contratto nazionale del lavoro domestico), et la seconde correspondant à l'ajustement annuel au taux d'inflation fixé par l'institut de statistique (Istat) à 5,2 %.",
+        "Selon des informations médiatiques, les chiffres définitifs n'ont pas encore été officiellement confirmés, car les grilles tarifaires officielles seront publiées après une réunion au ministère du Travail (Ministero del Lavoro). En cas de retard de publication des grilles, les travailleurs ont le droit de récupérer la différence au cours des mois suivants."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Toutes les familles et tous les travailleurs ménagers qui appliquent la convention collective nationale du travail domestique en Italie.",
+        "Les travailleurs rémunérés au salaire minimum (minimo)."
+       ]
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [],
+       "bullets": [
+        "Vérifier le contrat de travail et examiner les lignes de la fiche de paie (busta paga) du mois de janvier.",
+        "Si la famille verse déjà un montant supplémentaire au-dessus du minimum appelé (superminimo), elle peut y intégrer cette hausse, sauf si le contrat contient une clause l'interdisant.",
+        "Pour les employeurs souhaitant faire venir des travailleurs de l'étranger via le décret sur les flux (Decreto Flussi), la demande doit être déposée par l'employeur et non par le travailleur."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "1er janvier 2027 : Date de prise d'effet de l'augmentation des salaires minimums.",
+        "18 février 2027 : Lancement de la journée de dépôt des demandes (click day) pour le recrutement de travailleurs dans le domaine de l'assistance familiale via le (Decreto Flussi)."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Aumento de los salarios mínimos de los trabajadores domésticos en Italia a partir de enero de 2027",
+     "summary": "Los salarios de los trabajadores y trabajadoras de la limpieza, atención a personas mayores y cuidado de niños en Italia experimentarán un nuevo aumento a partir del 1 de enero de 2027. Este incremento se debe al convenio colectivo de trabajo y a la adaptación a la tasa de inflación.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "A partir del 1 de enero de 2027, aumentará el salario mínimo de los trabajadores y trabajadoras de la limpieza, cuidado de personas mayores y cuidado de niños (colf, badanti, baby sitter) en Italia.",
+        "Este incremento se debe a la combinación de dos aumentos: el primero fijado por el convenio colectivo nacional de trabajo (contratto nazionale del lavoro domestico) y el segundo correspondiente a la adaptación anual a la tasa de inflación fijada por el instituto de estadística (Istat) en un 5,2 %.",
+        "Según informaciones periodísticas, las cifras definitivas aún no han sido confirmadas oficialmente, ya que las tablas oficiales de importes se publicarán tras una reunión en el Ministerio de Trabajo (Ministero del Lavoro). En caso de retraso en la publicación de las tablas, los trabajadores tienen derecho a recuperar la diferencia en los meses posteriores."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién afecta?",
+       "paragraphs": [],
+       "bullets": [
+        "A todas las familias y trabajadores domésticos que aplican el convenio colectivo nacional de trabajo doméstico en Italia.",
+        "A los trabajadores que perciben el salario mínimo (minimo)."
+       ]
+      },
+      {
+       "heading": "¿Qué debe hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Revisar el contrato de trabajo y consultar los conceptos del recibo de nómina (busta paga) del mes de enero.",
+        "Si la familia ya le abona una cantidad adicional por encima del mínimo denominada (superminimo), puede absorber este aumento en ella, salvo que el contrato incluya una cláusula que lo prohíba.",
+        "En el caso de los empleadores que deseen traer trabajadores del extranjero a través del decreto de flujos (Decreto Flussi), la solicitud debe presentarla el empleador y no el trabajador."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "1 de enero de 2027: Fecha de inicio de la aplicación del aumento de los salarios mínimos.",
+        "18 de febrero de 2027: Inicio de la jornada de presentación de solicitudes (click day) para la contratación de trabajadores en el ámbito de la asistencia familiar a través del (Decreto Flussi)."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Aumento dei salari minimi dei lavoratori domestici in Italia a partire da gennaio 2027",
+     "summary": "I salari dei lavoratori e delle lavoratrici del settore delle pulizie, dell'assistenza agli anziani e ai bambini in Italia vedranno un nuovo aumento a partire dal 1° gennaio 2027. Questo incremento è dovuto al contratto collettivo di lavoro e all'adeguamento al tasso di inflazione.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "A partire dal 1° gennaio 2027, aumenterà il salario minimo dei lavoratori e delle lavoratrici delle pulizie, dell'assistenza agli anziani e ai bambini (colf, badanti, baby sitter) in Italia.",
+        "Questo aumento è dovuto alla combinazione di due incrementi: il primo stabilito dal contratto collettivo nazionale di lavoro (contratto nazionale del lavoro domestico), e il secondo relativo all'adeguamento annuale al tasso di inflazione fissato dall'istituto di statistica (Istat) al 5,2%.",
+        "Secondo fonti giornalistiche, le cifre definitive non sono ancora state confermate ufficialmente, poiché le tabelle retributive ufficiali saranno pubblicate dopo un incontro presso il Ministero del Lavoro. In caso di ritardo nella pubblicazione delle tabelle, i lavoratori avranno diritto a recuperare la differenza nei mesi successivi."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Tutte le famiglie e i lavoratori domestici che applicano il contratto collettivo nazionale del lavoro domestico in Italia.",
+        "I lavoratori che percepiscono il salario minimo (minimo)."
+       ]
+      },
+      {
+       "heading": "Cosa occorre fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Rivedere il contratto di lavoro e controllare le voci della busta paga del mese di gennaio.",
+        "Se la famiglia riconosce già un importo aggiuntivo oltre il minimo denominato (superminimo), può assorbire questo aumento in esso, a meno che il contratto non contenga una clausola che lo vieti.",
+        "Per i datori di lavoro che intendono assumere lavoratori dall'estero tramite il decreto flussi (Decreto Flussi), la domanda deve essere presentata dal datore di lavoro e non dal lavoratore."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "1° gennaio 2027: Data di decorrenza dell'applicazione dell'aumento dei salari minimi.",
+        "18 febbraio 2027: Avvio del giorno di invio delle domande (click day) per l'ingresso di lavoratori nel settore dell'assistenza familiare tramite il (Decreto Flussi)."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Verhoging van de minimumlonen voor huishoudelijk personeel in Italië vanaf januari 2027",
+     "summary": "De lonen van schoonmakers, ouderenverzorgers en oppassen in Italië gaan vanaf 1 januari 2027 omhoog. Deze stijging is het gevolg van de collectieve arbeidsovereenkomst en de aanpassing aan het inflatiepercentage.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Vanaf 1 januari 2027 stijgt het minimumloon voor schoonmakers, ouderenverzorgers en oppassen (colf, badanti, baby sitter) in Italië.",
+        "Deze stijging vloeit voort uit een combinatie van twee verhogingen: de eerste is vastgelegd in de nationale collectieve arbeidsovereenkomst (contratto nazionale del lavoro domestico), en de tweede betreft de jaarlijkse aanpassing aan het inflatiepercentage, dat door het bureau voor statistiek (Istat) is vastgesteld op 5,2%.",
+        "Volgens mediaconferenties zijn de definitieve cijfers officieel nog niet bevestigd, omdat de officiële loontabellen pas worden gepubliceerd na een overleg op het ministerie van Arbeid (Ministero del Lavoro). Mocht de publicatie van de tabellen vertraging oplopen, dan hebben werknemers het recht om het verschil in de daaropvolgende maanden met terugwerkende kracht te ontvangen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie betreft dit?",
+       "paragraphs": [],
+       "bullets": [
+        "Alle gezinnen en huishoudelijke hulpen die de nationale collectieve arbeidsovereenkomst voor huishoudelijk werk in Italië toepassen.",
+        "Werknemers die het minimumloon (minimo) verdienen."
+       ]
+      },
+      {
+       "heading": "Wat moet u doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Controleer het arbeidscontract en bekijk de posten op de loonstrook (busta paga) van de maand januari.",
+        "Als het gezin al een extra bedrag boven het minimum betaalt, de zogeheten (superminimo), mag de werkgever deze verhoging daarin verrekenen, tenzij dit in het contract uitdrukkelijk is verboden.",
+        "Voor werkgevers die personeel uit het buitenland willen halen via het instroombesluit (Decreto Flussi), geldt dat de aanvraag moet worden ingediend door de werkgever en niet door de werknemer."
+       ]
+      },
+      {
+       "heading": "Belangrijke datums",
+       "paragraphs": [],
+       "bullets": [
+        "1 januari 2027: Ingangsdatum van de verhoging van de minimumlonen.",
+        "18 februari 2027: Start van de aanvraagdag (click day) voor het werven van krachten in de gezinszorg via het (Decreto Flussi)."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Erhöhung der Mindestlöhne für Hausangestellte in Italien ab Januar 2027",
+     "summary": "Die Löhne von Reinigungskräften, Altenpflegern und Babysittern in Italien werden ab dem 1. Januar 2027 steigen. Diese Erhöhung ist auf den Tarifvertrag und die Anpassung an die Inflationsrate zurückzuführen.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Ab dem 1. Januar 2027 steigt der Mindestlohn für Reinigungskräfte, Altenpfleger und Babysitter (colf, badanti, baby sitter) in Italien.",
+        "Diese Erhöhung ergibt sich aus der Kombination von zwei Steigerungen: Die erste ist im nationalen Manteltarifvertrag (contratto nazionale del lavoro domestico) festgelegt, und die zweite ist die jährliche Anpassung an die vom Statistikamt (Istat) auf 5,2 % festgelegte Inflationsrate.",
+        "Medienberichten zufolge sind die endgültigen Zahlen noch nicht offiziell bestätigt, da die offiziellen Lohntabellen nach einem Treffen im Arbeitsministerium (Ministero del Lavoro) veröffentlicht werden. Sollte sich die Veröffentlichung der Tabellen verzögern, haben die Arbeitnehmer das Recht, die Differenz in den Folgemonaten nachzufordern."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Alle Familien und Hausangestellten, die den nationalen Tarifvertrag für Hausarbeit in Italien anwenden.",
+        "Arbeitnehmer, die den Mindestlohn (minimo) erhalten."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Überprüfen Sie den Arbeitsvertrag und kontrollieren Sie die Posten auf dem Lohnzettel (busta paga) für den Monat Januar.",
+        "Wenn die Familie bereits einen zusätzlichen Betrag über dem Mindestlohn zahlt, den sogenannten (superminimo), kann sie diese Erhöhung darin anrechnen, es sei denn, im Vertrag ist dies ausdrücklich untersagt.",
+        "Arbeitgeber, die Arbeitskräfte aus dem Ausland über das Kontingentdekret (Decreto Flussi) anwerben möchten, müssen den Antrag selbst stellen; dies kann nicht durch den Arbeitnehmer erfolgen."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "1. Januar 2027: Beginn der Anwendung der Erhöhung der Mindestlöhne.",
+        "18. Februar 2027: Start des Antragstags (click day) für die Anwerbung von Arbeitskräften im Bereich der Familienhilfe über das (Decreto Flussi)."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Increase in Minimum Wages for Domestic Workers in Italy Starting January 2027",
+     "summary": "Wages for cleaning, elderly care, and childcare workers in Italy will see a new increase starting January 1, 2027. This increase is due to the collective labor agreement and adjustment for inflation.",
+     "sections": [
+      {
+       "heading": "What Happened?",
+       "paragraphs": [
+        "Starting January 1, 2027, the minimum wage for cleaning, elderly care, and childcare workers (colf, badanti, baby sitter) in Italy will increase.",
+        "This rise results from combining two increases: the first set by the national collective labor agreement (contratto nazionale del lavoro domestico), and the second being the annual inflation adjustment set by the statistics office (Istat) at 5.2%.",
+        "According to media reports, the final figures have not yet been officially confirmed, as the official pay tables will be issued following a meeting at the Ministry of Labor (Ministero del Lavoro). In case of delay in publishing the tables, workers have the right to claim the retroactive difference in subsequent months."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who Is Affected?",
+       "paragraphs": [],
+       "bullets": [
+        "All families and domestic workers who apply the national collective labor agreement for domestic work in Italy.",
+        "Workers who are paid the minimum wage (minimo)."
+       ]
+      },
+      {
+       "heading": "What Should You Do?",
+       "paragraphs": [],
+       "bullets": [
+        "Review the employment contract and check the items on the January pay slip (busta paga).",
+        "If the family already pays an additional amount above the minimum called (superminimo), they can absorb this increase into it, unless the contract explicitly forbids this.",
+        "For employers wishing to bring workers from abroad through the quota decree (Decreto Flussi), the application must be submitted by the employer, not the worker."
+       ]
+      },
+      {
+       "heading": "Important Dates",
+       "paragraphs": [],
+       "bullets": [
+        "January 1, 2027: Effective date for the minimum wage increase.",
+        "February 18, 2027: Launch of application day (click day) for recruiting family assistance workers through the (Decreto Flussi)."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "work",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/colf-badanti-aumenti-2027.jpg",
+   "priority": 3,
+   "date": "2026-12-30T17:06:57.237Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "497c098ad8dc",
+   "title": "ألمانيا: المحكمة الدستورية تقر بحماية طالبي اللجوء فـ الإجراءات السريعة بالمطارات",
+   "summary": "قضات المحكمة الدستورية الاتحادية فـ ألمانيا بأن مساطر طلب اللجوء السريعة فـ المطارات خاصها تحترم الحق فـ الحماية القانونية الفعالة. هاد القرار جا بعد النظر فـ قضايا ترفضات فيها طلبات لجوء فـ مطار فرانكفورت.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "المحكمة الدستورية الاتحادية فـ ألمانيا (Bundesverfassungsgericht) أصدرات حكم كياكد بلي مساطر اللجوء السريعة فـ المطارات انتهكات الحق الأساسي فـ الحماية القانونية الفعالة.",
+      "القضية كترجع لطالبات لجوء ترفضات الطلبات ديالهم فـ مطار فرانكفورت فـ إطار ما يسمى بمساطر الحدود السريعة (GEAS-Grenzverfahren)، وتم السماح ليهوم بالدخول لألمانيا بعد تدخل المحكمة الدستورية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو قررات المحكمة؟",
+     "paragraphs": [],
+     "bullets": [
+      "طالب اللجوء عنده الحق فـ البقاء فـ ألمانيا بشكل مؤقت حتى يبت القضاء فـ الطعن المقدم ضد رفض الطلب.",
+      "ما يمكنش حرمان المعني من هاد الحق فـ البقاء إلا إلا كانت المحكمة الإدارية معندها حتى 'شكوك جادية' (ernstliche Zweifel) فـ صحة قرار الرفض.",
+      "المحاكم الإدارية ملزمة تشرح فـ التعليل ديالها علاش معندهاش شكوك جادية، وتأكد بلي دارت تقييم مستقل للشروط."
+     ]
+    },
+    {
+     "heading": "شكون معني بهاد المساطر؟",
+     "paragraphs": [],
+     "bullets": [
+      "الأشخاص اللي كيقدموا طلبات اللجوء فـ المطارات فـ ألمانيا وكيتخضعوا لمساطر سريعة بموجب القانون الأوروبي.",
+      "المهاجرين اللي كيتواجدوا فـ مناطق الترانزيت بالمطارات قبل البت فـ طلباتهم."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Allemagne : La Cour constitutionnelle confirme la protection des demandeurs d'asile dans les procédures accélérées dans les aéroports",
+     "summary": "La Cour constitutionnelle fédérale en Allemagne a jugé que les procédures accélérées de demande d'asile dans les aéroports doivent respecter le droit à une protection juridictionnelle effective. Cette décision fait suite à l'examen de dossiers de demandes d'asile rejetées à l'aéroport de Francfort.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "La Cour constitutionnelle fédérale en Allemagne (Bundesverfassungsgericht) a rendu un arrêt affirmant que les procédures accélérées d'asile dans les aéroports ont violé le droit fondamental à une protection juridictionnelle effective.",
+        "L'affaire concerne des demanderesses d'asile dont les demandes ont été rejetées à l'aéroport de Francfort dans le cadre de ce que l'on appelle les procédures frontalières accélérées (GEAS-Grenzverfahren), et qui ont été autorisées à entrer en Allemagne après l'intervention de la Cour constitutionnelle."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qu'a décidé la Cour ?",
+       "paragraphs": [],
+       "bullets": [
+        "Le demandeur d'asile a le droit de rester en Allemagne à titre provisoire jusqu'à ce que la justice statue sur le recours introduit contre le rejet de la demande.",
+        "L'intéressé ne peut être privé de ce droit de séjour que si le tribunal administratif ne nourrit aucun « doute sérieux » (ernstliche Zweifel) quant à la validité de la décision de rejet.",
+        "Les tribunaux administratifs sont tenus d'expliquer dans leur motivation pourquoi ils n'ont pas de doutes sérieux et de confirmer qu'ils ont procédé à une évaluation indépendante des conditions."
+       ]
+      },
+      {
+       "heading": "Qui est concerné par ces procédures ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes qui introduisent des demandes d'asile dans les aéroports en Allemagne et qui sont soumises à des procédures accélérées en vertu du droit européen.",
+        "Les migrants qui se trouvent dans les zones de transit des aéroports avant qu'il ne soit statué sur leurs demandes."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Alemania: El Tribunal Constitucional reconoce la protección de los solicitantes de asilo en los procedimientos acelerados en aeropuertos",
+     "summary": "El Tribunal Constitucional Federal de Alemania ha dictaminado que los procedimientos acelerados de solicitud de asilo en los aeropuertos deben respetar el derecho a la tutela judicial efectiva. Esta decisión llega tras examinar casos en los que se rechazaron solicitudes de asilo en el aeropuerto de Fráncfort.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Tribunal Constitucional Federal de Alemania (Bundesverfassungsgericht) ha emitido una sentencia en la que afirma que los procedimientos acelerados de asilo en los aeropuertos violaron el derecho fundamental a la tutela judicial efectiva.",
+        "El caso se remonta a solicitantes de asilo cuyas solicitudes fueron rechazadas en el aeropuerto de Fráncfort en el marco de los llamados procedimientos fronterizos acelerados (GEAS-Grenzverfahren), y a quienes se permitió la entrada en Alemania tras la intervención del Tribunal Constitucional."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué ha decidido el Tribunal?",
+       "paragraphs": [],
+       "bullets": [
+        "El solicitante de asilo tiene derecho a permanecer en Alemania de forma provisional hasta que los tribunales se pronuncien sobre el recurso presentado contra la denegación de la solicitud.",
+        "A la persona afectada no se le puede privar de este derecho de estancia a menos que el tribunal administrativo no tenga ninguna «duda seria» (ernstliche Zweifel) sobre la validez de la decisión de rechazo.",
+        "Los tribunales administrativos están obligados a explicar en su motivación por qué no albergan dudas serias y a confirmar que han realizado una evaluación independiente de las condiciones."
+       ]
+      },
+      {
+       "heading": "¿Quiénes están afectados por estos procedimientos?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas que presentan solicitudes de asilo en los aeropuertos de Alemania y se someten a procedimientos acelerados en virtud de la legislación europea.",
+        "Los migrantes que se encuentran en las zonas de tránsito de los aeropuertos antes de que se decida sobre sus solicitudes."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Germania: La Corte costituzionale riconosce la tutela dei richiedenti asilo nelle procedure accelerate negli aeroporti",
+     "summary": "La Corte costituzionale federale in Germania ha stabilito che le procedure accelerate di richiesta d'asilo negli aeroporti devono rispettare il diritto a una tutela giurisdizionale effettiva. Questa decisione arriva dopo l'esame di casi in cui le richieste d'asilo sono state respinte all'aeroporto di Francoforte.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "La Corte costituzionale federale in Germania (Bundesverfassungsgericht) ha emesso una sentenza che ribadisce come le procedure accelerate d'asilo negli aeroporti abbiano violato il diritto fondamentale a una tutela giurisdizionale effettiva.",
+        "Il caso riguarda richiedenti asilo le cui domande sono state respinte all'aeroporto di Francoforte nell'ambito delle cosiddette procedure di frontiera accelerate (GEAS-Grenzverfahren), e alle quali è stato permesso di entrare in Germania dopo l'intervento della Corte costituzionale."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa ha deciso la Corte?",
+       "paragraphs": [],
+       "bullets": [
+        "Il richiedente asilo ha il diritto di rimanere in Germania temporaneamente fino a quando i giudici non si saranno pronunciati sul ricorso presentato contro il rigetto della domanda.",
+        "L'interessato non può essere privato di questo diritto di soggiorno a meno che il tribunale amministrativo non nutra alcun «serio dubbio» (ernstliche Zweifel) sulla correttezza della decisione di rigetto.",
+        "I tribunali amministrativi sono tenuti a spiegare nella motivazione perché non hanno seri dubbi e a confermare di aver effettuato una valutazione indipendente delle condizioni."
+       ]
+      },
+      {
+       "heading": "Chi è interessato da queste procedure?",
+       "paragraphs": [],
+       "bullets": [
+        "Le persone che presentano domande d'asilo negli aeroporti in Germania e sono sottoposte a procedure accelerate ai sensi della normativa europea.",
+        "I migranti che si trovano nelle zone di transito degli aeroporti prima che venga presa una decisione sulle loro domande."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Duitsland: Constitutioneel Hof erkent bescherming van asielzoekers bij snelle procedures op luchthavens",
+     "summary": "Het federale Constitutionele Hof in Duitsland heeft geoordeeld dat de versnelde asielprocedures op luchthavens het recht op effectieve rechtsbescherming moeten respecteren. Dit besluit volgt op de behandeling van zaken waarin asielaanvragen werden afgewezen op de luchthaven van Frankfurt.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Het federale Constitutionele Hof in Duitsland (Bundesverfassungsgericht) heeft een uitspraak gedaan waarin wordt bevestigd dat de versnelde asielprocedures op luchthavens het grondrecht op effectieve rechtsbescherming hebben geschonden.",
+        "De zaak heeft betrekking op asielzoekers wier aanvragen werden afgewezen op de luchthaven van Frankfurt in het kader van de zogeheten versnelde grensprocedures (GEAS-Grenzverfahren), en die na tussenkomst van het Constitutionele Hof Duitsland mochten binnengaan."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat heeft de rechtbank besloten?",
+       "paragraphs": [],
+       "bullets": [
+        "De asielzoeker heeft het recht om tijdelijk in Duitsland te verblijven totdat de rechter een uitspraak doet over het beroep dat is ingesteld tegen de afwijzing van de aanvraag.",
+        "De betrokkene kan dit verblijfsrecht alleen worden ontzegd als de administratieve rechtbank helemaal geen 'ernstige twijfels' (ernstliche Zweifel) heeft over de juistheid van de afwijzingsbeslissing.",
+        "De administratieve rechtbanken zijn verplicht in hun motivering uit te leggen waarom zij geen ernstige twijfels hebben en te bevestigen dat zij een onafhankelijke beoordeling van de voorwaarden hebben uitgevoerd."
+       ]
+      },
+      {
+       "heading": "Wie wordt door deze procedures geraakt?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen die asielaanvragen indienen op luchthavens in Duitsland en worden onderworpen aan versnelde procedures op grond van de Europese wetgeving.",
+        "Migranten die zich bevinden in de transitgebieden van luchthavens voordat er over hun aanvragen wordt beslist."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Deutschland: Das Bundesverfassungsgericht stärkt den Schutz von Asylbewerbern in beschleunigten Flughafenverfahren",
+     "summary": "Das Bundesverfassungsgericht in Deutschland hat entschieden, dass beschleunigte Asylverfahren an Flughäfen das Recht auf effektiven Rechtsschutz wahren müssen. Diese Entscheidung erging nach der Prüfung von Fällen, in denen Asylanträge am Frankfurter Flughafen abgelehnt worden waren.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Das Bundesverfassungsgericht in Deutschland (Bundesverfassungsgericht) hat ein Urteil erlassen, in dem bekräftigt wird, dass die beschleunigten Asylverfahren an Flughäfen das Grundrecht auf effektiven Rechtsschutz verletzt haben.",
+        "Der Fall betrifft Asylbewerberinnen, deren Anträge am Frankfurter Flughafen im Rahmen der sogenannten beschleunigten Grenzverfahren (GEAS-Grenzverfahren) abgelehnt wurden und die nach Intervention des Bundesverfassungsgerichts einreisen durften."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was hat das Gericht entschieden?",
+       "paragraphs": [],
+       "bullets": [
+        "Der Asylbewerber hat das Recht, sich vorübergehend in Deutschland aufzuhalten, bis das Gericht über den gegen die Ablehnung eingelegten Rechtsbehelf entschieden hat.",
+        "Dem Betroffenen kann dieses Aufenthaltsrecht nur dann entzogen werden, wenn das Verwaltungsgericht keine „ernstlichen Zweifel“ (ernstliche Zweifel) an der Richtigkeit der Ablehnungsentscheidung hat.",
+        "Die Verwaltungsgerichte sind verpflichtet, in ihrer Begründung darzulegen, warum sie keine ernstlichen Zweifel haben, und zu bestätigen, dass sie eine eigenständige Prüfung der Voraussetzungen vorgenommen haben."
+       ]
+      },
+      {
+       "heading": "Wer ist von diesen Verfahren betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen, die an Flughäfen in Deutschland Asylanträge stellen und im Rahmen des europäischen Rechts beschleunigten Verfahren unterworfen werden.",
+        "Migranten, die sich in den Transitzonen von Flughäfen aufhalten, bevor über ihre Anträge entschieden wird."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Germany: Constitutional Court upholds protection for asylum seekers in fast-track airport procedures",
+     "summary": "The Federal Constitutional Court in Germany has ruled that fast-track asylum procedures at airports must respect the right to effective legal protection. This decision follows the review of cases where asylum applications were rejected at Frankfurt Airport.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Federal Constitutional Court in Germany (Bundesverfassungsgericht) issued a ruling affirming that fast-track asylum procedures at airports violated the fundamental right to effective legal protection.",
+        "The case dates back to female asylum seekers whose applications were rejected at Frankfurt Airport under the so-called accelerated border procedures (GEAS-Grenzverfahren), and who were permitted to enter Germany after the intervention of the Constitutional Court."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What did the Court decide?",
+       "paragraphs": [],
+       "bullets": [
+        "The asylum seeker has the right to remain in Germany temporarily until the judiciary rules on the appeal submitted against the rejection of the application.",
+        "The concerned person cannot be deprived of this right to stay unless the administrative court has absolutely no 'serious doubts' (ernstliche Zweifel) regarding the validity of the rejection decision.",
+        "Administrative courts are obliged to explain in their reasoning why they do not have serious doubts, and to confirm that they have conducted an independent assessment of the conditions."
+       ]
+      },
+      {
+       "heading": "Who is affected by these procedures?",
+       "paragraphs": [],
+       "bullets": [
+        "Persons who submit asylum applications at airports in Germany and are subjected to fast-track procedures under European law.",
+        "Migrants who are located in the transit zones of airports before a decision is made on their applications."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "borders",
+   "countries": [
+    "DE",
+    "EU"
+   ],
+   "status": "official",
+   "image": "https://images.tagesschau.de/image/45d96ab7-f0c1-4810-bead-8f3690d909d7/AAABn5S_RL8/AAABnSSvrFg/16x9-big/bundesverfassungsgericht-344.jpg?width=1280",
+   "priority": 2,
+   "date": "2026-12-30T17:09:43.590Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "bb4406e7267a",
    "title": "كندا: كيفاش تقدر تاخد الجنسية عن طريق الجدود والنسب العائلي؟",
