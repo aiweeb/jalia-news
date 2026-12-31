@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T06:30:08.723Z",
- "count": 67,
+ "updatedAt": "2026-12-31T17:17:22.782Z",
+ "count": 71,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,396 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "d102334bec00",
+   "title": "شنو غيتبدل في فرنسا بداية من 1 يناير بخصوص الميزانية والمساعدات؟",
+   "summary": "تقارير إعلامية كتكشف عن مجموعة ديال التغييرات المالية والاجتماعية اللي غادي تدخل حيز التنفيذ في 1 يناير، وتشمل مساعدات السكن وأسعار الغاز وبعض العلاجات الطبية.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، وباقي ماتأكدش رسميا، كاينين بزاف ديال المستجدات اللي غادي تطبق مع بداية العام الجديد في فرنسا.",
+      "هاد التغييرات كتهم تجميد مساعدات السكن (APL)، زيادات في سعر الغاز وبطاقة النقل (Passe Navigo)، بالإضافة إلى قواعد جديدة فيما يخص الجمع بين العمل والتقاعد.",
+      "من جهة أخرى، تم تشديد تعريف متأخرات الإكري، وفتح خلية لتسوية الضرائب من طرف وزارة الاقتصاد (Bercy)، مع تقليص نسبة التعويض على بعض العلاجات الطبية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "المستفيدون من مساعدات السكن (APL).",
+      "المستهلكون للغاز ومستعملو وسائل النقل.",
+      "المتقاعدون اللي كيبغيو يجمعو بين العمل والتقاعد.",
+      "الأشخاص المعنيون بالضرائب والعلاجات الطبية."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "1 يناير: تاريخ دخول هذه التغييرات حيز التنفيذ حسب التقارير الإعلامية."
+     ]
+    }
+   ],
+   "translations": {},
+   "category": "tax",
+   "countries": [
+    "FR"
+   ],
+   "status": "media_only",
+   "image": null,
+   "priority": 3,
+   "date": "2026-12-31T17:16:34.064Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "81994eb2807b",
+   "title": "إيطاليا: خدامين وبأوراقهم، ولكن ماكياقاوش شكون يكري ليهوم دار",
+   "summary": "بزاف ديال المهاجرين الخدامين بإيطاليا كيعانيو باش يلقاو سكن للإيجار واخا عندهم صالير ومقاولات، الشي لي كيدفع الجمعيات تتدخل باش تعاونهم.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "مهاجرين خدامين وعندهوم أوراق ومداخيل قارة، بحال شي شاب من كوت ديفوار خدام فمطار أوبريو، كيجيو راسهوم مسدودين فكل مرة كيبغيو يكريو شقة ببيرغامو، الشي لي كيخلي بزاف منهم يبقاو عايشين مراكز الإيواء بحال Patronato San Vincenzo."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [
+      "المهاجرين الخدامين اللي كيبحثو على سكن للإيجار وكيتعرضو للعراقيل، خصوصا اللي عندهم وثيقة تجديد بطاقة الإقامة (ricevuta) حيت شي أرباب عمل ومكريين مكيثيقوش فيها واخا القانون كيكفل الحق في العمل بيها."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [
+      "إلا تعرضتي للرفض بسبب الجنسية ديالك، كيتعتبر هادشي تمييز ويمكن ليك تبلغ عليه مكتب مكافحة التمييز (UNAR) عبر الرقم الأخضر 800901010 أو عبر موقعه الإلكتروني.",
+      "كينين صناديق ضمان ديال الجمعيات بحال Caritas و Acli و Patronato كتعاون باش تطمئن المكريين."
+     ],
+     "bullets": []
+    }
+   ],
+   "translations": {},
+   "category": "social",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2026/12/bergamo-patronato-migranti-casa-lavoro.jpg",
+   "priority": 2,
+   "date": "2026-12-31T17:16:51.438Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "5557ca18ffbd",
+   "title": "فرنسا: تعليق موقع الضرائب مؤقتاً بسبب الهجمات السيبرانية",
+   "summary": "قررت الإدارة الضريبية في فرنسا تعليق الخدمات الإلكترونية لموقع الضرائب (impots.gouv) بشكل احترازي بسبب ارتفاع الهجمات السيبرانية. الإجراء مستمر حتى تاريخ 4 يناير.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "تم توقيف الخدمات عبر الإنترنت التابعة لموقع الضرائب (impots.gouv) بشكل مؤقت واحترازي. هاد القرار جا على إثر موجة من الهجمات السيبرانية اللي كتعرفها المواقع العمومية والخصوصية فالبلاد مؤخراً."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "جميع المستعملين اللي كيستعملوا الخدمات الإلكترونية للإدارة العامة للتمويل العمومي (DGFiP) ففرنسا.",
+      "الأشخاص اللي بغاو يدخلوا للفضاء الشخصي أو المهني، أو تحميل الاستمارات والاطلاع على الوثائق."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "تصبر حتى يرجع الموقع للخدمة وتفادى محاولة الدخول دابا.",
+      "الإدارة أعلنت أنه غادي تكون هناك \"إجراءات تسامح\" (mesures de tolérance) بخصوص بعض عمليات الأداء اللي تزامنات مع فترة إغلاق الموقع."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "التعليق مستمر حتى صباح يوم 4 يناير."
+     ]
+    }
+   ],
+   "translations": {},
+   "category": "tax",
+   "countries": [
+    "FR"
+   ],
+   "status": "official",
+   "image": "https://f2.hespress.com/wp-content/overlay/2023/06/cyberattaque.jpg?v2",
+   "priority": 2,
+   "date": "2026-12-31T17:17:05.375Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "7ff5821401c1",
+   "title": "كندا: أول قرعة لهجرة الأقاليم الشمالية الغربية لعام 2027",
+   "summary": "إدارة الأقاليم الشمالية الغربية بكندا كتعلن على موعد أول عملية انتقاء (draw) برسم سنة 2027 عبر برنامج الترشيح المحلي (NTNP). القرعة غادي تكون مخصصة لمسار تشغيل المشغلين (Employer-Driven Stream).",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "أعلنت وزارة التعليم والثقافة والتشغيل بالأقاليم الشمالية الغربية (ECE) أن أول عملية قرعة لانتقاء المترشحين هاد العام غادي تكون نهار 20 يناير 2027. القرعة كتدخل في إطار برنامج الترشيح (NTNP) عبر مسار التشغيل (Employer-Driven Stream)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [
+      "الناس اللي مسجلين أو باغيين يسجلوا في قاعدة بيانات التعبير عن الأهبة (EOI) الخاصة بهذا المسار، والذي كيضم ثلاثة ديال الطرق: مسار إكسبريس إنتري (NWT Express Entry)، العمال المهرة (Skilled Workers)، والمهن ذات المستوى المبتدئ أو شبه المهرة (Entry Level/Semi-Skilled Occupations)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [
+      "إذا كنت باغي تشارك فهاد القرعة، خاصك توجد وتصيفط ملف (EOI) قبل الموعد المحدد. وإذا كنت ديجا مسجل وبغيتي تبدل شي معلومة، كيتعين عليك تسحب الملف القديم عبر إيميل لمصلحة الهجرة وتصيفط ملف جديد."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "آخر أجل لتسجيل أو تحديث ملف (EOI) للمشاركة في القرعة هو 18 يناير 2027.",
+      "تاريخ إجراء القرعة الأولى هو 20 يناير 2027."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Canada : Premier tirage au sort pour l'immigration dans les Territoires du Nord-Ouest pour 2027",
+     "summary": "L'administration des Territoires du Nord-Ouest au Canada annonce la date du premier processus de sélection (draw) pour l'année 2027 via le Programme des candidats des Territoires du Nord-Ouest (NTNP). Le tirage au sort sera dédié au volet piloté par les employeurs (Employer-Driven Stream).",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le ministère de l'Éducation, de la Culture et de l'Emploi des Territoires du Nord-Ouest (ECE) a annoncé que le premier tirage au sort pour la sélection des candidats cette année aura lieu le 20 janvier 2027. Ce tirage s'inscrit dans le cadre du Programme des candidats (NTNP) via le volet piloté par les employeurs (Employer-Driven Stream)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [
+        "Les personnes inscrites ou souhaitant s'inscrire dans la base de données de la déclaration d'intérêt (EOI) pour ce volet, qui comprend trois voies : la voie Entrée express des TNO (NWT Express Entry), les travailleurs qualifiés (Skilled Workers), et les professions de niveau d'entrée ou semi-qualifiées (Entry Level/Semi-Skilled Occupations)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Que devez-vous faire ?",
+       "paragraphs": [
+        "Si vous souhaitez participer à ce tirage au sort, vous devez préparer et soumettre un dossier (EOI) avant la date limite. Si vous êtes déjà inscrit et souhaitez modifier des informations, vous devez retirer l'ancien dossier en envoyant un e-mail au service de l'immigration et soumettre un nouveau dossier."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "La date limite pour s'inscrire ou mettre à jour le dossier (EOI) afin de participer au tirage au sort est le 18 janvier 2027.",
+        "La date du premier tirage au sort est le 20 janvier 2027."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Primer sorteo de inmigración de los Territorios del Noroeste para 2027",
+     "summary": "La administración de los Territorios del Noroeste en Canadá anuncia la fecha del primer proceso de selección (draw) para el año 2027 a través del Programa de Nominación de los Territorios del Noroeste (NTNP). El sorteo estará dedicado a la vía impulsada por empleadores (Employer-Driven Stream).",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Ministerio de Educación, Cultura y Empleo de los Territorios del Noroeste (ECE) ha anunciado que el primer sorteo para la selección de candidatos este año se llevará a cabo el 20 de enero de 2027. El sorteo se enmarca en el Programa de Nominación (NTNP) a través de la vía impulsada por empleadores (Employer-Driven Stream)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿A quién le concierne?",
+       "paragraphs": [
+        "Las personas registradas o que deseen registrarse en la base de datos de expresión de interés (EOI) para esta vía, que incluye tres rutas: la vía de Entrada Exprés de los TNO (NWT Express Entry), trabajadores calificados (Skilled Workers) y ocupaciones de nivel de entrada o semicalificadas (Entry Level/Semi-Skilled Occupations)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [
+        "Si deseas participar en este sorteo, debes preparar y enviar un expediente (EOI) antes de la fecha límite. Si ya estás registrado y deseas cambiar alguna información, debes retirar el archivo anterior enviando un correo electrónico al servicio de inmigración y enviar un nuevo expediente."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "La fecha límite para registrarse o actualizar el expediente (EOI) para participar en el sorteo es el 18 de enero de 2027.",
+        "La fecha del primer sorteo es el 20 de enero de 2027."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: Primo sorteggio per l'immigrazione nei Territori del Nord-Ovest per il 2027",
+     "summary": "L'amministrazione dei Territori del Nord-Ovest in Canada annuncia la data del primo processo di selezione (draw) per l'anno 2027 tramite il Programma dei candidati dei Territori del Nord-Ovest (NTNP). Il sorteggio sarà dedicato al flusso guidato dai datori di lavoro (Employer-Driven Stream).",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il Ministero dell'Istruzione, della Cultura e dell'Impiego dei Territori del Nord-Ovest (ECE) ha annunciato che il primo sorteggio per la selezione dei candidati quest'anno si terrà il 20 gennaio 2027. Il sorteggio rientra nel Programma dei candidati (NTNP) tramite il flusso guidato dai datori di lavoro (Employer-Driven Stream)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [
+        "Le persone registrate o che desiderano registrarsi nel database della dichiarazione d'interesse (EOI) per questo flusso, che comprende tre vie: la via Express Entry dei TNO (NWT Express Entry), i lavoratori specializzati (Skilled Workers) e le professioni di livello iniziale o semi-specializzate (Entry Level/Semi-Skilled Occupations)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Cosa devi fare?",
+       "paragraphs": [
+        "Se desideri partecipare a questo sorteggio, devi preparare e inviare un fascicolo (EOI) prima della data stabilita. Se sei già registrato e desideri modificare alcune informazioni, devi ritirare il vecchio file inviando un'e-mail al servizio immigrazione e inviare un nuovo fascicolo."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "Il termine ultimo per registrarsi o aggiornare il fascicolo (EOI) per partecipare al sorteggio è il 18 gennaio 2027.",
+        "La data del primo sorteggio è il 20 gennaio 2027."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Eerste immigratieloting voor de Northwest Territories voor 2027",
+     "summary": "Het bestuur van de Northwest Territories in Canada kondigt de datum aan van het eerste selectieproces (draw) voor het jaar 2027 via het Northwest Territories Nominee Program (NTNP). De loting zal worden gewijd aan de stroom geleid door werkgevers (Employer-Driven Stream).",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Het Ministerie van Onderwijs, Cultuur en Werkgelegenheid van de Northwest Territories (ECE) heeft aangekondigd dat de eerste loting voor de selectie van kandidaten dit jaar plaatsvindt op 20 januari 2027. De loting maakt deel uit van het nominatieprogramma (NTNP) via de stroom geleid door werkgevers (Employer-Driven Stream)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie is er betrokken?",
+       "paragraphs": [
+        "Mensen die geregistreerd zijn of zich willen registreren in de database voor blijk van belangstelling (EOI) voor deze stroom, die drie routes omvat: de NWT Express Entry-route, geschoolde werknemers (Skilled Workers) en instapniveau- of halfgeschoolde beroepen (Entry Level/Semi-Skilled Occupations)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wat moet je doen?",
+       "paragraphs": [
+        "Als je aan deze loting wilt deelnemen, moet je vóór de vastgestelde datum een dossier (EOI) voorbereiden en indienen. Als je al geregistreerd bent en informatie wilt wijzigen, moet je het oude dossier intrekken via een e-mail naar de immigratiedienst en een nieuw dossier indienen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "De uiterste datum om het (EOI)-dossier te registreren of bij te werken om deel te nemen aan de loting is 18 januari 2027.",
+        "De datum van de eerste loting is 20 januari 2027."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Erste Einwanderungsverlosung für die Northwest Territories für 2027",
+     "summary": "Die Verwaltung der Northwest Territories in Kanada gibt den Termin für den ersten Auswahlprozess (draw) für das Jahr 2027 über das Nominiertenprogramm der Northwest Territories (NTNP) bekannt. Die Verlosung wird dem arbeitgebergesteuerten Strom (Employer-Driven Stream) gewidmet sein.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Das Ministerium für Bildung, Kultur und Beschäftigung der Northwest Territories (ECE) hat bekannt gegeben, dass die erste Auslosung zur Kandidatenauswahl in diesem Jahr am 20. Januar 2027 stattfindet. Die Verlosung erfolgt im Rahmen des Nominierungsprogramms (NTNP) über den arbeitgebergesteuerten Strom (Employer-Driven Stream)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [
+        "Personen, die in der Datenbank für Interessensbekundungen (EOI) für diesen Strom registriert sind oder sich registrieren möchten. Dieser umfasst drei Wege: den NWT Express Entry-Weg (NWT Express Entry), Fachkräfte (Skilled Workers) sowie Berufe auf Einstiegsniveau oder angelernte Berufe (Entry Level/Semi-Skilled Occupations)."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Was musst du tun?",
+       "paragraphs": [
+        "Wenn du an dieser Verlosung teilnehmen möchtest, musst du vor dem festgelegten Termin eine Akte (EOI) vorbereiten und einreichen. Wenn du bereits registriert bist und Informationen ändern möchtest, musst du die alte Akte per E-Mail an den Einwanderungsdienst zurückziehen und eine neue Akte einreichen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "Die Frist für die Registrierung oder Aktualisierung der (EOI)-Akte zur Teilnahme an der Verlosung ist der 18. Januar 2027.",
+        "Das Datum der ersten Verlosung ist der 20. Januar 2027."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: First Northwest Territories Immigration Draw for 2027",
+     "summary": "The administration of the Northwest Territories in Canada announces the date for the first selection process (draw) for the year 2027 through the Northwest Territories Nominee Program (NTNP). The draw will be dedicated to the Employer-Driven Stream.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "The Department of Education, Culture and Employment of the Northwest Territories (ECE) announced that the first candidate selection draw this year will take place on January 20, 2027. The draw is part of the Nominee Program (NTNP) through the Employer-Driven Stream."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [
+        "People registered or wishing to register in the Expression of Interest (EOI) database for this stream, which includes three pathways: the NWT Express Entry stream, Skilled Workers, and Entry Level/Semi-Skilled Occupations."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [
+        "If you want to participate in this draw, you must prepare and submit an (EOI) file before the specified deadline. If you are already registered and want to change any information, you must withdraw the old file by sending an email to the immigration department and submit a new file."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "The deadline to register or update the (EOI) file to participate in the draw is January 18, 2027.",
+        "The date of the first draw is January 20, 2027."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "official",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/NWT-FIRST-DRAW-DATE-2027-ANNOUNCED.jpg",
+   "priority": 2,
+   "date": "2026-12-31T17:17:22.397Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "1d48b713a8b3",
    "title": "خطة جديدة فـ مانيتوبا الكندية لمنح 3000 تصريح عمل للمرشحين للهجرة",
