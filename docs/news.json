@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T17:17:22.782Z",
- "count": 71,
+ "updatedAt": "2026-12-31T23:41:35.606Z",
+ "count": 72,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,229 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "3adb36bad21c",
+   "title": "كندا: تصاريح عمل جديدة لبعض العمال فـ مانيتوبا اللي سالات أوراقهم أو قربات تسالي",
+   "summary": "الحكومة الفيدرالية دارت إجراء مؤقت باش تعطي تصاريح عمل مفتوحة لغاية 3,000 عامل فـ مقاطعة مانيتوبا. القرار كيشمل حتى الناس اللي فقدات الوضعية القانونية ديالها فالمقاطعة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "وزارة الهجرة واللاجئين والجنسية الكندية (IRCC) دارت سياسة عامة مؤقتة جديدة باش توفر تصاريح عمل مفتوحة خاصة بمقاطعة مانيتوبا (Manitoba-specific open work permits) لبعض العمال الأجانب."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الناس اللي كان عندهم بروفيل نشط فبرنامج الترشيح الهجري ديال مانيتوبا (MPNP Expression of Interest) نهار 1 شتنبر 2026.",
+      "اللي عنده أو كان عنده تصريح عمل كيسالي ما بين 1 شتنبر 2026 و 31 دجنبر 2026.",
+      "اللي تخرج من مؤسسة تعليم العالي بمانيتوبا ابتداء من 1 يناير 2020، ولا جمع على الأقل 12 شهر ديال تجربة العمل فمانيتوبا ابتداء من 1 يوليوز 2025."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "القرار بدا التطبيق ديالو نهار 31 دجنبر 2026.",
+      "هاد السياسة غادي تبقا سارية لغاية 31 دجنبر 2028، ولا حتى يوصل العدد للحد الأقصى ديال 3,000 طلب."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Canada : de nouveaux permis de travail pour certains travailleurs au Manitoba dont les papiers ont expiré ou vont expirer",
+     "summary": "Le gouvernement fédéral a mis en place une mesure temporaire pour accorder des permis de travail ouverts à un maximum de 3 000 travailleurs dans la province du Manitoba. La décision concerne également les personnes ayant perdu leur statut légal dans la province.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Le ministère de l'Immigration, Réfugiés et Citoyenneté Canada (IRCC) a instauré une nouvelle politique publique temporaire pour délivrer des permis de travail ouverts spécifiques au Manitoba (Manitoba-specific open work permits) à certains travailleurs étrangers."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes qui avaient un profil actif dans le cadre du Programme candidats des provinces du Manitoba (MPNP Expression of Interest) le 1 septembre 2026.",
+        "Ceux qui ont ou avaient un permis de travail expirant entre le 1 septembre 2026 et le 31 décembre 2026.",
+        "Ceux qui ont obtenu un diplôme d'un établissement d'enseignement supérieur au Manitoba à compter du 1 janvier 2020, ou qui ont accumulé au moins 12 mois d'expérience professionnelle au Manitoba à compter du 1 juillet 2025."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "La décision est entrée en vigueur le 31 décembre 2026.",
+        "Cette politique restera en vigueur jusqu'au 31 décembre 2028, ou jusqu'à ce que le nombre atteigne la limite maximale de 3 000 demandes."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Nuevos permisos de trabajo para ciertos trabajadores en Manitoba cuyos papeles han caducado o están por caducar",
+     "summary": "El gobierno federal ha implementado una medida temporal para otorgar permisos de trabajo abiertos a un máximo de 3.000 trabajadores en la provincia de Manitoba. La decisión también incluye a las personas que han perdido su estatus legal en la provincia.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "El Ministerio de Inmigración, Refugiados y Ciudadanía de Canadá (IRCC) ha establecido una nueva política pública temporal para proporcionar permisos de trabajo abiertos específicos de Manitoba (Manitoba-specific open work permits) a ciertos trabajadores extranjeros."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quién está afectado?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas que tenían un perfil activo en el Programa de Inmigración de Nominados Provinciales de Manitoba (MPNP Expression of Interest) el 1 de septiembre de 2026.",
+        "Quienes tienen o tenían un permiso de trabajo que expira entre el 1 de septiembre de 2026 y el 31 de diciembre de 2026.",
+        "Quienes se graduaron de una institución de educación superior en Manitoba a partir del 1 de enero de 2020, o acumularon al menos 12 meses de experiencia laboral en Manitoba a partir del 1 de julio de 2025."
+       ]
+      },
+      {
+       "heading": "Fechas importantes",
+       "paragraphs": [],
+       "bullets": [
+        "La decisión comenzó a aplicarse el 31 de diciembre de 2026.",
+        "Esta política seguirá vigente hasta el 31 de diciembre de 2028, o hasta que el número alcance el límite máximo de 3.000 solicitudes."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: Nuovi permessi di lavoro per alcuni lavoratori in Manitoba i cui documenti sono scaduti o stanno per scadere",
+     "summary": "Il governo federale ha introdotto una misura temporanea per concedere permessi di lavoro aperti fino a un massimo di 3.000 lavoratori nella provincia del Manitoba. La decisione include anche le persone che hanno perso lo status legale nella provincia.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Il Ministero dell'Immigrazione, Rifugiati e Cittadinanza del Canada (IRCC) ha istituito una nuova politica pubblica temporanea per fornire permessi di lavoro aperti specifici per il Manitoba (Manitoba-specific open work permits) ad alcuni lavoratori stranieri."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è interessato?",
+       "paragraphs": [],
+       "bullets": [
+        "Le persone che avevano un profilo attivo nel Programma dei Candidati della Provincia del Manitoba (MPNP Expression of Interest) il 1 settembre 2026.",
+        "Coloro che hanno o avevano un permesso di lavoro in scadenza tra il 1 settembre 2026 e il 31 dicembre 2026.",
+        "Coloro che si sono laureati in un istituto di istruzione superiore in Manitoba a partire dal 1 gennaio 2020, o hanno accumulato almeno 12 mesi di esperienza lavorativa in Manitoba a partire dal 1 luglio 2025."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "La decisione è entrata in vigore il 31 dicembre 2026.",
+        "Questa politica rimarrà in vigore fino al 31 dicembre 2028, o fino al raggiungimento del limite massimo di 3.000 richieste."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Nieuwe werkvergunningen voor bepaalde werknemers in Manitoba van wie de papieren verlopen zijn of bijna verlopen",
+     "summary": "De federale regering heeft een tijdelijke maatregel genomen om open werkvergunningen te verlenen aan maximaal 3.000 werknemers in de provincie Manitoba. Het besluit omvat ook mensen die hun legale status in de provincie zijn verloren.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Het ministerie van Immigratie, Vluchtelingen en Burgers van Canada (IRCC) heeft een nieuw tijdelijk openbaar beleid ingevoerd om specifieke open werkvergunningen voor Manitoba (Manitoba-specific open work permits) te verstrekken aan bepaalde buitenlandse werknemers."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt hiervoor in aanmerking?",
+       "paragraphs": [],
+       "bullets": [
+        "Mensen die op 1 september 2026 een actief profiel hadden in het immigratieprogramma voor provinciale kandidaten van Manitoba (MPNP Expression of Interest).",
+        "Degenen die een werkvergunning hebben of hadden die verloopt tussen 1 september 2026 en 31 december 2026.",
+        "Degenen die zijn afgestudeerd aan een instelling voor hoger onderwijs in Manitoba vanaf 1 januari 2020, of ten minste 12 maanden werkervaring hebben opgedaan in Manitoba vanaf 1 juli 2025."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "Het besluit is ingegaan op 31 december 2026.",
+        "Dit beleid blijft van kracht tot 31 december 2028, of totdat het maximum aantal van 3.000 aanvragen is bereikt."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Neue Arbeitserlaubnisse für bestimmte Arbeitnehmer in Manitoba, deren Papiere abgelaufen sind oder bald ablaufen",
+     "summary": "Die Bundesregierung hat eine Übergangsmaßnahme ergriffen, um bis zu 3.000 Arbeitnehmern in der Provinz Manitoba offene Arbeitserlaubnisse zu erteilen. Die Entscheidung betrifft auch Personen, die ihren rechtlichen Status in der Provinz verloren haben.",
+     "sections": [
+      {
+       "heading": "Was ist passiert?",
+       "paragraphs": [
+        "Das Ministerium für Einwanderung, Flüchtlinge und Bürgerschaft Kanadas (IRCC) hat eine neue temporäre öffentliche Richtlinie ins Leben gerufen, um bestimmten ausländischen Arbeitskräften spezifische offene Arbeitserlaubnisse für Manitoba (Manitoba-specific open work permits) zur Verfügung zu stellen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Personen, die am 1. September 2026 ein aktives Profil im Rahmen des Provinz-Nominierungsprogramms von Manitoba (MPNP Expression of Interest) hatten.",
+        "Diejenigen, deren Arbeitserlaubnis zwischen dem 1. September 2026 und dem 31. Dezember 2026 abläuft oder ablief.",
+        "Diejenigen, die ab dem 1. Januar 2020 ihren Abschluss an einer Hochschule in Manitoba gemacht oder ab dem 1. Juli 2025 mindestens 12 Monate Berufserfahrung in Manitoba gesammelt haben."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "Die Entscheidung trat am 31. Dezember 2026 in Kraft.",
+        "Diese Richtlinie bleibt bis zum 31. Dezember 2028 in Kraft oder bis die Höchstgrenze von 3.000 Anträgen erreicht ist."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: New work permits for certain workers in Manitoba whose papers have expired or are about to expire",
+     "summary": "The federal government has put in place a temporary measure to grant open work permits to up to 3,000 workers in the province of Manitoba. The decision also includes people who have lost their legal status in the province.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "Immigration, Refugees and Citizenship Canada (IRCC) has introduced a new temporary public policy to provide Manitoba-specific open work permits to certain foreign workers."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is eligible?",
+       "paragraphs": [],
+       "bullets": [
+        "People who had an active profile in the Manitoba Provincial Nominee Program (MPNP Expression of Interest) on September 1, 2026.",
+        "Those who have or had a work permit expiring between September 1, 2026 and December 31, 2026.",
+        "Those who graduated from a higher education institution in Manitoba starting January 1, 2020, or accumulated at least 12 months of work experience in Manitoba starting July 1, 2025."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "The decision came into effect on December 31, 2026.",
+        "This policy will remain in effect until December 31, 2028, or until the maximum limit of 3,000 applications is reached."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "official",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/manitoba-work-permits-2026.jpg",
+   "priority": 3,
+   "date": "2026-12-31T23:41:35.219Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "d102334bec00",
    "title": "شنو غيتبدل في فرنسا بداية من 1 يناير بخصوص الميزانية والمساعدات؟",
