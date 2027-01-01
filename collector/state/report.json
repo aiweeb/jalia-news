@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31T23:39:21.687Z",
+ "date": "2027-01-01T06:59:04.966Z",
  "sources": {
   "boe": {
-   "total": 8,
+   "total": 4,
    "kept": 0
   },
   "service-public": {
-   "total": 23,
+   "total": 24,
    "kept": 0
   },
   "ind": {
@@ -77,7 +77,7 @@
   },
   "lemonde-societe": {
    "total": 20,
-   "kept": 0
+   "kept": 1
   },
   "eldiario-sociedad": {
    "total": 20,
@@ -93,11 +93,11 @@
   },
   "eldiario-desalambre": {
    "total": 29,
-   "kept": 1
+   "kept": 0
   },
   "lavanguardia": {
    "total": 100,
-   "kept": 0
+   "kept": 1
   },
   "europapress": {
    "total": 10,
@@ -105,10 +105,10 @@
   },
   "stranieriinitalia": {
    "total": 10,
-   "kept": 1
+   "kept": 0
   },
   "ansa": {
-   "total": 94,
+   "total": 97,
    "kept": 0
   },
   "rtbf": {
@@ -137,11 +137,11 @@
   },
   "cicnews": {
    "total": 10,
-   "kept": 2
+   "kept": 0
   },
   "dw-ar": {
-   "total": 47,
-   "kept": 1
+   "total": 45,
+   "kept": 0
   },
   "france24-ar": {
    "total": 24,
@@ -153,7 +153,7 @@
   },
   "hespress": {
    "total": 12,
-   "kept": 1
+   "kept": 0
   },
   "lakome2": {
    "total": 12,
@@ -172,9 +172,7 @@
    "kept": 0
   }
  },
- "candidates": 7,
- "published": [
-  "3adb36bad21c"
- ],
+ "candidates": 3,
+ "published": [],
  "errors": []
 }
