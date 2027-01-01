@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T06:59:37.256Z",
- "count": 72,
+ "updatedAt": "2027-01-01T17:31:24.509Z",
+ "count": 74,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,697 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "2dc74286f502",
+   "title": "كندا: إطلاق برنامج الهجرة الدائم للمناطق القروية (RCIP)",
+   "summary": "كندا علنات على إطلاق برنامج الهجرة للمجتمعات القروية (RCIP) كمسار دائم كيمكن من الحصول على الإقامة الدائمة (PR). هاد البرنامج موجه للعمال الأجانب اللي كيلقاو خدمة فـ 14 منطقة قروية مشاركة.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب تقارير إعلامية، طلقات كندا رسمياً برنامج الهجرة إلى المجتمعات القروية (Rural Community Immigration Program - RCIP) باش يولي برنامج دائم ويعوض البرنامج التجريبي القديم. هاد البرنامج كيتيح للعمال المؤهلين الحصول على الإقامة الدائمة (Permanent Residence).",
+      "الخطة كتستهدف قبول 5,500 شخص فالعام الأول، مع توقعات باش يوصل العدد لـ 6,000 فـ 2028 و6,500 فـ 2029. ومن أبرز التغييرات فهاد النسخة الدائمة، تمديد المهلة اللي عند المرشح باش يدفع طلب الإقامة الدائمة من 6 شهور لعام كامل مورا ما ياخد التوصية من المنطقة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني وشنو الشروط؟",
+     "paragraphs": [],
+     "bullets": [
+      "خاص يكون عندك عرض عمل بدوام كامل وغير موسمي من عند مشغل معتمد (designated employer) فواحدة من 14 منطقة مشاركة.",
+      "الحصول على توصية رسمية من المجتمع المحلي (recommandation) اللي باغي تستقر فيه.",
+      "توفر عام ديال تجربة الخدمة (1,560 ساعة) على الأقل فآخر 3 سنين، مع إعفاء المتخرجين الجدد من المؤسسات التعليمية المحلية المستوفين للشروط.",
+      "مستوى لغوي مطلوب كيتراوح ما بين 4 و6 حسب المقياس الكندي (CLB).",
+      "شهادة دراسية كندية أو ما يعادلها دولياً.",
+      "إثبات وجود أموال كافية للاستقرار (كتبدا من 10,507 دولار كندي للفرد، مع إعفاء اللي خدامين ديجا فكندا بتصريح عمل ساري).",
+      "النية فالاستقرار والعيش فهاديك المنطقة، ووضعية قانونية سارية للناس اللي كيدفعو من داخل كندا."
+     ]
+    },
+    {
+     "heading": "شنو الامتيازات الإضافية؟",
+     "paragraphs": [],
+     "bullets": [
+      "المرشحين اللي دفعو للإقامة الدائمة عبر البرنامج يقدرو يحصلو على تصريح عمل خاص (work permit) مدته عامين ومرتبط بالمشغل باش يخدمو تما ريثما يتعالج الطلب ديالهم.",
+      "الزوج أو الزوجة كيحق ليهم يقدمو على تصريح عمل مفتوح (open work permit) محدد فنفس المنطقة القروية.",
+      "البرنامج كيشمل 14 منطقة موزعة بين أونتاريو، مانيتوبا، ساسكاتشوان، ألبرتا، بريتيش كولومبيا، ونوفا سكوشا."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "1 يناير 2027: البداية الرسمية للبرنامج الدائم.",
+      "1 فبراير 2027: بداية استقبال طلبات التوصية فمدينة براندون (Brandon)، وهي أول منطقة حددات التاريخ رسمياً."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Canada : Lancement du Programme permanent d'immigration dans les communautés rurales (RCIP)",
+     "summary": "Le Canada a annoncé le lancement du Programme d'immigration dans les communautés rurales (RCIP) en tant que voie d'accès permanente permettant d'obtenir la résidence permanente (PR). Ce programme s'adresse aux travailleurs étrangers qui trouvent un emploi dans l'une des 14 communautés rurales participantes.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "Selon des rapports médiatiques, le Canada a officiellement lancé le Programme d'immigration dans les communautés rurales (Rural Community Immigration Program - RCIP) pour en faire un programme permanent remplaçant l'ancien projet pilote. Ce programme permet aux travailleurs admissibles d'obtenir la résidence permanente (Permanent Residence).",
+        "Le plan prévoit d'accueillir 5 500 personnes au cours de la première année, avec des prévisions atteignant 6 000 en 2028 et 6 500 en 2029. Parmi les principaux changements apportés à cette version permanente, le délai accordé au candidat pour déposer sa demande de résidence permanente est prolongé de 6 mois à une année complète après l'obtention de la recommandation de la communauté."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné et quelles sont les conditions ?",
+       "paragraphs": [],
+       "bullets": [
+        "Avoir une offre d'emploi à temps plein et non saisonnière auprès d'un employeur désigné (designated employer) dans l'une des 14 communautés participantes.",
+        "Obtenir une recommandation officielle de la communauté locale où vous souhaitez vous établir.",
+        "Justifier d'au moins une année d'expérience professionnelle (1 560 heures) au cours des 3 dernières années, avec une dispense pour les nouveaux diplômés d'établissements d'enseignement locaux admissibles.",
+        "Avoir un niveau linguistique requis situé entre 4 et 6 selon les Niveaux de compétence linguistique canadiens (CLB).",
+        "Détenir un diplôme d'études canadien ou son équivalent international.",
+        "Prouver la possession de fonds d'établissement suffisants (à partir de 10 507 dollars canadiens pour une personne seule, avec dispense pour ceux travaillant déjà au Canada sous un permis de travail valide).",
+        "Avoir l'intention de s'établir et de vivre dans cette communauté, et disposer d'un statut légal valide pour les personnes qui postulent depuis le Canada."
+       ]
+      },
+      {
+       "heading": "Quels sont les avantages supplémentaires ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les candidats ayant soumis leur demande de résidence permanente via le programme peuvent obtenir un permis de travail spécifique (work permit) lié à l'employeur, d'une durée de deux ans, afin d'y travailler en attendant le traitement de leur dossier.",
+        "Le conjoint ou la conjointe a le droit de demander un permis de travail ouvert (open work permit) restreint à la même région rurale.",
+        "Le programme couvre 14 communautés réparties entre l'Ontario, le Manitoba, la Saskatchewan, l'Alberta, la Colombie-Britannique et la Nouvelle-Écosse."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "1er janvier 2027 : Lancement officiel du programme permanent.",
+        "1er février 2027 : Début de la réception des demandes de recommandation dans la ville de Brandon, première communauté à avoir fixé officiellement cette date."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Canadá: Lanzamiento del Programa Permanente de Inmigración en Comunidades Rurales (RCIP)",
+     "summary": "Canadá ha anunciado el lanzamiento del Programa de Inmigración en Comunidades Rurales (RCIP) como una vía permanente para obtener la residencia permanente (PR). Este programa está dirigido a trabajadores extranjeros que consigan un empleo en 14 comunidades rurales participantes.",
+     "sections": [
+      {
+       "heading": "¿Qué ha ocurrido?",
+       "paragraphs": [
+        "Según informaciones de medios, Canadá ha lanzado oficialmente el Programa de Inmigración en Comunidades Rurales (Rural Community Immigration Program - RCIP) con carácter permanente, sustituyendo al anterior programa piloto. Esta iniciativa permite a los trabajadores que cumplan los requisitos obtener la residencia permanente (Permanent Residence).",
+        "El plan tiene como meta admitir a 5.500 personas en su primer año, con previsiones de alcanzar 6.000 en 2028 y 6.500 en 2029. Entre las novedades más destacadas de esta versión permanente está la ampliación del plazo para que el candidato presente su solicitud de residencia permanente, pasando de 6 meses a un año completo tras recibir la recomendación de la comunidad."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes pueden participar y cuáles son los requisitos?",
+       "paragraphs": [],
+       "bullets": [
+        "Tener una oferta de trabajo a tiempo completo y no estacional de un empleador designado (designated employer) en una de las 14 comunidades participantes.",
+        "Obtener una recomendación oficial (recommandation) de la comunidad local en la que se desee establecer.",
+        "Contar con al menos un año de experiencia laboral (1.560 horas) en los últimos 3 años, con exención para graduados recientes de instituciones educativas locales que cumplan los requisitos.",
+        "Acreditar un nivel de idioma de entre 4 y 6 según los Niveles de Competencia Lingüística de Canadá (CLB).",
+        "Poseer un título educativo canadiense o su equivalencia internacional.",
+        "Demostrar fondos económicos suficientes para el establecimiento (a partir de 10.507 dólares canadienses para una persona sola, exentos quienes ya trabajen en Canadá con un permiso de trabajo válido).",
+        "Demostrar la intención de residir y vivir en dicha comunidad, y contar con un estatus legal válido si se postula desde dentro de Canadá."
+       ]
+      },
+      {
+       "heading": "¿Cuáles son las ventajas adicionales?",
+       "paragraphs": [],
+       "bullets": [
+        "Los candidatos que hayan solicitado la residencia permanente a través del programa pueden obtener un permiso de trabajo específico (work permit) vinculado al empleador con una validez de dos años para trabajar allí mientras se tramita su solicitud.",
+        "El cónyuge tiene derecho a solicitar un permiso de trabajo abierto (open work permit) limitado a la misma zona rural.",
+        "El programa abarca 14 comunidades repartidas entre Ontario, Manitoba, Saskatchewan, Alberta, Columbia Británica y Nueva Escocia."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "1 de enero de 2027: Inicio oficial del programa permanente.",
+        "1 de febrero de 2027: Apertura de la recepción de solicitudes de recomendación en la ciudad de Brandon, primera localidad en fijar oficialmente esta fecha."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Canada: Avvio del programma di immigrazione permanente nelle comunità rurali (RCIP)",
+     "summary": "Il Canada ha annunciato il lancio del Programma di immigrazione nelle comunità rurali (RCIP) come percorso permanente per ottenere la residenza permanente (PR). Questo programma è rivolto ai lavoratori stranieri che trovano lavoro in una delle 14 comunità rurali partecipanti.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo quanto riportato dai media, il Canada ha lanciato ufficialmente il Programma di immigrazione nelle comunità rurali (Rural Community Immigration Program - RCIP) rendendolo permanente in sostituzione del precedente programma pilota. Questo programma permette ai lavoratori idonei di ottenere la residenza permanente (Permanent Residence).",
+        "Il piano prevede di accogliere 5.500 persone nel primo anno, con stime che saliranno a 6.000 nel 2028 e a 6.500 nel 2029. Tra i cambiamenti più rilevanti di questa versione permanente figura l'estensione del termine per presentare la domanda di residenza permanente da 6 mesi a un anno intero dal ricevimento della raccomandazione da parte della comunità."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi può fare domanda e quali sono i requisiti?",
+       "paragraphs": [],
+       "bullets": [
+        "Avere un'offerta di lavoro a tempo pieno e non stagionale da parte di un datore di lavoro autorizzato (designated employer) in una delle 14 comunità partecipanti.",
+        "Ottenere una raccomandazione ufficiale (recommandation) dalla comunità locale in cui ci si intende stabilire.",
+        "Avere almeno un anno di esperienza lavorativa (1.560 ore) negli ultimi 3 anni, con esenzione per i neolaureati di istituti educativi locali che soddisfano i criteri previsti.",
+        "Livello linguistico richiesto compreso tra 4 e 6 secondo i Canadian Language Benchmarks (CLB).",
+        "Titolo di studio canadese o equivalente internazionale certificato.",
+        "Dimostrare di avere fondi sufficienti per l'insediamento (a partire da 10.507 dollari canadesi per una singola persona, con esenzione per chi lavora già in Canada con un permesso di lavoro in corso di validità).",
+        "Intenzione di stabilirsi e vivere in quella comunità, oltre a possedere uno status legale valido per chi invia la domanda dall'interno del Canada."
+       ]
+      },
+      {
+       "heading": "Quali sono i vantaggi aggiuntivi?",
+       "paragraphs": [],
+       "bullets": [
+        "I candidati che hanno fatto domanda per la residenza permanente tramite il programma possono ottenere un permesso di lavoro specifico (work permit) legato al datore di lavoro, con validità di due anni, per lavorare lì in attesa che la richiesta venga elaborata.",
+        "Il coniuge ha diritto a richiedere un permesso di lavoro aperto (open work permit) circoscritto alla medesima area rurale.",
+        "Il programma comprende 14 comunità situate in Ontario, Manitoba, Saskatchewan, Alberta, Columbia Britannica e Nuova Scozia."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "1° gennaio 2027: Avvio ufficiale del programma permanente.",
+        "1° febbraio 2027: Apertura della ricezione delle domande di raccomandazione nella città di Brandon, la prima comunità ad aver fissato ufficialmente la data."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Canada: Lancering van permanent immigratieprogramma voor plattelandsgemeenschappen (RCIP)",
+     "summary": "Canada heeft de lancering aangekondigd van het Rural Community Immigration Program (RCIP) als een permanent traject om een permanente verblijfsvergunning (PR) te verkrijgen. Dit programma is bedoeld voor buitenlandse werknemers die een baan vinden in 14 deelnemende plattelandsgemeenschappen.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens mediaberichten heeft Canada het Rural Community Immigration Program (RCIP) officieel gelanceerd als een permanent programma dat het eerdere proefproject vervangt. Dit programma stelt in aanmerking komende werknemers in staat om een permanente verblijfsvergunning (Permanent Residence) te verkrijgen.",
+        "Het plan streeft naar de toelating van 5.500 personen in het eerste jaar, met prognoses die oplopen tot 6.000 in 2028 en 6.500 in 2029. Een van de opvallendste wijzigingen in deze permanente versie is de verlenging van de termijn voor het indienen van de aanvraag voor permanente verblijfsvergunning van 6 maanden naar een vol jaar na ontvangst van de aanbeveling van de gemeenschap."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wie komt in aanmerking en wat zijn de voorwaarden?",
+       "paragraphs": [],
+       "bullets": [
+        "Een voltijdse en niet-seizoensgebonden baanaanbieding hebben van een erkende werkgever (designated employer) in een van de 14 deelnemende gemeenschappen.",
+        "Het verkrijgen van een officiële aanbeveling (recommandation) van de lokale gemeenschap waar u zich wilt vestigen.",
+        "Minimaal één jaar werkervaring (1.560 uur) hebben in de afgelopen 3 jaar, met een vrijstelling voor pas afgestudeerden van lokale onderwijsinstellingen die aan de voorwaarden voldoen.",
+        "Een vereist taalniveau tussen 4 en 6 volgens de Canadian Language Benchmarks (CLB).",
+        "Een Canadees diploma of een internationaal equivalent.",
+        "Bewijs van voldoende vestigingsgeld (vanaf 10.507 Canadese dollar voor een alleenstaande, met een vrijstelling voor wie al in Canada werkt met een geldige werkvergunning).",
+        "De intentie om in die specifieke gemeenschap te wonen en zich er te vestigen, evenals een geldige legale status voor wie de aanvraag vanuit Canada indient."
+       ]
+      },
+      {
+       "heading": "Wat zijn de extra voordelen?",
+       "paragraphs": [],
+       "bullets": [
+        "Kandidaten die via het programma een aanvraag voor permanente verblijfsvergunning hebben ingediend, kunnen een werkgeversgebonden werkvergunning (work permit) van twee jaar verkrijgen om daar te werken zolang hun aanvraag in behandeling is.",
+        "De echtgenoot of echtgenote heeft het recht om een open werkvergunning (open work permit) aan te vragen die beperkt is tot dezelfde plattelandsregio.",
+        "Het programma omvat 14 gemeenschappen verdeeld over Ontario, Manitoba, Saskatchewan, Alberta, Brits-Columbia en Nova Scotia."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "1 januari 2027: Officiële start van het permanente programma.",
+        "1 februari 2027: Start van de ontvangst van aanbevelingsaanvragen in de stad Brandon, de eerste gemeenschap die de datum officieel heeft vastgesteld."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Kanada: Start des dauerhaften Einwanderungsprogramms für ländliche Gemeinden (RCIP)",
+     "summary": "Kanada hat den Start des Rural Community Immigration Program (RCIP) als dauerhaften Weg zur Erlangung einer dauerhaften Aufenthaltsgenehmigung (PR) angekündigt. Dieses Programm richtet sich an ausländische Arbeitskräfte, die in 14 teilnehmenden ländlichen Gemeinden eine Beschäftigung finden.",
+     "sections": [
+      {
+       "heading": "Was ist geschehen?",
+       "paragraphs": [
+        "Laut Medienberichten hat Kanada das Rural Community Immigration Program (RCIP) offiziell als dauerhaftes Programm eingeführt, das das bisherige Pilotprojekt ablöst. Das Programm ermöglicht qualifizierten Arbeitskräften die Erlangung der Daueraufenthaltsberechtigung (Permanent Residence).",
+        "Der Plan sieht die Aufnahme von 5.500 Personen im ersten Jahr vor, mit einem erwarteten Anstieg auf 6.000 im Jahr 2028 und 6.500 im Jahr 2029. Zu den wichtigsten Neuerungen dieser dauerhaften Fassung gehört die Verlängerung der Frist zur Einreichung des Antrags auf Daueraufenthalt von 6 Monaten auf ein volles Jahr nach Erhalt der Empfehlung aus der Gemeinde."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen und welche Voraussetzungen gelten?",
+       "paragraphs": [],
+       "bullets": [
+        "Ein unbefristetes Vollzeit-Arbeitsangebot (nicht saisonal) von einem anerkannten Arbeitgeber (designated employer) in einer der 14 teilnehmenden Gemeinden.",
+        "Erhalt einer offiziellen Empfehlung (recommandation) der örtlichen Gemeinde, in der man sich niederlassen möchte.",
+        "Nachweis von mindestens einem Jahr Berufserfahrung (1.560 Stunden) in den letzten 3 Jahren; Ausnahmen gelten für berechtigte Absolventen lokaler Bildungseinrichtungen.",
+        "Erforderliches Sprachniveau zwischen 4 und 6 gemäß den Canadian Language Benchmarks (CLB).",
+        "Ein kanadischer Bildungsabschluss oder ein anerkannter internationaler Nachweis.",
+        "Nachweis ausreichender finanzieller Mittel zur Ansiedlung (ab 10.507 kanadischen Dollar für eine Einzelperson; befreit ist, wer bereits mit einer gültigen Arbeitserlaubnis in Kanada arbeitet).",
+        "Die Absicht, sich in dieser Gemeinde niederzulassen und dort zu leben, sowie ein gültiger Aufenthaltsstatus für Personen, die sich aus Kanada heraus bewerben."
+       ]
+      },
+      {
+       "heading": "Welche zusätzlichen Vorteile gibt es?",
+       "paragraphs": [],
+       "bullets": [
+        "Bewerber, die ihren Antrag auf Daueraufenthalt über das Programm eingereicht haben, können eine arbeitgebergebundene Arbeitserlaubnis (work permit) mit einer Gültigkeitsdauer von zwei Jahren erhalten, um dort während der Bearbeitung des Antrags zu arbeiten.",
+        "Ehepartner haben das Recht, eine offene Arbeitserlaubnis (open work permit) zu beantragen, die auf dieselbe ländliche Region beschränkt ist.",
+        "Das Programm umfasst 14 Gemeinden in Ontario, Manitoba, Saskatchewan, Alberta, British Columbia und Nova Scotia."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "1. Januar 2027: Offizieller Beginn des dauerhaften Programms.",
+        "1. Februar 2027: Beginn der Annahme von Empfehlungsanträgen in der Stadt Brandon, der ersten Gemeinde, die den Termin offiziell festgelegt hat."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Canada: Launch of the Permanent Rural Community Immigration Program (RCIP)",
+     "summary": "Canada has announced the launch of the Rural Community Immigration Program (RCIP) as a permanent pathway to obtain Permanent Residence (PR). The program is aimed at foreign workers who secure employment in 14 participating rural communities.",
+     "sections": [
+      {
+       "heading": "What Happened?",
+       "paragraphs": [
+        "According to media reports, Canada has officially launched the Rural Community Immigration Program (RCIP) as a permanent program to replace the former pilot project. This program allows eligible workers to obtain Permanent Residence.",
+        "The plan targets the admission of 5,500 people in the first year, with projections reaching 6,000 in 2028 and 6,500 in 2029. Among the key changes in this permanent version is extending the deadline for candidates to submit their permanent residence application from 6 months to a full year after receiving the community's recommendation."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who Is Eligible and What Are the Requirements?",
+       "paragraphs": [],
+       "bullets": [
+        "Hold a full-time, non-seasonal job offer from a designated employer in one of the 14 participating communities.",
+        "Obtain an official community recommendation (recommandation) from the local community where you intend to settle.",
+        "Have at least one year of work experience (1,560 hours) within the last 3 years, with an exemption for eligible recent graduates of local educational institutions.",
+        "A required language level between 4 and 6 according to the Canadian Language Benchmarks (CLB).",
+        "A Canadian educational credential or its international equivalent.",
+        "Proof of sufficient settlement funds (starting at 10,507 Canadian dollars for an individual, with an exemption for those already working in Canada on a valid work permit).",
+        "The intention to settle and live in that community, along with valid legal status for those applying from within Canada."
+       ]
+      },
+      {
+       "heading": "What Are the Additional Benefits?",
+       "paragraphs": [],
+       "bullets": [
+        "Candidates who have applied for permanent residence through the program can obtain an employer-specific work permit valid for two years to work there while their application is processed.",
+        "Spouses are eligible to apply for a location-restricted open work permit in the same rural community.",
+        "The program covers 14 communities across Ontario, Manitoba, Saskatchewan, Alberta, British Columbia, and Nova Scotia."
+       ]
+      },
+      {
+       "heading": "Important Dates",
+       "paragraphs": [],
+       "bullets": [
+        "January 1, 2027: Official start of the permanent program.",
+        "February 1, 2027: Start of recommendation applications intake in the city of Brandon, the first community to officially set this date."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "residence",
+   "countries": [
+    "CA"
+   ],
+   "status": "media_only",
+   "image": "https://www.cicnews.com/wp-content/uploads/2026/12/RCIP-officially-launched.jpg",
+   "priority": 3,
+   "date": "2027-01-01T17:30:07.768Z",
+   "officialUrl": null,
+   "videoId": null
+  },
+  {
+   "id": "10486b3c3111",
+   "title": "الزيادات والمساعدات فـ إيطاليا مع بداية 2027: شنو تبدل وشنو خاصك دير؟",
+   "summary": "مع بداية سنة 2027، عرفات إيطاليا زيادات فأسعار طرق السيار، التبغ، وبعض اشتراكات التيليفون والأنترنيت. وفنفس الوقت، كاين تخفيضات ومساعدات فالضوء وإعفاء من ضريبة السيارات اللي خاصها تجديد مؤشر (ISEE).",
+   "sections": [
+    {
+     "heading": "شنو اللي زاد فالثمن؟",
+     "paragraphs": [],
+     "bullets": [
+      "طرق السيار (Autostrade): زادت بنسبة 2,10% فالمتوسط، مع استثناء بعض المقاطع الطرقية.",
+      "أنفاق مونت بلانك (Monte Bianco) وفريجوس (Fréjus): زادو بـ 2,8% فالمتوسط (المرور من مونت بلانك ولى كيوصل لـ 58 يورو للذهاب فقط).",
+      "الأنترنيت والتيليفون الثابت: شركة (WindTre) زادت ما بين 2 و3 يورو فالشهر فبعض العروض، وزيادات أخرى غتبدا فـ 1 فبراير.",
+      "السجائر والتبغ: زادت الضريبة دابا وغاتزيد مرة أخرى فـ 1 يوليوز، والتأثير واصل لحوالي 10 حتى 12 سنتيم للعلبة من يناير."
+     ]
+    },
+    {
+     "heading": "التخفيضات والمساعدات المالية",
+     "paragraphs": [],
+     "bullets": [
+      "تخفيض فاتورة الضوء: نقصات بـ 7,6% للناس اللي فالفئات الهشة (vulnerabili) ونظام الحماية (Maggior Tutela)، بحال الناس اللي فايتين 75 عام أو عندهم إعاقة.",
+      "مساعدة الفواتير (Bonus sociale): كتشمل الضوء، الغاز، الماء، والنفايات للأسر اللي عندها (ISEE) ما كيفوتش 9.796 يورو، أو 20.000 يورو للأسر اللي عندها 4 أطفال أو أكثر. المساعدة كتدخل نيشان فالفاتورة بلا طلب.",
+      "تخفيض إضافي فالضوء: كيوصل لـ 60 يورو للي عندهم (ISEE) حتى لـ 25.000 يورو وما مستافدينش من البونص، وخاص يطلبوه من شركة الكهرباء.",
+      "ضريبة السيارات (Bollo auto): إعفاء من الأداء للسيارات اللي القوة ديالها كتوصل حتى لـ 80 كيلوواط (kW) وبشرط تكون مأمنة (وفالمناطق ذات الحكم الذاتي خاص اتفاق مع الدولة)."
+     ]
+    },
+    {
+     "heading": "أجور العمال المنزليين",
+     "paragraphs": [],
+     "bullets": [
+      "ابتداء من 1 يناير، كاين ارتفاع فالحد الأدنى لأجور عمال وعاملات المنازل ورعاية المسنين والأطفال (colf, badanti, baby sitter)، فالانتظار تخرج الجداول الرسمية."
+     ]
+    },
+    {
+     "heading": "شنو خاصك دير؟",
+     "paragraphs": [],
+     "bullets": [
+      "جدد شهادة (ISEE): حيت ديال سنة 2026 سالات الصلاحية ديالها. خاصك تعاودها فالمجان عبر مراكز (CAF) أو موقع الضمان الاجتماعي (INPS) باش ما يوقفوش ليك المساعدات.",
+      "تأكد من اسم صاحب الفاتورة: باش تستافد من الدعم، خاص الفاتورة تكون بسميتك أو سمية شي حد من العائلة اللي عايش معاك، ماشي بسمية مول الكراء.",
+      "راجع فواتير التيليفون: إلا كانت الشركة دارت زيادة فالثمن، عندك الحق تلغي العقد بلا خطية (penali) قبل التاريخ المحدد فالإشعار (بالنسبة لـ WindTre لزيادات فبراير، آخر أجل هو 31 يناير 2027)."
+     ]
+    },
+    {
+     "heading": "تواريخ مهمة",
+     "paragraphs": [],
+     "bullets": [
+      "1 يناير 2027: بداية سريان زيادة أجور العمال المنزليين والتعريفات الجديدة.",
+      "31 يناير 2027: آخر أجل لفسخ عقود الهاتف ديال (WindTre) بدون غرامة للزيادات اللي غتبدا ففبراير.",
+      "1 يوليوز 2027: الزيادة الثانية المقررة فالضرائب على السجائر والتبغ."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Hausses et aides en Italie début 2027 : ce qui change et ce que vous devez faire",
+     "summary": "En ce début d'année 2027, l'Italie enregistre des hausses sur les péages autoroutiers, le tabac et certains forfaits de téléphonie et d'internet. Parallèlement, des réductions et des aides sont prévues pour l'électricité ainsi qu'une exonération de la taxe automobile qui nécessite le renouvellement de l'indicateur ISEE.",
+     "sections": [
+      {
+       "heading": "Qu'est-ce qui augmente ?",
+       "paragraphs": [],
+       "bullets": [
+        "Autoroutes (Autostrade) : hausse moyenne de 2,10 %, à l'exception de certains tronçons.",
+        "Tunnels du Mont-Blanc (Monte Bianco) et du Fréjus : hausse moyenne de 2,8 % (l'aller simple pour le Mont-Blanc atteint désormais environ 58 euros).",
+        "Internet et téléphonie fixe : l'opérateur WindTre augmente ses tarifs de 2 à 3 euros par mois sur certaines offres, avec d'autres augmentations prévues dès le 1er février.",
+        "Cigarettes et tabac : augmentation immédiate des taxes, suivie d'une seconde hausse le 1er juillet, avec un impact d'environ 10 à 12 centimes par paquet dès janvier."
+       ]
+      },
+      {
+       "heading": "Réductions et aides financières",
+       "paragraphs": [],
+       "bullets": [
+        "Baisse de la facture d'électricité : diminution de 7,6 % pour les personnes appartenant aux catégories vulnérables (vulnerabili) et relevant du régime protégé (Maggior Tutela), comme les personnes de plus de 75 ans ou en situation de handicap.",
+        "Aide sur les factures (Bonus sociale) : concerne l'électricité, le gaz, l'eau et les déchets pour les ménages dont l'ISEE ne dépasse pas 9 796 euros, ou 20 000 euros pour les familles de 4 enfants ou plus. L'aide est directement déduite de la facture sans démarche nécessaire.",
+        "Réduction supplémentaire sur l'électricité : jusqu'à 60 euros pour ceux dont l'ISEE atteint 25 000 euros et qui ne bénéficient pas du bonus ; elle doit être demandée auprès du fournisseur d'électricité.",
+        "Taxe automobile (Bollo auto) : exonération pour les véhicules d'une puissance maximale de 80 kilowatts (kW), à condition d'être assurés (dans les régions autonomes, un accord avec l'État est nécessaire)."
+       ]
+      },
+      {
+       "heading": "Salaires des employés de maison",
+       "paragraphs": [],
+       "bullets": [
+        "À compter du 1er janvier, revalorisation du salaire minimum pour les employés de maison, les aides aux personnes âgées et les gardes d'enfants (colf, badanti, baby sitter), dans l'attente de la publication des grilles officielles."
+       ]
+      },
+      {
+       "heading": "Ce que vous devez faire",
+       "paragraphs": [],
+       "bullets": [
+        "Renouvelez l'attestation ISEE : celle de 2026 n'est plus valable. Le renouvellement doit être fait gratuitement auprès des centres CAF ou sur le site de l'INPS pour éviter l'interruption des aides.",
+        "Vérifiez le nom sur les factures : pour bénéficier des aides, la facture doit être à votre nom ou à celui d'un membre de votre foyer fiscal, et non au nom du propriétaire.",
+        "Vérifiez vos factures de téléphone : en cas de hausse imposée par l'opérateur, vous avez le droit de résilier sans pénalités (penali) avant la date limite indiquée dans l'avis (pour les hausses de février chez WindTre, la date limite est le 31 janvier 2027)."
+       ]
+      },
+      {
+       "heading": "Dates importantes",
+       "paragraphs": [],
+       "bullets": [
+        "1er janvier 2027 : entrée en vigueur de la hausse des salaires des employés de maison et des nouveaux tarifs.",
+        "31 janvier 2027 : dernier délai pour résilier les forfaits WindTre sans pénalités pour les hausses prévues en février.",
+        "1er juillet 2027 : seconde hausse prévue des taxes sur les cigarettes et le tabac."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Subidas y ayudas en Italia a principios de 2027: qué cambia y qué debes hacer",
+     "summary": "Al inicio de 2027, Italia registra subidas en los peajes de autopistas, el tabaco y algunas tarifas de telefonía e internet. Al mismo tiempo, hay descuentos y ayudas en la electricidad y una exención del impuesto de circulación que requiere renovar el ISEE.",
+     "sections": [
+      {
+       "heading": "¿Qué sube de precio?",
+       "paragraphs": [],
+       "bullets": [
+        "Autopistas (Autostrade): subida media del 2,10 %, con excepción de algunos tramos.",
+        "Túneles de Monte Blanco (Monte Bianco) y Fréjus: subida media del 2,8 % (el trayecto de ida por el Monte Blanco alcanza ya unos 58 euros).",
+        "Internet y telefonía fija: la compañía WindTre sube entre 2 y 3 euros al mes en algunas ofertas, con nuevos incrementos a partir del 1 de febrero.",
+        "Cigarrillos y tabaco: subida fiscal inmediata y otra prevista para el 1 de julio, con un impacto de entre 10 y 12 céntimos por cajetilla desde enero."
+       ]
+      },
+      {
+       "heading": "Descuentos y ayudas económicas",
+       "paragraphs": [],
+       "bullets": [
+        "Rebaja en la factura de la luz: bajada del 7,6 % para personas vulnerables (vulnerabili) y del régimen protegido (Maggior Tutela), como mayores de 75 años o personas con discapacidad.",
+        "Bono social (Bonus sociale): incluye luz, gas, agua y basuras para hogares con un ISEE no superior a 9.796 euros, o 20.000 euros para familias con 4 o más hijos. Se aplica directamente en la factura sin necesidad de solicitarlo.",
+        "Descuento extra en la luz: hasta 60 euros para quienes tengan un ISEE de hasta 25.000 euros y no reciban el bono; debe solicitarse a la compañía eléctrica.",
+        "Impuesto de vehículos (Bollo auto): exención de pago para coches de hasta 80 kW de potencia siempre que estén asegurados (en las regiones autónomas se requiere acuerdo con el Estado)."
+       ]
+      },
+      {
+       "heading": "Salarios de empleados del hogar",
+       "paragraphs": [],
+       "bullets": [
+        "A partir del 1 de enero, aumento del salario mínimo para empleados del hogar, cuidadores de mayores y niños (colf, badanti, baby sitter), a la espera de las tablas oficiales."
+       ]
+      },
+      {
+       "heading": "¿Qué debes hacer?",
+       "paragraphs": [],
+       "bullets": [
+        "Renueva el ISEE: el de 2026 ha caducado. Debe tramitarse gratis en los centros CAF o en la web del INPS para no perder las ayudas.",
+        "Comprueba el titular de las facturas: para recibir las ayudas, el recibo debe estar a tu nombre o al de un familiar conviviente, no a nombre del casero.",
+        "Revisa las facturas de teléfono: si tu compañía sube el precio, tienes derecho a darte de baja sin penalización (penali) antes de la fecha límite indicada (para las subidas de febrero en WindTre, el plazo termina el 31 de enero de 2027)."
+       ]
+      },
+      {
+       "heading": "Fechas clave",
+       "paragraphs": [],
+       "bullets": [
+        "1 de enero de 2027: entrada en vigor del aumento salarial de empleados del hogar y de las nuevas tarifas.",
+        "31 de enero de 2027: fecha límite para cancelar contratos de WindTre sin penalización ante las subidas de febrero.",
+        "1 de julio de 2027: segunda subida prevista de impuestos sobre cigarrillos y tabaco."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Aumenti e agevolazioni in Italia all'inizio del 2027: cosa cambia e cosa bisogna fare",
+     "summary": "Con l'inizio del 2027, in Italia si registrano aumenti sui pedaggi autostradali, sul tabacco e su alcune offerte telefoniche e internet. Al contempo, arrivano sconti e aiuti sulle bollette elettriche e l'esenzione dal bollo auto che richiede il rinnovo dell'ISEE.",
+     "sections": [
+      {
+       "heading": "Cosa aumenta di prezzo?",
+       "paragraphs": [],
+       "bullets": [
+        "Autostrade: aumento medio del 2,10%, ad eccezione di alcune tratte.",
+        "Trafori del Monte Bianco e del Fréjus: aumenti medi del 2,8% (la sola andata al Monte Bianco arriva a circa 58 euro).",
+        "Internet e telefonia fissa: WindTre aumenta tra 2 e 3 euro al mese su alcune offerte, con ulteriori aumenti a partire dal 1° febbraio.",
+        "Sigarette e tabacchi: rincaro fiscale immediato e un altro previsto per il 1° luglio, con un impatto di circa 10-12 centesimi a pacchetto da gennaio."
+       ]
+      },
+      {
+       "heading": "Sconti e aiuti economici",
+       "paragraphs": [],
+       "bullets": [
+        "Taglio della bolletta elettrica: riduzione del 7,6% per le categorie vulnerabili e in regime di Maggior Tutela, come gli over 75 o le persone con disabilità.",
+        "Bonus sociale: copre luce, gas, acqua e rifiuti per i nuclei con ISEE non superiore a 9.796 euro, o 20.000 euro per famiglie con 4 o più figli. Viene applicato direttamente in bolletta senza richiesta.",
+        "Ulteriore sconto luce: fino a 60 euro per chi ha un ISEE fino a 25.000 euro e non beneficia del bonus; deve essere richiesto al fornitore di energia.",
+        "Bollo auto: esenzione dal pagamento per i veicoli con potenza fino a 80 kW purché assicurati (nelle regioni a statuto speciale serve un accordo con lo Stato)."
+       ]
+      },
+      {
+       "heading": "Stipendi dei lavoratori domestici",
+       "paragraphs": [],
+       "bullets": [
+        "Dal 1° gennaio scatta l'aumento dei minimi retributivi per colf, badanti e baby sitter, in attesa della pubblicazione delle tabelle ufficiali."
+       ]
+      },
+      {
+       "heading": "Cosa bisogna fare?",
+       "paragraphs": [],
+       "bullets": [
+        "Rinnovare l'ISEE: l'attestazione del 2026 è scaduta. Va rinnovata gratuitamente tramite CAF o sul sito dell'INPS per evitare la sospensione dei sussidi.",
+        "Controllare l'intestatario delle utenze: per avere diritto ai bonus, la bolletta deve essere intestata a te o a un componente del nucleo familiare convivente, non al proprietario di casa.",
+        "Verificare le bollette telefoniche: in caso di modifiche unilaterali, è possibile recedere senza penali entro la data limite comunicata (per gli aumenti di febbraio di WindTre, la scadenza è il 31 gennaio 2027)."
+       ]
+      },
+      {
+       "heading": "Date importanti",
+       "paragraphs": [],
+       "bullets": [
+        "1° gennaio 2027: entrata in vigore degli aumenti retributivi per i lavoratori domestici e delle nuove tariffe.",
+        "31 gennaio 2027: termine ultimo per recedere dai contratti WindTre senza penali per gli aumenti di febbraio.",
+        "1° luglio 2027: secondo aumento programmato delle accise su sigarette e tabacchi."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Prijsstijgingen en steunmaatregelen in Italië begin 2027: wat verandert er en wat moet je doen?",
+     "summary": "Begin 2027 kent Italië prijsstijgingen voor tolwegen, tabak en bepaalde telefoon- en internetabonnementen. Tegelijkertijd zijn er kortingen en steun voor elektriciteit en een vrijstelling van de motorrijtuigenbelasting, waarvoor de ISEE vernieuwd moet worden.",
+     "sections": [
+      {
+       "heading": "Wat wordt er duurder?",
+       "paragraphs": [],
+       "bullets": [
+        "Snelwegen (Autostrade): gemiddeld met 2,10% gestegen, met uitzondering van enkele trajecten.",
+        "Tunnels van de Mont Blanc (Monte Bianco) en Fréjus: gemiddeld 2,8% duurder (een enkele reis door de Mont Blanc kost nu ongeveer 58 euro).",
+        "Internet en vaste telefonie: provider WindTre verhoogt bepaalde abonnementen met 2 tot 3 euro per maand, met verdere verhogingen vanaf 1 februari.",
+        "Sigaretten en tabak: accijnsverhoging vanaf nu en opnieuw per 1 juli; de impact bedraagt vanaf januari ongeveer 10 tot 12 cent per pakje."
+       ]
+      },
+      {
+       "heading": "Kortingen en financiële tegemoetkomingen",
+       "paragraphs": [],
+       "bullets": [
+        "Lagere elektriciteitsrekening: daling van 7,6% voor kwetsbare groepen (vulnerabili) en het beschermde tarief (Maggior Tutela), zoals 75-plussers of mensen met een beperking.",
+        "Energietoeslag (Bonus sociale): geldt voor elektriciteit, gas, water en afval voor huishoudens met een ISEE tot maximaal 9.796 euro, of 20.000 euro voor gezinnen met 4 of meer kinderen. Wordt automatisch op de rekening verrekend zonder aanvraag.",
+        "Extra stroomkorting: tot 60 euro voor wie een ISEE tot 25.000 euro heeft en geen bonus ontvangt; moet worden aangevraagd bij de energieleverancier.",
+        "Motorrijtuigenbelasting (Bollo auto): vrijstelling voor voertuigen met een vermogen tot 80 kW mits verzekerd (in autonome regio's is een akkoord met de staat vereist)."
+       ]
+      },
+      {
+       "heading": "Lonen van huishoudelijk personeel",
+       "paragraphs": [],
+       "bullets": [
+        "Vanaf 1 januari stijgen de minimumlonen voor huishoudelijke hulpen, mantelzorgers en kinderoppassen (colf, badanti, baby sitter), in afwachting van de officiële tabellen."
+       ]
+      },
+      {
+       "heading": "Wat moet je doen?",
+       "paragraphs": [],
+       "bullets": [
+        "Vernieuw je ISEE: die van 2026 is verlopen. Dit kan gratis via een CAF-kantoor of via de website van het INPS om stopzetting van toeslagen te voorkomen.",
+        "Controleer de naam op de energierekening: om recht te hebben op steun moet het contract op jouw naam of dat van een inwonend gezinslid staan, niet op naam van de verhuurder.",
+        "Controleer telefoonrekeningen: bij een tariefverhoging heb je het recht om het contract boetevrij (zonder penali) op te zeggen vóór de aangegeven datum (voor de februari-verhogingen van WindTre is de deadline 31 januari 2027)."
+       ]
+      },
+      {
+       "heading": "Belangrijke data",
+       "paragraphs": [],
+       "bullets": [
+        "1 januari 2027: ingangsdatum van de loonsverhoging voor huishoudelijk personeel en de nieuwe tarieven.",
+        "31 januari 2027: uiterste datum om WindTre-contracten kosteloos op te zeggen vanwege de verhogingen in februari.",
+        "1 juli 2027: tweede geplande belastingverhoging op sigaretten en tabak."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Preiserhöhungen und Hilfen in Italien Anfang 2027: Was sich ändert und was Sie tun müssen",
+     "summary": "Mit Beginn des Jahres 2027 verzeichnet Italien Preiserhöhungen bei Autobahngebühren, Tabak sowie einigen Telefon- und Internetverträgen. Gleichzeitig gibt es Vergünstigungen und Hilfen beim Strom sowie eine Befreiung von der Kfz-Steuer, die eine Erneuerung des ISEE erfordert.",
+     "sections": [
+      {
+       "heading": "Was wird teurer?",
+       "paragraphs": [],
+       "bullets": [
+        "Autobahnen (Autostrade): Anstieg um durchschnittlich 2,10 %, ausgenommen einige Streckenabschnitte.",
+        "Mont-Blanc- (Monte Bianco) und Fréjus-Tunnel: Anstieg um durchschnittlich 2,8 % (die einfache Fahrt durch den Mont-Blanc-Tunnel kostet nun rund 58 Euro).",
+        "Internet und Festnetz: Der Anbieter WindTre erhöht die Preise bei einigen Tarifen um 2 bis 3 Euro pro Monat; weitere Erhöhungen folgen ab 1. Februar.",
+        "Zigaretten und Tabak: Steuererhöhung ab sofort und eine weitere zum 1. Juli, was sich ab Januar mit etwa 10 bis 12 Cent pro Schachtel bemerkbar macht."
+       ]
+      },
+      {
+       "heading": "Ermäßigungen und finanzielle Hilfen",
+       "paragraphs": [],
+       "bullets": [
+        "Senkung der Stromrechnung: Rückgang um 7,6 % für schutzbedürftige Personen (vulnerabili) und im geschützten Tarif (Maggior Tutela), wie Personen ab 75 Jahren oder mit Behinderung.",
+        "Sozialbonus (Bonus sociale): Gilt für Strom, Gas, Wasser und Abfall für Haushalte mit einem ISEE von maximal 9.796 Euro bzw. 20.000 Euro für Familien mit 4 oder mehr Kindern. Der Abzug erfolgt automatisch auf der Rechnung ohne gesonderten Antrag.",
+        "Zusätzlicher Stromrabatt: Bis zu 60 Euro für Personen mit einem ISEE bis 25.000 Euro, die den Bonus nicht erhalten; muss beim Stromanbieter beantragt werden.",
+        "Kfz-Steuer (Bollo auto): Steuerbefreiung für Fahrzeuge mit einer Leistung von bis zu 80 kW, sofern sie versichert sind (in autonomen Regionen ist eine Vereinbarung mit dem Staat erforderlich)."
+       ]
+      },
+      {
+       "heading": "Löhne für Hausangestellte",
+       "paragraphs": [],
+       "bullets": [
+        "Seit dem 1. Januar steigen die Mindestlöhne für Hausangestellte, Pflegekräfte und Babysitter (colf, badanti, baby sitter); die Veröffentlichung der offiziellen Tabellen steht noch aus."
+       ]
+      },
+      {
+       "heading": "Was müssen Sie tun?",
+       "paragraphs": [],
+       "bullets": [
+        "Erneuern Sie die ISEE-Bescheinigung: Die Bescheinigung für 2026 ist abgelaufen. Sie muss kostenlos über CAF-Zentren oder auf der INPS-Website erneuert werden, damit Zahlungen nicht gestoppt werden.",
+        "Prüfen Sie den Namen auf der Rechnung: Um Anspruch auf Hilfen zu haben, muss der Vertrag auf Ihren Namen oder den eines mitwohnenden Familienmitglieds laufen, nicht auf den Namen des Vermieters.",
+        "Überprüfen Sie Telefonrechnungen: Bei Preiserhöhungen haben Sie das Recht, den Vertrag vor der angegebenen Frist ohne Vertragsstrafen (penali) zu kündigen (für die Februar-Erhöhungen bei WindTre ist die Frist der 31. Januar 2027)."
+       ]
+      },
+      {
+       "heading": "Wichtige Termine",
+       "paragraphs": [],
+       "bullets": [
+        "1. Januar 2027: Inkrafttreten der Lohnerhöhungen für Hausangestellte und der neuen Tarife.",
+        "31. Januar 2027: Letzter Termin zur Kündigung von WindTre-Verträgen ohne Vertragsstrafe wegen der Februar-Erhöhungen.",
+        "1. Juli 2027: Zweite geplante Steuererhöhung auf Zigaretten und Tabakwaren."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "Price Hikes and Aid in Italy at the Start of 2027: What Changes and What You Need to Do",
+     "summary": "At the start of 2027, Italy is seeing price increases on highway tolls, tobacco, and certain phone and internet plans. At the same time, there are discounts and financial aid for electricity as well as a car tax exemption that requires renewing your ISEE.",
+     "sections": [
+      {
+       "heading": "What has gone up in price?",
+       "paragraphs": [],
+       "bullets": [
+        "Highways (Autostrade): Increased by an average of 2.10%, with some road sections excluded.",
+        "Mont Blanc (Monte Bianco) and Fréjus tunnels: Increased by an average of 2.8% (a one-way trip through Mont Blanc now reaches around 58 euros).",
+        "Internet and landline: Provider WindTre has raised rates by 2 to 3 euros per month on certain plans, with further increases starting February 1.",
+        "Cigarettes and tobacco: Tax increase now and another scheduled for July 1, resulting in an increase of about 10 to 12 cents per pack starting in January."
+       ]
+      },
+      {
+       "heading": "Discounts and financial aid",
+       "paragraphs": [],
+       "bullets": [
+        "Lower electricity bills: A 7.6% reduction for vulnerable categories (vulnerabili) and those under the protected market regime (Maggior Tutela), such as people over 75 or individuals with disabilities.",
+        "Utility bill aid (Bonus sociale): Covers electricity, gas, water, and waste for households with an ISEE not exceeding 9,796 euros, or 20,000 euros for families with 4 or more children. It is applied directly to the bill without needing an application.",
+        "Extra electricity discount: Up to 60 euros for those with an ISEE up to 25,000 euros who do not receive the bonus; must be requested directly from the electricity supplier.",
+        "Car tax (Bollo auto): Exemption for vehicles with power up to 80 kW, provided they are insured (an agreement with the state is required in autonomous regions)."
+       ]
+      },
+      {
+       "heading": "Wages of domestic workers",
+       "paragraphs": [],
+       "bullets": [
+        "Starting January 1, minimum wages are increasing for domestic workers, caregivers for the elderly, and babysitters (colf, badanti, baby sitter), pending the release of official tables."
+       ]
+      },
+      {
+       "heading": "What do you need to do?",
+       "paragraphs": [],
+       "bullets": [
+        "Renew your ISEE certificate: The 2026 certificate has expired. It must be renewed free of charge through CAF centers or the INPS website to prevent benefits from being suspended.",
+        "Check the bill holder's name: To qualify for aid, the utility bill must be in your name or that of a family member living with you, not in the landlord's name.",
+        "Review your phone bills: If the provider raised prices, you have the right to cancel your contract without penalties (penali) before the specified deadline (for WindTre's February increases, the deadline is January 31, 2027)."
+       ]
+      },
+      {
+       "heading": "Important dates",
+       "paragraphs": [],
+       "bullets": [
+        "January 1, 2027: Entry into effect of domestic worker wage increases and new tariffs.",
+        "January 31, 2027: Deadline to cancel WindTre phone contracts without penalty for the February price hikes.",
+        "July 1, 2027: Second scheduled tax increase on cigarettes and tobacco."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "tax",
+   "countries": [
+    "IT"
+   ],
+   "status": "media_only",
+   "image": "https://stranieriinitalia.it/wp-content/uploads/2027/01/aumenti-2027-rincari-sconti.jpg",
+   "priority": 2,
+   "date": "2027-01-01T17:31:24.140Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "3adb36bad21c",
    "title": "كندا: تصاريح عمل جديدة لبعض العمال فـ مانيتوبا اللي سالات أوراقهم أو قربات تسالي",
