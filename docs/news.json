@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T23:45:09.472Z",
- "count": 74,
+ "updatedAt": "2027-01-02T06:29:46.935Z",
+ "count": 75,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,229 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "2e5a5cc64c8e",
+   "title": "فرنسا: مدة البقاء فمراكز الإيواء الاستعجالي كتطول والناس بلا أوراق هما الأكثر تضررا",
+   "summary": "كشف تقرير جمعوي ففرنسا باللي مدة الإقامة فمراكز الإيواء الاستعجالي ولات كتفوت عامين فالمتوسط. هاد الوضع كيعاني منو بزاف المهاجرين اللي بلا أوراق بسباب صعوبة المساطر وأزمة السكن الاجتماعي.",
+   "sections": [
+    {
+     "heading": "شنو واقع؟",
+     "paragraphs": [
+      "حسب تقرير دارتو جمعيات ونشراتو وسائل إعلام، مدة البقاء فمراكز الإيواء الاستعجالي (hébergement d’urgence) ففرنسا ولات كطول بزاف، وفاتت سنتين فالمتوسط بالنسبة للمقيمين فيها، بعدما كان الهدف منها هو السكن المؤقت ولفترة قصيرة."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "شكون معني؟",
+     "paragraphs": [],
+     "bullets": [
+      "الناس اللي عايشين فمراكز الإيواء الاستعجالي ففرنسا.",
+      "المهاجرين فوضعية غير قانونية (sans papiers) اللي كيشكلو فئة كبيرة بزاف من المقيمين فهاد المراكز وكيواجهو صعوبة باش يخرجو منها."
+     ]
+    },
+    {
+     "heading": "شنو الأسباب؟",
+     "paragraphs": [],
+     "bullets": [
+      "البطء فالإجراءات الإدارية الخاصة بتسوية الأوراق.",
+      "تشديد القوانين المتعلقة بالهجرة والإقامة.",
+      "الضغط الكبير والاكتظاظ اللي كيعاني منو قطاع السكن الاجتماعي (logement social)، الشي اللي كيخلي إيجاد سكن مستقر أمر صعيب."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "France : La durée de séjour en hébergement d’urgence s’allonge, les personnes sans papiers les plus touchées",
+     "summary": "Un rapport associatif publié en France révèle que la durée moyenne de séjour en hébergement d’urgence dépasse désormais deux ans. De nombreux migrants sans papiers souffrent de cette situation en raison de la lourdeur des démarches et de la crise du logement social.",
+     "sections": [
+      {
+       "heading": "Que se passe-t-il ?",
+       "paragraphs": [
+        "Selon un rapport réalisé par des associations et relayé par les médias, la durée de séjour en hébergement d’urgence en France s'est considérablement allongée pour atteindre plus de deux ans en moyenne pour les résidents, alors que ce dispositif était initialement destiné à être temporaire et de courte durée."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Qui est concerné ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les personnes vivants dans les centres d’hébergement d’urgence en France.",
+        "Les migrants en situation irrégulière (sans papiers), qui représentent une part très importante des résidents de ces centres et éprouvent d'immenses difficultés à en sortir."
+       ]
+      },
+      {
+       "heading": "Quelles en sont les causes ?",
+       "paragraphs": [],
+       "bullets": [
+        "La lenteur des démarches administratives pour la régularisation des papiers.",
+        "Le durcissement des lois relatives à l'immigration et au séjour.",
+        "La forte pression et la saturation qui touchent le secteur du logement social, rendant l'accès à un logement stable particulièrement difficile."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Francia: La estancia en alojamientos de urgencia se alarga y las personas sans papiers son las más perjudicadas",
+     "summary": "Un informe de asociaciones en Francia revela que la estancia media en centros de hébergement d’urgence supera ya los dos años. Muchos migrantes sans papiers sufren esta situación debido a la complejidad de los trámites y a la crisis de la vivienda social.",
+     "sections": [
+      {
+       "heading": "¿Qué está pasando?",
+       "paragraphs": [
+        "Según un informe elaborado por asociaciones y publicado por medios de comunicación, el tiempo de permanencia en centros de hébergement d’urgence en Francia se ha alargado notablemente, superando los dos años de media para los residentes, cuando el objetivo original era ofrecer un alojamiento temporal y de corta duración."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "¿Quiénes están afectados?",
+       "paragraphs": [],
+       "bullets": [
+        "Las personas que viven en centros de hébergement d’urgence en Francia.",
+        "Los migrantes en situación irregular (sans papiers), que constituyen una proporción muy elevada de los residentes en estos centros y enfrentan grandes dificultades para salir de ellos."
+       ]
+      },
+      {
+       "heading": "¿Cuáles son las causas?",
+       "paragraphs": [],
+       "bullets": [
+        "La lentitud en los trámites administrativos para la regularización de documentos.",
+        "El endurecimiento de las leyes de inmigración y residencia.",
+        "La fuerte presión y saturación en el sector del logement social, lo que dificulta enormemente encontrar una vivienda estable."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Francia: La permanenza nei centri di accoglienza d'emergenza si allunga, le persone sans papiers sono le più colpite",
+     "summary": "Un rapporto associativo in Francia rivela che la durata media della permanenza nei centri di hébergement d’urgence supera ormai i due anni. Molti migranti sans papiers soffrono per questa situazione a causa della complessità delle procedure e della crisi dell'edilizia sociale.",
+     "sections": [
+      {
+       "heading": "Cosa sta succedendo?",
+       "paragraphs": [
+        "Secondo un rapporto redatto da associazioni e diffuso dai media, la durata della permanenza nei centri di hébergement d’urgence in Francia è aumentata notevolmente, superando in media i due anni per i residenti, nonostante la struttura fosse originariamente pensata per un soggiorno temporaneo e a breve termine."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Chi è coinvolto?",
+       "paragraphs": [],
+       "bullets": [
+        "Le persone che vivono nei centri di hébergement d’urgence in Francia.",
+        "I migranti in situazione irregolare (sans papiers), che rappresentano una quota molto consistente dei residenti in questi centri e incontrano enormi difficoltà nel trovarne una sistemazione definitiva."
+       ]
+      },
+      {
+       "heading": "Quali sono le cause?",
+       "paragraphs": [],
+       "bullets": [
+        "La lentezza delle procedure amministrative per la regolarizzazione dei documenti.",
+        "L'inasprimento delle leggi sull'immigrazione e sul soggiorno.",
+        "La forte pressione e il sovraffollamento che interessano il settore del logement social, rendendo molto difficile trovare un alloggio stabile."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Frankrijk: Verblijf in de noodopvang duurt steeds langer, mensen zonder papieren het zwaarst getroffen",
+     "summary": "Uit een rapport van organisaties in Frankrijk blijkt dat de gemiddelde verblijfsduur in de hébergement d’urgence inmiddels langer is dan twee jaar. Veel migranten zonder papieren hebben hieronder te lijden door trage procedures en de crisis in de sociale woningbouw.",
+     "sections": [
+      {
+       "heading": "Wat is er aan de hand?",
+       "paragraphs": [
+        "Volgens een rapport van organisaties dat in de media is verschenen, is de verblijfsduur in de noodopvang (hébergement d’urgence) in Frankrijk sterk opgelopen tot gemiddeld meer dan twee jaar voor de bewoners, terwijl de voorziening oorspronkelijk bedoeld was voor kortstondig tijdelijk onderdak."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Om wie gaat het?",
+       "paragraphs": [],
+       "bullets": [
+        "Mensen die in Frankrijk in de hébergement d’urgence verblijven.",
+        "Migranten in onregelmatig verblijf (sans papiers), die een zeer groot deel van de bewoners in deze centra vormen en veel moeite hebben om een andere woning te vinden."
+       ]
+      },
+      {
+       "heading": "Wat zijn de oorzaken?",
+       "paragraphs": [],
+       "bullets": [
+        "De trage administratieve procedures voor de regularisatie van documenten.",
+        "De verstrenging van de wetgeving rond migratie en verblijf.",
+        "De grote druk en overbelasting in de sector van het logement social (sociale woningbouw), waardoor het vinden van een stabiele woning erg moeilijk is."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Frankreich: Aufenthalt in Notunterkünften wird immer länger – Papierlose am stärksten betroffen",
+     "summary": "Ein Bericht von Verbänden in Frankreich zeigt, dass die durchschnittliche Aufenthaltsdauer in der hébergement d’urgence inwzwischen zwei Jahre übersteigt. Viele Migranten ohne Papiere leiden unter dieser Situation aufgrund langwieriger Verfahren und der Krise im sozialen Wohnungsbau.",
+     "sections": [
+      {
+       "heading": "Was ist los?",
+       "paragraphs": [
+        "Laut einem von Verbänden erstellten und in den Medien veröffentlichten Bericht hat sich die Aufenthaltsdauer in Notunterkünften (hébergement d’urgence) in Frankreich stark verlängert und liegt für die Bewohner im Durchschnitt bei über zwei Jahren, obwohl das Angebot eigentlich nur als kurzfristige Übergangslösung gedacht war."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wer ist betroffen?",
+       "paragraphs": [],
+       "bullets": [
+        "Menschen, die in Frankreich in Zentren der hébergement d’urgence leben.",
+        "Migranten ohne Aufenthaltsstatus (sans papiers), die einen sehr großen Teil der Bewohner in diesen Zentren ausmachen und kaum Möglichkeiten finden, diese wieder zu verlassen."
+       ]
+      },
+      {
+       "heading": "Was sind die Gründe?",
+       "paragraphs": [],
+       "bullets": [
+        "Die Langsamkeit der Verwaltungsverfahren zur Legalisierung der Papiere.",
+        "Die Verschärfung der Gesetze zu Einwanderung und Aufenthalt.",
+        "Der große Druck und die Überlastung im Bereich des logement social (sozialer Wohnungsbau), was die Suche nach einer dauerhaften Unterkunft extrem erschwert."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "France: Stays in Emergency Housing Grow Longer, Undocumented People Most Affected",
+     "summary": "A report by associations in France reveals that the average length of stay in hébergement d’urgence now exceeds two years. Many undocumented migrants suffer from this situation due to slow procedures and the social housing crisis.",
+     "sections": [
+      {
+       "heading": "What is happening?",
+       "paragraphs": [
+        "According to a report produced by non-profit organizations and published in the media, the duration of stay in emergency shelters (hébergement d’urgence) in France has become significantly longer, exceeding an average of two years for residents, despite originally being intended as short-term temporary accommodation."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Who is concerned?",
+       "paragraphs": [],
+       "bullets": [
+        "People living in emergency housing centers in France.",
+        "Undocumented migrants (sans papiers), who make up a very large portion of the residents in these facilities and face major hurdles in moving out."
+       ]
+      },
+      {
+       "heading": "What are the reasons?",
+       "paragraphs": [],
+       "bullets": [
+        "Slow administrative procedures for regularizing residency papers.",
+        "Tighter immigration and residency laws.",
+        "Heavy demand and overcrowding in the social housing (logement social) sector, making it difficult to secure stable housing."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "social",
+   "countries": [
+    "FR"
+   ],
+   "status": "media_only",
+   "image": null,
+   "priority": 1,
+   "date": "2027-01-02T06:29:46.463Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "2dc74286f502",
    "title": "كندا: إطلاق برنامج الهجرة الدائم للمناطق القروية (RCIP)",
