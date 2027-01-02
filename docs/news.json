@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-02T06:29:46.935Z",
- "count": 75,
+ "updatedAt": "2027-01-02T16:22:14.798Z",
+ "count": 76,
  "categories": [
   {
    "key": "residence",
@@ -126,6 +126,250 @@
  ],
  "announcements": [],
  "items": [
+  {
+   "id": "ebdf4128bb1b",
+   "title": "أرقام جديدة: متوسط أعمار الجالية المغربية فإسبانيا طلع لـ 36 عام",
+   "summary": "كشفات معطيات صادرة عن وزارة الهجرة الإسبانية أن متوسط أعمار المغاربة المقيمين بطريقة قانونية ارتفع من 30 لـ 36 عام خلال عشر سنين. المغاربة باقين فصدارة الأجانب الحاملين لتراخيص الإقامة فإسبانيا بما يقارب مليون شخص.",
+   "sections": [
+    {
+     "heading": "شنو وقع؟",
+     "paragraphs": [
+      "حسب معطيات رسمية لوزارة الإدماج والضمان الاجتماعي والهجرة الإسبانية نقلاتها تقارير إعلامية، الجالية المغربية كتعرف تحول ديمغرافي وكتكبر فالسن، بحيث طلع معدل الأعمار لـ 36 عام بعدما كان 30 عام هادي عشر سنين. هاد التغيير قادوه بالأساس النساء المغربيات اللي انتقل متوسط أعمارهن من 28 لـ 35 عام.",
+      "المعطيات بينات أن المغاربة ما زالين كيشكلو أكبر جالية أجنبية حاصلة على تراخيص الإقامة (autorización de residencia) بنسبة كتفوت 23% من مجموع الأجانب المسجلين فهاد الفئة الإدارية."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "أهم الأرقام المسجلة",
+     "paragraphs": [],
+     "bullets": [
+      "964 ألف و656 مغربي كيتوفرو على إقامة سارية المفعول فهاد الصنف، متبوعين بالجالية الكولومبية فالمغرب الثاني بـ 428 ألف شخص.",
+      "16% من أفراد الجالية المغربية المشمولة بالإحصاء أطفال ما واصلينش 16 عام، وهي نسبة أعلى من المعدل العام للأجانب.",
+      "11% من حاملي الجنسية المغربية فهاد السجل تزادو فوق التراب الإسباني.",
+      "النساء كيمثلو 42% من مجموع المغاربة المسجلين فهاد الإحصاء.",
+      "عدد المغاربة الحاملين لهاد التراخيص تزاد بنسبة 12.7% خلال سنة وحدة."
+     ]
+    },
+    {
+     "heading": "شكون معني بهاد المعطيات؟",
+     "paragraphs": [],
+     "bullets": [
+      "المواطنون المغاربة الحاملون لتراخيص إقامة سارية فإسبانيا.",
+      "هاد الإحصاء كيشمل فقط حاملي هاد الصنف من وثائق الإقامة، وما داخلينش فيه المغاربة اللي حصلو على الجنسية الإسبانية ولا اللي عندهم فئات إدارية أخرى."
+     ]
+    }
+   ],
+   "translations": {
+    "fr": {
+     "title": "Nouveaux chiffres : l'âge moyen de la communauté marocaine en Espagne atteint 36 ans",
+     "summary": "Selon les données du ministère espagnol des Migrations, l'âge moyen des Marocains résidant légalement en Espagne est passé de 30 à 36 ans en dix ans. Les Marocains restent en tête des étrangers titulaires d'un titre de séjour en Espagne, avec près d'un million de personnes.",
+     "sections": [
+      {
+       "heading": "Que s'est-il passé ?",
+       "paragraphs": [
+        "D'après les données officielles du ministère espagnol de l'Inclusion, de la Sécurité sociale et de la Migration relayées par les médias, la communauté marocaine connaît une transition démographique et vieillit, l'âge moyen ayant grimpé à 36 ans contre 30 ans il y a une décennie. Cette évolution est principalement portée par les femmes marocaines, dont l'âge moyen est passé de 28 à 35 ans.",
+        "Les chiffres indiquent que les Marocains constituent toujours la plus grande communauté étrangère détentrice d'une « autorización de residencia », représentant plus de 23 % du total des étrangers enregistrés dans cette catégorie administrative."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Les principaux chiffres enregistrés",
+       "paragraphs": [],
+       "bullets": [
+        "964 656 Marocains disposent d'un titre de séjour valide dans cette catégorie, suivis par la communauté colombienne à la deuxième place avec 428 000 personnes.",
+        "16 % des membres de la communauté marocaine recensés sont des enfants de moins de 16 ans, un taux supérieur à la moyenne générale des étrangers.",
+        "11 % des ressortissants marocains de ce registre sont nés sur le sol espagnol.",
+        "Les femmes représentent 42 % de l'ensemble des Marocains recensés dans cette statistique.",
+        "Le nombre de Marocains titulaires de ces permis a progressé de 12,7 % en une seule année."
+       ]
+      },
+      {
+       "heading": "Qui est concerné par ces données ?",
+       "paragraphs": [],
+       "bullets": [
+        "Les citoyens marocains titulaires d'une autorisation de séjour valide en Espagne.",
+        "Ce recensement ne concerne que les détenteurs de cette catégorie de document de séjour et n'inclut pas les Marocains ayant obtenu la nationalité espagnole ni ceux relevant d'autres catégories administratives."
+       ]
+      }
+     ]
+    },
+    "es": {
+     "title": "Nuevos datos: la edad media de la comunidad marroquí en España sube a los 36 años",
+     "summary": "Los datos del Ministerio de Migraciones español revelan que la edad media de los marroquíes con residencia legal aumentó de 30 a 36 años en una década. Los marroquíes siguen liderando el número de extranjeros con autorización de residencia en España, rozando el millón de personas.",
+     "sections": [
+      {
+       "heading": "¿Qué ha pasado?",
+       "paragraphs": [
+        "Según datos oficiales del Ministerio de Inclusión, Seguridad Social y Migraciones de España recogidos por medios de comunicación, la comunidad marroquí experimenta un cambio demográfico y envejece, elevándose la edad media a los 36 años frente a los 30 de hace diez años. Esta variación ha estado impulsada principalmente por las mujeres marroquíes, cuya edad media pasó de 28 a 35 años.",
+        "Las estadísticas muestran que los marroquíes siguen formando la mayor comunidad extranjera titular de una autorización de residencia, superando el 23 % del total de extranjeros registrados en esta categoría administrativa."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Principales cifras registradas",
+       "paragraphs": [],
+       "bullets": [
+        "964.656 marroquíes cuentan con una residencia en vigor en esta categoría, seguidos por la comunidad colombiana en segundo lugar con 428.000 personas.",
+        "El 16 % de los miembros de la comunidad marroquí incluidos en el recuento son menores de 16 años, una proporción superior a la media general de los extranjeros.",
+        "El 11 % de los ciudadanos de nacionalidad marroquí de este registro nació en territorio español.",
+        "Las mujeres representan el 42 % del total de marroquíes inscritos en este censo.",
+        "El número de marroquíes titulares de estas autorizaciones creció un 12,7 % en un solo año."
+       ]
+      },
+      {
+       "heading": "¿A quién conciernen estos datos?",
+       "paragraphs": [],
+       "bullets": [
+        "A los ciudadanos marroquíes con una autorización de residencia en vigor en España.",
+        "Este censo comprende únicamente a los titulares de este tipo de documento de residencia, sin incluir a los marroquíes que han adquirido la nacionalidad española ni a quienes pertenecen a otras categorías administrativas."
+       ]
+      }
+     ]
+    },
+    "it": {
+     "title": "Nuovi dati: l'età media della comunità marocchina in Spagna sale a 36 anni",
+     "summary": "I dati del Ministero delle Migrazioni spagnolo rivelano che l'età media dei marocchini regolarmente residenti è passata da 30 a 36 anni in dieci anni. I marocchini rimangono in cima alla lista degli stranieri con permesso di soggiorno in Spagna, toccando quasi un milione di persone.",
+     "sections": [
+      {
+       "heading": "Cosa è successo?",
+       "paragraphs": [
+        "Secondo i dati ufficiali del Ministero dell'Inclusione, della Previdenza Sociale e delle Migrazioni spagnolo riportati dai media, la comunità marocchina sta attraversando una transizione demografica e sta invecchiando: l'età media è salita a 36 anni rispetto ai 30 di dieci anni fa. Questo cambiamento è stato guidato principalmente dalle donne marocchine, la cui età media è passata da 28 a 35 anni.",
+        "I dati indicano che i marocchini costituiscono ancora la più grande comunità straniera in possesso di un'«autorización de residencia», rappresentando oltre il 23% del totale degli stranieri iscritti in questa categoria amministrativa."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Le cifre principali registrate",
+       "paragraphs": [],
+       "bullets": [
+        "964.656 marocchini dispongono di un permesso valido in questa categoria, seguiti dalla comunità colombiana al secondo posto con 428.000 persone.",
+        "Il 16% dei membri della comunità marocchina inclusi nel censimento è composto da minori di 16 anni, una quota superiore alla media generale degli stranieri.",
+        "L'11% dei titolari di cittadinanza marocchina presenti in questo registro è nato sul territorio spagnolo.",
+        "Le donne rappresentano il 42% del totale dei marocchini registrati in questo conteggio.",
+        "Il numero di marocchini in possesso di tali autorizzazioni è aumentato del 12,7% in un solo anno."
+       ]
+      },
+      {
+       "heading": "Chi è interessato da questi dati?",
+       "paragraphs": [],
+       "bullets": [
+        "I cittadini marocchini in possesso di un permesso di soggiorno in corso di validità in Spagna.",
+        "Questo censimento riguarda solo i titolari di questa tipologia di documento di soggiorno e non comprende i marocchini che hanno acquisito la cittadinanza spagnola o che rientrano in altre categorie amministrative."
+       ]
+      }
+     ]
+    },
+    "nl": {
+     "title": "Nieuwe cijfers: gemiddelde leeftijd van de Marokkaanse gemeenschap in Spanje gestegen naar 36 jaar",
+     "summary": "Uit gegevens van het Spaanse ministerie van Migratie blijkt dat de gemiddelde leeftijd van legaal verblijvende Marokkanen in tien jaar tijd is gestegen van 30 naar 36 jaar. Marokkanen blijven met bijna één miljoen personen aan kop staan van buitenlanders met een verblijfsvergunning in Spanje.",
+     "sections": [
+      {
+       "heading": "Wat is er gebeurd?",
+       "paragraphs": [
+        "Volgens officiële gegevens van het Spaanse ministerie van Inclusie, Sociale Zekerheid en Migratie, overgenomen door media, ondergaat de Marokkaanse gemeenschap een demografische verandering en vergrijst zij: de gemiddelde leeftijd is gestegen naar 36 jaar, vergeleken met 30 jaar een decennium geleden. Deze verschuiving wordt vooral gedreven door Marokkaanse vrouwen, wier gemiddelde leeftijd steeg van 28 naar 35 jaar.",
+        "Uit de cijfers blijkt dat Marokkanen nog steeds de grootste buitenlandse gemeenschap vormen met een «autorización de residencia», goed voor ruim 23% van alle geregistreerde buitenlanders binnen deze administratieve categorie."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "De belangrijkste geregistreerde cijfers",
+       "paragraphs": [],
+       "bullets": [
+        "964.656 Marokkanen hebben een geldige verblijfsvergunning in deze categorie, gevolgd door de Colombiaanse gemeenschap op de tweede plaats met 428.000 personen.",
+        "16% van de getelde Marokkaanse gemeenschap bestaat uit kinderen jonger dan 16 jaar; dit percentage ligt hoger dan het algemene gemiddelde onder buitenlanders.",
+        "11% van de geregistreerden met de Marokkaanse nationaliteit is geboren op Spaans grondgebied.",
+        "Vrouwen maken 42% uit van het totale aantal getelde Marokkanen in deze statistiek.",
+        "Het aantal Marokkanen met deze vergunningen steeg in één jaar tijd met 12,7%."
+       ]
+      },
+      {
+       "heading": "Voor wie gelden deze gegevens?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokkaanse burgers met een geldige verblijfsvergunning in Spanje.",
+        "Deze telling heeft uitsluitend betrekking op houders van dit type verblijfsdocument en omvat niet de Marokkanen die de Spaanse nationaliteit hebben verworven of onder andere administratieve categorieën vallen."
+       ]
+      }
+     ]
+    },
+    "de": {
+     "title": "Neue Zahlen: Durchschnittsalter der marokkanischen Gemeinschaft in Spanien steigt auf 36 Jahre",
+     "summary": "Aus Daten des spanischen Migrationsministeriums geht hervor, dass das Durchschnittsalter der rechtmäßig in Spanien lebenden Marokkaner innerhalb von zehn Jahren von 30 auf 36 Jahre gestiegen ist. Marokkaner führen die Liste der Ausländer mit Aufenthaltstitel in Spanien mit fast einer Million Menschen weiterhin an.",
+     "sections": [
+      {
+       "heading": "Was ist geschehen?",
+       "paragraphs": [
+        "Nach offiziellen Angaben des spanischen Ministeriums für Inklusion, soziale Sicherheit und Migration, über die Medien berichteten, durchläuft die marokkanische Gemeinschaft einen demografischen Wandel und altert: Das Durchschnittsalter kletterte auf 36 Jahre, verglichen mit 30 Jahren vor einem Jahrzehnt. Dieser Wandel wurde vor allem von marokkanischen Frauen angeführt, deren Durchschnittsalter von 28 auf 35 Jahre anstieg.",
+        "Die Daten zeigen, dass Marokkaner nach wie vor die größte ausländische Gruppe mit einer «autorización de residencia» stellen und mehr als 23 % aller in dieser Verwaltungskategorie erfassten Ausländer ausmachen."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Wichtigste erfasste Zahlen",
+       "paragraphs": [],
+       "bullets": [
+        "964.656 Marokkaner verfügen über einen gültigen Aufenthaltstitel in dieser Kategorie, gefolgt von der kolumbianischen Gemeinschaft auf Platz zwei mit 428.000 Personen.",
+        "16 % der erfassten Marokkaner sind Kinder unter 16 Jahren; dieser Anteil liegt über dem Gesamtdurchschnitt der ausländischen Bevölkerung.",
+        "11 % der Personen mit marokkanischer Staatsangehörigkeit in diesem Register wurden auf spanischem Staatsgebiet geboren.",
+        "Frauen stellen 42 % der insgesamt in dieser Zählung erfassten Marokkaner.",
+        "Die Zahl der Marokkaner mit diesen Aufenthaltstiteln wuchs innerhalb eines einzigen Jahres um 12,7 %."
+       ]
+      },
+      {
+       "heading": "Wen betreffen diese Daten?",
+       "paragraphs": [],
+       "bullets": [
+        "Marokkanische Staatsangehörige mit einem gültigen Aufenthaltstitel in Spanien.",
+        "Diese Erfassung umfasst ausschließlich Inhaber dieser bestimmten Kategorie von Aufenthaltsdokumenten; Marokkaner, die die spanische Staatsangehörigkeit erworben haben oder unter andere Verwaltungskategorien fallen, sind darin nicht enthalten."
+       ]
+      }
+     ]
+    },
+    "en": {
+     "title": "New figures: Average age of Moroccan community in Spain rises to 36",
+     "summary": "Data released by the Spanish Migration Ministry reveals that the average age of Moroccans legally residing in Spain increased from 30 to 36 over ten years. Moroccans continue to top the list of foreigners holding residence permits in Spain, nearing one million people.",
+     "sections": [
+      {
+       "heading": "What happened?",
+       "paragraphs": [
+        "According to official figures from Spain's Ministry of Inclusion, Social Security and Migration cited by media reports, the Moroccan community is undergoing a demographic shift and is growing older, with the average age rising to 36 from 30 a decade ago. This shift was primarily led by Moroccan women, whose average age went from 28 to 35.",
+        "The data shows that Moroccans still represent the largest foreign community holding an \"autorización de residencia\", accounting for over 23% of all foreigners registered in this administrative category."
+       ],
+       "bullets": []
+      },
+      {
+       "heading": "Key figures recorded",
+       "paragraphs": [],
+       "bullets": [
+        "964,656 Moroccans hold a valid residence permit in this category, followed by the Colombian community in second place with 428,000 individuals.",
+        "16% of the Moroccan community included in the census are children under 16, a higher share than the overall average among foreigners.",
+        "11% of Moroccan nationals in this registry were born on Spanish soil.",
+        "Women make up 42% of the total number of Moroccans registered in this count.",
+        "The number of Moroccans holding these permits increased by 12.7% in a single year."
+       ]
+      },
+      {
+       "heading": "Who is concerned by this data?",
+       "paragraphs": [],
+       "bullets": [
+        "Moroccan citizens holding a valid residence permit in Spain.",
+        "This census only covers holders of this specific category of residence document and excludes Moroccans who have obtained Spanish citizenship or hold other administrative statuses."
+       ]
+      }
+     ]
+    }
+   },
+   "category": "social",
+   "countries": [
+    "ES"
+   ],
+   "status": "media_only",
+   "image": "https://i1.hespress.com/wp-content/overlay/2027/01/espagne-maroc-MRE.jpg",
+   "priority": 1,
+   "date": "2027-01-02T16:22:14.364Z",
+   "officialUrl": null,
+   "videoId": null
+  },
   {
    "id": "2e5a5cc64c8e",
    "title": "فرنسا: مدة البقاء فمراكز الإيواء الاستعجالي كتطول والناس بلا أوراق هما الأكثر تضررا",
